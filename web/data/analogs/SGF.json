@@ -1,11 +1,18 @@
 {
   "office": "SGF",
-  "product_id": "202611281127-KSGF-FXUS63-AFDSGF",
-  "afd_time": "2026-11-28T11:27:00Z",
+  "product_id": "202611281804-KSGF-FXUS63-AFDSGF",
+  "afd_time": "2026-11-28T18:04:00Z",
   "section_type": "long_term",
-  "updated": "2026-11-28T13:07:07.107717+00:00",
+  "updated": "2026-11-28T21:01:09.458655+00:00",
   "query_preview": "/MONDAY THROUGH FRIDAY/...\nIssued at 1102 PM CST Fri Nov 27 2026\n\nTemperatures will trend warmer through mid-week as 500mb blow\nbecomes more zonal and the surface ridge moves east, placing us\nin southerly flow between the ridge an a developing low over the\nSW CONUS. Look for highs in the mid 40s to ",
   "analogs": [
+    {
+      "datetime_utc": "2019-01-11T05:19Z",
+      "source_file": "SGF_2019_11_0519.txt",
+      "similarity": 0.4579845070838928,
+      "label": "flood",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2019-01-10T21:52Z",
       "source_file": "SGF_2019_10_2152.txt",
@@ -16,13 +23,6 @@
     {
       "datetime_utc": "2019-01-10T23:40Z",
       "source_file": "SGF_2019_10_2340.txt",
-      "similarity": 0.4579845070838928,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-01-11T05:19Z",
-      "source_file": "SGF_2019_11_0519.txt",
       "similarity": 0.4579845070838928,
       "label": "flood",
       "is_severe": false
@@ -49,6 +49,13 @@
       "is_severe": true
     },
     {
+      "datetime_utc": "2020-05-20T05:03Z",
+      "source_file": "SGF_2020_20_0503.txt",
+      "similarity": 0.45598068833351135,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2020-05-19T20:24Z",
       "source_file": "SGF_2020_19_2024.txt",
       "similarity": 0.45598068833351135,
@@ -63,15 +70,8 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2020-05-20T05:03Z",
-      "source_file": "SGF_2020_20_0503.txt",
-      "similarity": 0.45598068833351135,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-01-10T05:56Z",
-      "source_file": "SGF_2018_10_0556.txt",
+      "datetime_utc": "2018-01-09T19:54Z",
+      "source_file": "SGF_2018_09_1954_1.txt",
       "similarity": 0.45121312141418457,
       "label": "winter",
       "is_severe": false
@@ -84,8 +84,8 @@
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202611281127-KSGF-FXUS63-AFDSGF",
-    "afd_time": "2026-11-28T11:27:00Z",
-    "updated": "2026-11-28T13:07:07.107717+00:00"
+    "product_id": "202611281804-KSGF-FXUS63-AFDSGF",
+    "afd_time": "2026-11-28T18:04:00Z",
+    "updated": "2026-11-28T21:01:09.458655+00:00"
   }
 }

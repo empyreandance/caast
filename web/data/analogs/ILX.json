@@ -1,91 +1,91 @@
 {
   "office": "ILX",
-  "product_id": "202611281120-KILX-FXUS63-AFDILX",
-  "afd_time": "2026-11-28T11:20:00Z",
-  "section_type": "discussion",
-  "updated": "2026-11-28T13:07:07.107717+00:00",
-  "query_preview": "..\nIssued at 232 AM CST Sat Nov 28 2026\n\nA weak shortwave is pulsing across the region tonight, bringing some \nlight rain, perhaps a few snowflakes. However, this wave is moving \ninto an area of much drier air. Surface observations are not \nindicating any of the returns on radar are reaching the gro",
+  "product_id": "202611282002-KILX-FXUS63-AFDILX",
+  "afd_time": "2026-11-28T20:02:00Z",
+  "section_type": "long_term",
+  "updated": "2026-11-28T21:01:09.458655+00:00",
+  "query_preview": "..  (MONDAY THROUGH FRIDAY)\nAn expansive ridge builds across the Mississippi Valley Monday \nand moves toward the East Coast by midweek. Southwesterly flow \nbehind this ridge will support a warming trend through the first\nhalf of next week, with highs in the lower to mid 40s on Monday\nclimbing into t",
   "analogs": [
     {
       "datetime_utc": "2004-10-14T02:11Z",
       "source_file": "ILX_2004_14_0211.txt",
-      "similarity": 0.3789586126804352,
+      "similarity": 0.472988098859787,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-01-08T09:05Z",
-      "source_file": "ILX_2005_08_0905.txt",
-      "similarity": 0.3746247887611389,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-08T16:38Z",
-      "source_file": "ILX_2005_08_1638.txt",
-      "similarity": 0.3746247887611389,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2008-04-25T11:24Z",
       "source_file": "ILX_2008_25_1124.txt",
-      "similarity": 0.3696140646934509,
+      "similarity": 0.4675137400627136,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-05-25T02:01Z",
-      "source_file": "ILX_2006_25_0201.txt",
-      "similarity": 0.3651347756385803,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-05-24T19:59Z",
-      "source_file": "ILX_2006_24_1959.txt",
-      "similarity": 0.3651347756385803,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-01-01T03:00Z",
-      "source_file": "ILX_2006_01_0300.txt",
-      "similarity": 0.36513152718544006,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-01-31T21:19Z",
-      "source_file": "ILX_2006_31_2119.txt",
-      "similarity": 0.36513152718544006,
-      "label": "winter",
+      "datetime_utc": "2005-02-13T16:35Z",
+      "source_file": "ILX_2005_13_1635.txt",
+      "similarity": 0.4590464234352112,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-10-21T08:41Z",
-      "source_file": "ILX_2020_21_0841.txt",
-      "similarity": 0.3643389940261841,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2005-02-13T08:43Z",
+      "source_file": "ILX_2005_13_0843.txt",
+      "similarity": 0.4590464234352112,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2020-10-21T15:54Z",
       "source_file": "ILX_2020_21_1554.txt",
-      "similarity": 0.3643389940261841,
+      "similarity": 0.45838597416877747,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T10:47Z",
+      "source_file": "ILX_2020_21_1047.txt",
+      "similarity": 0.45838597416877747,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T08:41Z",
+      "source_file": "ILX_2020_21_0841.txt",
+      "similarity": 0.45838597416877747,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T17:59Z",
+      "source_file": "ILX_2020_21_1759.txt",
+      "similarity": 0.45838597416877747,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-06-23T08:09Z",
+      "source_file": "ILX_2004_23_0809.txt",
+      "similarity": 0.4556088149547577,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-06-23T15:42Z",
+      "source_file": "ILX_2004_23_1542.txt",
+      "similarity": 0.4556088149547577,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.3687032848596573,
-    "n_severe": 7,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.46033562123775484,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202611281120-KILX-FXUS63-AFDILX",
-    "afd_time": "2026-11-28T11:20:00Z",
-    "updated": "2026-11-28T13:07:07.107717+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202611282002-KILX-FXUS63-AFDILX",
+    "afd_time": "2026-11-28T20:02:00Z",
+    "updated": "2026-11-28T21:01:09.458655+00:00"
   }
 }

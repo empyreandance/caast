@@ -1,91 +1,91 @@
 {
   "office": "FGZ",
-  "product_id": "202611281041-KFGZ-FXUS65-AFDFGZ",
-  "afd_time": "2026-11-28T10:41:00Z",
+  "product_id": "202611281930-KFGZ-FXUS65-AFDFGZ",
+  "afd_time": "2026-11-28T19:30:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-28T13:07:07.107717+00:00",
-  "query_preview": "..Today through Monday...Quiet weather is forecast\nthrough early next week. Expect dry conditions and daytime \ntemperatures generally 5-15 degrees above normal each day through \nMonday. A pair of dry shortwaves will brush past northern Arizona \nthrough the period, with the only impacts being cloudin",
+  "updated": "2026-11-28T21:01:09.458655+00:00",
+  "query_preview": "..Quiet weather will continue around northern Arizona\nthrough Monday. A couple of shortwaves will brush the area, one \nis moving from UT to CO today and another weak wave moves across \nour area from the west on Monday. These both still look dry for \nnorthern Arizona with some mid/high clouds at time",
   "analogs": [
     {
       "datetime_utc": "2013-09-24T14:58Z",
       "source_file": "FGZ_2013_24_1458.txt",
-      "similarity": 0.49063006043434143,
+      "similarity": 0.46179744601249695,
       "label": "quiet",
       "is_severe": false
     },
     {
+      "datetime_utc": "2017-09-08T22:42Z",
+      "source_file": "FGZ_2017_08_2242.txt",
+      "similarity": 0.4405437111854553,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2014-10-04T22:30Z",
       "source_file": "FGZ_2014_04_2230.txt",
-      "similarity": 0.463682621717453,
+      "similarity": 0.43557003140449524,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-10-05T03:59Z",
       "source_file": "FGZ_2014_05_0359.txt",
-      "similarity": 0.463682621717453,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-09-08T22:42Z",
-      "source_file": "FGZ_2017_08_2242.txt",
-      "similarity": 0.46317213773727417,
+      "similarity": 0.43557003140449524,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-09-12T03:10Z",
       "source_file": "FGZ_2016_12_0310.txt",
-      "similarity": 0.4626641869544983,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-03-28T16:09Z",
-      "source_file": "FGZ_2014_28_1609.txt",
-      "similarity": 0.45877087116241455,
+      "similarity": 0.43373847007751465,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-12-11T16:59Z",
       "source_file": "FGZ_2012_11_1659.txt",
-      "similarity": 0.4578866958618164,
+      "similarity": 0.4283326268196106,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-03-28T16:09Z",
+      "source_file": "FGZ_2014_28_1609.txt",
+      "similarity": 0.4281657338142395,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-12-02T21:51Z",
+      "source_file": "FGZ_2019_02_2151.txt",
+      "similarity": 0.42654603719711304,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2013-04-15T01:25Z",
       "source_file": "FGZ_2013_15_0125.txt",
-      "similarity": 0.45553675293922424,
+      "similarity": 0.423657089471817,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-03-17T09:28Z",
-      "source_file": "FGZ_2024_17_0928.txt",
-      "similarity": 0.453891396522522,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-03-17T11:47Z",
-      "source_file": "FGZ_2024_17_1147.txt",
-      "similarity": 0.453891396522522,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2011-12-23T21:40Z",
+      "source_file": "FGZ_2011_23_2140.txt",
+      "similarity": 0.422927588224411,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.4623808741569519,
-    "n_severe": 8,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.43368487656116483,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202611281041-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-11-28T10:41:00Z",
-    "updated": "2026-11-28T13:07:07.107717+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202611281930-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-11-28T19:30:00Z",
+    "updated": "2026-11-28T21:01:09.458655+00:00"
   }
 }
