@@ -1,78 +1,78 @@
 {
   "office": "ILX",
-  "product_id": "202611290718-KILX-FXUS63-AFDILX",
-  "afd_time": "2026-11-29T07:18:00Z",
+  "product_id": "202611291802-KILX-FXUS63-AFDILX",
+  "afd_time": "2026-11-29T18:02:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T10:32:10.608503+00:00",
+  "updated": "2026-11-29T19:21:42.376924+00:00",
   "query_preview": "..\nIssued at 118 AM CST Sun Nov 29 2026\n\nRain has arrived tonight as a low pressure system over Oklahoma \ntracking across southern IL during the day today. With temperatures \nin the upper 30s tonight and mid 40s to low 50s Sunday, rain is the \nexpected precipitation type. PWATs look to be around 0.8",
   "analogs": [
     {
       "datetime_utc": "2004-10-14T02:11Z",
       "source_file": "ILX_2004_14_0211.txt",
-      "similarity": 0.4036306142807007,
+      "similarity": 0.4036305546760559,
       "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-01-01T03:00Z",
+      "source_file": "ILX_2006_01_0300.txt",
+      "similarity": 0.39247435331344604,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-01-31T21:19Z",
       "source_file": "ILX_2006_31_2119.txt",
-      "similarity": 0.3924744129180908,
+      "similarity": 0.39247435331344604,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-01-01T03:00Z",
-      "source_file": "ILX_2006_01_0300.txt",
-      "similarity": 0.3924744129180908,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2006-05-25T02:01Z",
       "source_file": "ILX_2006_25_0201.txt",
-      "similarity": 0.38532549142837524,
+      "similarity": 0.38532543182373047,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-05-24T19:59Z",
       "source_file": "ILX_2006_24_1959.txt",
-      "similarity": 0.38532549142837524,
+      "similarity": 0.38532543182373047,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2013-04-22T23:40Z",
       "source_file": "ILX_2013_22_2340.txt",
-      "similarity": 0.3846660852432251,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-04-23T01:45Z",
-      "source_file": "ILX_2013_23_0145.txt",
-      "similarity": 0.3846660852432251,
+      "similarity": 0.3846660256385803,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2013-04-23T04:24Z",
       "source_file": "ILX_2013_23_0424.txt",
-      "similarity": 0.3846660852432251,
+      "similarity": 0.3846660256385803,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-04-23T01:45Z",
+      "source_file": "ILX_2013_23_0145.txt",
+      "similarity": 0.3846660256385803,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2013-03-31T11:21Z",
       "source_file": "ILX_2013_31_1121.txt",
-      "similarity": 0.38452231884002686,
+      "similarity": 0.3845222592353821,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-04-06T10:30Z",
       "source_file": "ILX_2005_06_1030.txt",
-      "similarity": 0.38388592004776,
+      "similarity": 0.38388580083847046,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.5,
-    "mean_similarity": 0.3881636917591095,
+    "mean_similarity": 0.38816362619400024,
     "n_severe": 5,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202611290718-KILX-FXUS63-AFDILX",
-    "afd_time": "2026-11-29T07:18:00Z",
-    "updated": "2026-11-29T10:32:10.608503+00:00"
+    "product_id": "202611291802-KILX-FXUS63-AFDILX",
+    "afd_time": "2026-11-29T18:02:00Z",
+    "updated": "2026-11-29T19:21:42.376924+00:00"
   }
 }

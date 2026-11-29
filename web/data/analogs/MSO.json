@@ -1,78 +1,78 @@
 {
   "office": "MSO",
-  "product_id": "202611291017-KMSO-FXUS65-AFDMSO",
-  "afd_time": "2026-11-29T10:17:00Z",
+  "product_id": "202611291832-KMSO-FXUS65-AFDMSO",
+  "afd_time": "2026-11-29T18:32:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T10:32:10.608503+00:00",
-  "query_preview": "..\n\nKEY MESSAGES:\n\n-  This Morning: Patchy valley fog and low stratus persist through\n   mid-to-late morning before lifting.\n\n-  Tonight - Monday: Another round of wintry precipitation brings\n   light valley snow to northwest Montana, a rain/snow mix to\n   west-central valleys, and renewed mountain ",
+  "updated": "2026-11-29T19:21:42.376924+00:00",
+  "query_preview": "..\n\nKEY MESSAGES:\n\n-  Mixed precipitation below 4,000 feet with localized slick spots tonight\n   into Monday morning.\n\n-  Drier conditions with valley fog and low stratus under high\n\n-  Low confidence in widespread, all-elevation snow showers with\n   weak storm system Friday.\n\nShowers are filling in",
   "analogs": [
-    {
-      "datetime_utc": "2006-12-21T01:59Z",
-      "source_file": "MSO_2006_21_0159.txt",
-      "similarity": 0.3720807433128357,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-10-24T23:35Z",
-      "source_file": "MSO_2005_24_2335.txt",
-      "similarity": 0.35981285572052,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-01-26T10:39Z",
-      "source_file": "MSO_2020_26_1039.txt",
-      "similarity": 0.35969528555870056,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-04-18T13:57Z",
-      "source_file": "MSO_2004_18_1357.txt",
-      "similarity": 0.35644030570983887,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-04-18T08:58Z",
-      "source_file": "MSO_2004_18_0858.txt",
-      "similarity": 0.35644030570983887,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2006-01-06T04:26Z",
       "source_file": "MSO_2006_06_0426.txt",
-      "similarity": 0.3540191054344177,
+      "similarity": 0.40241822600364685,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-01-05T21:34Z",
       "source_file": "MSO_2006_05_2134.txt",
-      "similarity": 0.3540191054344177,
+      "similarity": 0.40241822600364685,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2021-01-05T21:45Z",
-      "source_file": "MSO_2021_05_2145.txt",
-      "similarity": 0.3506740629673004,
+      "datetime_utc": "2019-12-16T03:58Z",
+      "source_file": "MSO_2019_16_0358.txt",
+      "similarity": 0.40115591883659363,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-01-26T10:39Z",
+      "source_file": "MSO_2020_26_1039.txt",
+      "similarity": 0.3954888582229614,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-04-18T08:58Z",
+      "source_file": "MSO_2004_18_0858.txt",
+      "similarity": 0.3954817056655884,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-04-18T13:57Z",
+      "source_file": "MSO_2004_18_1357.txt",
+      "similarity": 0.3954817056655884,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-10-24T23:35Z",
+      "source_file": "MSO_2005_24_2335.txt",
+      "similarity": 0.39426103234291077,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-12-21T01:59Z",
+      "source_file": "MSO_2006_21_0159.txt",
+      "similarity": 0.3930719196796417,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-06-28T20:53Z",
       "source_file": "MSO_2004_28_2053_1.txt",
-      "similarity": 0.35049012303352356,
+      "similarity": 0.3876591920852661,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-12-16T03:58Z",
-      "source_file": "MSO_2019_16_0358.txt",
-      "similarity": 0.3503437042236328,
+      "datetime_utc": "2021-01-05T21:45Z",
+      "source_file": "MSO_2021_05_2145.txt",
+      "similarity": 0.38225534558296204,
       "label": "winter",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.35640155971050264,
+    "mean_similarity": 0.3949692130088806,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
-    "product_id": "202611291017-KMSO-FXUS65-AFDMSO",
-    "afd_time": "2026-11-29T10:17:00Z",
-    "updated": "2026-11-29T10:32:10.608503+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202611291832-KMSO-FXUS65-AFDMSO",
+    "afd_time": "2026-11-29T18:32:00Z",
+    "updated": "2026-11-29T19:21:42.376924+00:00"
   }
 }
