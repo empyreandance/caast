@@ -1,91 +1,91 @@
 {
   "office": "LCH",
-  "product_id": "202611290027-KLCH-FXUS64-AFDLCH",
-  "afd_time": "2026-11-29T00:27:00Z",
+  "product_id": "202611290547-KLCH-FXUS64-AFDLCH",
+  "afd_time": "2026-11-29T05:47:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T02:11:24.100424+00:00",
-  "query_preview": "..\n(This evening through next Friday)\nIssued at 1200 PM CST Sat Nov 28 2026\n\nSaturday afternoon surface analysis shows high pressure centered \nover Florida while low pressure is near the TX Panhandle. A somewhat \ntight pressure gradient between these two features is providing a \nbreezy onshore flow ",
+  "updated": "2026-11-29T10:32:10.608503+00:00",
+  "query_preview": "..\n(Tonight through next Saturday)\nIssued at 1145 PM CST Sat Nov 28 2026\n\nLatest SFC analysis showed low pressure centered over south central \nOK with high pressure over the FL peninsula. Tight pressure gradient \nbetween these two features, along with an increasing LLJ ahead of an \nupper trof diggin",
   "analogs": [
-    {
-      "datetime_utc": "2007-09-03T20:48Z",
-      "source_file": "LCH_2007_03_2048.txt",
-      "similarity": 0.4198949337005615,
-      "label": "flood",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2012-06-08T20:12Z",
       "source_file": "LCH_2012_08_2012.txt",
-      "similarity": 0.4166441559791565,
+      "similarity": 0.4167017936706543,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-01-02T15:56Z",
-      "source_file": "LCH_2019_02_1556_1.txt",
-      "similarity": 0.4088381826877594,
+      "datetime_utc": "2007-09-03T20:48Z",
+      "source_file": "LCH_2007_03_2048.txt",
+      "similarity": 0.41313254833221436,
       "label": "flood",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-??-13T21:44Z",
+      "source_file": "LCH_2004_13_2144.txt",
+      "similarity": 0.40325868129730225,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-01-14T02:59Z",
+      "source_file": "LCH_2004_14_0259_1.txt",
+      "similarity": 0.40325868129730225,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-01-14T16:18Z",
+      "source_file": "LCH_2006_14_1618.txt",
+      "similarity": 0.39941269159317017,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-12-04T16:19Z",
+      "source_file": "LCH_2015_04_1619.txt",
+      "similarity": 0.39843177795410156,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-12-20T21:30Z",
+      "source_file": "LCH_2013_20_2130.txt",
+      "similarity": 0.3973390460014343,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2019-01-02T09:48Z",
       "source_file": "LCH_2019_02_0948.txt",
-      "similarity": 0.4088381826877594,
+      "similarity": 0.39685139060020447,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-02T17:18Z",
-      "source_file": "LCH_2019_02_1718_1.txt",
-      "similarity": 0.4088381826877594,
+      "datetime_utc": "2019-01-02T15:56Z",
+      "source_file": "LCH_2019_02_1556_1.txt",
+      "similarity": 0.39685139060020447,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-01-02T11:27Z",
       "source_file": "LCH_2019_02_1127.txt",
-      "similarity": 0.4088381826877594,
+      "similarity": 0.39685139060020447,
       "label": "flood",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-12-20T21:30Z",
-      "source_file": "LCH_2013_20_2130.txt",
-      "similarity": 0.40166980028152466,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-01-14T02:59Z",
-      "source_file": "LCH_2004_14_0259_1.txt",
-      "similarity": 0.39178815484046936,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-??-13T21:44Z",
-      "source_file": "LCH_2004_13_2144.txt",
-      "similarity": 0.39178815484046936,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-05-15T20:42Z",
-      "source_file": "LCH_2008_15_2042.txt",
-      "similarity": 0.391140341758728,
-      "label": "severe_wind",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4048278272151947,
-    "n_severe": 3,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.40220893919467926,
+    "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202611290027-KLCH-FXUS64-AFDLCH",
-    "afd_time": "2026-11-29T00:27:00Z",
-    "updated": "2026-11-29T02:11:24.100424+00:00"
+    "product_id": "202611290547-KLCH-FXUS64-AFDLCH",
+    "afd_time": "2026-11-29T05:47:00Z",
+    "updated": "2026-11-29T10:32:10.608503+00:00"
   }
 }

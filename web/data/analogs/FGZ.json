@@ -1,91 +1,91 @@
 {
   "office": "FGZ",
-  "product_id": "202611282335-KFGZ-FXUS65-AFDFGZ",
-  "afd_time": "2026-11-28T23:35:00Z",
+  "product_id": "202611290808-KFGZ-FXUS65-AFDFGZ",
+  "afd_time": "2026-11-29T08:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T02:11:24.100424+00:00",
-  "query_preview": "..Quiet weather will continue around northern Arizona\nthrough Monday. A couple of shortwaves will brush the area, one \nis moving from UT to CO today and another weak wave moves across \nour area from the west on Monday. These both still look dry for \nnorthern Arizona with some mid/high clouds at time",
+  "updated": "2026-11-29T10:32:10.608503+00:00",
+  "query_preview": "..Today and Monday...High pressure will keep mild \ntemperatures and dry conditions for today. Winds begin to increase\non Monday as the ridge begins to break down, along with slightly \ncooler temperatures with the suppressed heights. \n\nTuesday and Wednesday...A trough will eject off the Pacific late ",
   "analogs": [
     {
       "datetime_utc": "2013-09-24T14:58Z",
       "source_file": "FGZ_2013_24_1458.txt",
-      "similarity": 0.46179744601249695,
+      "similarity": 0.5167864561080933,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-09-08T22:42Z",
       "source_file": "FGZ_2017_08_2242.txt",
-      "similarity": 0.4405437111854553,
+      "similarity": 0.4924391210079193,
       "label": "severe_wind",
       "is_severe": true
     },
     {
+      "datetime_utc": "2009-03-20T22:18Z",
+      "source_file": "FGZ_2009_20_2218.txt",
+      "similarity": 0.48217153549194336,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-10-18T19:39Z",
+      "source_file": "FGZ_2025_18_1939.txt",
+      "similarity": 0.48074615001678467,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-10-19T04:45Z",
+      "source_file": "FGZ_2025_19_0445.txt",
+      "similarity": 0.48074615001678467,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-10-18T22:55Z",
+      "source_file": "FGZ_2025_18_2255.txt",
+      "similarity": 0.48074615001678467,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-09-12T03:10Z",
+      "source_file": "FGZ_2016_12_0310.txt",
+      "similarity": 0.4799274206161499,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-04-15T01:25Z",
+      "source_file": "FGZ_2013_15_0125.txt",
+      "similarity": 0.4797798693180084,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2014-10-04T22:30Z",
       "source_file": "FGZ_2014_04_2230.txt",
-      "similarity": 0.43557003140449524,
+      "similarity": 0.4760650396347046,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-10-05T03:59Z",
       "source_file": "FGZ_2014_05_0359.txt",
-      "similarity": 0.43557003140449524,
+      "similarity": 0.4760650396347046,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2016-09-12T03:10Z",
-      "source_file": "FGZ_2016_12_0310.txt",
-      "similarity": 0.43373847007751465,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-12-11T16:59Z",
-      "source_file": "FGZ_2012_11_1659.txt",
-      "similarity": 0.4283326268196106,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-03-28T16:09Z",
-      "source_file": "FGZ_2014_28_1609.txt",
-      "similarity": 0.4281657338142395,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2019-12-02T21:51Z",
-      "source_file": "FGZ_2019_02_2151.txt",
-      "similarity": 0.42654603719711304,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-04-15T01:25Z",
-      "source_file": "FGZ_2013_15_0125.txt",
-      "similarity": 0.423657089471817,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-12-23T21:40Z",
-      "source_file": "FGZ_2011_23_2140.txt",
-      "similarity": 0.422927588224411,
-      "label": "winter",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.43368487656116483,
-    "n_severe": 7,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.4845472931861877,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202611282335-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-11-28T23:35:00Z",
-    "updated": "2026-11-29T02:11:24.100424+00:00"
+    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
+    "product_id": "202611290808-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-11-29T08:08:00Z",
+    "updated": "2026-11-29T10:32:10.608503+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "ARX",
-  "product_id": "202611282327-KARX-FXUS63-AFDARX",
-  "afd_time": "2026-11-28T23:27:00Z",
+  "product_id": "202611290812-KARX-FXUS63-AFDARX",
+  "afd_time": "2026-11-29T08:12:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T02:11:24.100424+00:00",
-  "query_preview": "..\nIssued at 1151 AM CST Sat Nov 28 2026\n\nTonight and Sunday\n\nThrough Sunday, a low pressure system will move northeast from \nthe Texas Panhandle northeast into eastern Indiana. The 28.12z\nmodels continue to show that our southern 1-2 tiers of counties\nin northeast Iowa and southwest Wisconsin will ",
+  "updated": "2026-11-29T10:32:10.608503+00:00",
+  "query_preview": "..\nIssued at 211 AM CST Sun Nov 29 2026\n\nToday: Light Precip Chances Early \n\nA low pressure system, currently centered over the Southern Plains, \nwill continue to slide northeast into the Ohio River Valley. As the \nlow continues to pivot, the edge of its precipitation shield on its \nnorthern flank w",
   "analogs": [
     {
       "datetime_utc": "2004-07-22T07:41Z",
       "source_file": "ARX_2004_22_0741.txt",
-      "similarity": 0.49726682901382446,
+      "similarity": 0.46234697103500366,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-12-30T09:29Z",
+      "source_file": "ARX_2010_30_0929.txt",
+      "similarity": 0.4589388370513916,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-12-30T16:48Z",
+      "source_file": "ARX_2010_30_1648.txt",
+      "similarity": 0.4589388370513916,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-07-18T03:34Z",
+      "source_file": "ARX_2023_18_0334.txt",
+      "similarity": 0.45789635181427,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-07-17T18:47Z",
+      "source_file": "ARX_2023_17_1847.txt",
+      "similarity": 0.45789635181427,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-07-17T23:14Z",
+      "source_file": "ARX_2023_17_2314.txt",
+      "similarity": 0.45789635181427,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-11-08T09:07Z",
+      "source_file": "ARX_2004_08_0907.txt",
+      "similarity": 0.45550990104675293,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-02-25T09:16Z",
       "source_file": "ARX_2007_25_0916.txt",
-      "similarity": 0.490747332572937,
+      "similarity": 0.4552028179168701,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-02-25T16:52Z",
       "source_file": "ARX_2007_25_1652.txt",
-      "similarity": 0.490747332572937,
+      "similarity": 0.4552028179168701,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-10-02T19:42Z",
-      "source_file": "ARX_2010_02_1942.txt",
-      "similarity": 0.4874534606933594,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-11-16T20:37Z",
-      "source_file": "ARX_2004_16_2037.txt",
-      "similarity": 0.48558300733566284,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-11-29T20:14Z",
-      "source_file": "ARX_2004_29_2014.txt",
-      "similarity": 0.48484593629837036,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-12-30T16:48Z",
-      "source_file": "ARX_2010_30_1648.txt",
-      "similarity": 0.4829665422439575,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-12-30T09:29Z",
-      "source_file": "ARX_2010_30_0929.txt",
-      "similarity": 0.4829665422439575,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-11-02T20:46Z",
-      "source_file": "ARX_2004_02_2046.txt",
-      "similarity": 0.4795798361301422,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-24T08:00Z",
-      "source_file": "ARX_2005_24_0800.txt",
-      "similarity": 0.4788529872894287,
-      "label": "quiet",
+      "datetime_utc": "2009-10-23T08:56Z",
+      "source_file": "ARX_2009_23_0856.txt",
+      "similarity": 0.4453578591346741,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4861009806394577,
-    "n_severe": 4,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4565187096595764,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202611282327-KARX-FXUS63-AFDARX",
-    "afd_time": "2026-11-28T23:27:00Z",
-    "updated": "2026-11-29T02:11:24.100424+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202611290812-KARX-FXUS63-AFDARX",
+    "afd_time": "2026-11-29T08:12:00Z",
+    "updated": "2026-11-29T10:32:10.608503+00:00"
   }
 }
