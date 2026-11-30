@@ -1,78 +1,78 @@
 {
   "office": "EWX",
-  "product_id": "202611291826-KEWX-FXUS64-AFDEWX",
-  "afd_time": "2026-11-29T18:26:00Z",
+  "product_id": "202611300016-KEWX-FXUS64-AFDEWX",
+  "afd_time": "2026-11-30T00:16:00Z",
   "section_type": "long_term",
-  "updated": "2026-11-29T19:21:42.376924+00:00",
+  "updated": "2026-11-30T01:59:04.056725+00:00",
   "query_preview": "..\n(Tuesday through next Sunday)\nIssued at 1210 PM CST Sun Nov 29 2026\n\nDry and warmer for Tuesday and Wednesday with highs back in the 70s \nfor most areas. By Wednesday night into Thursday morning, an upper \nlevel storm system moves across the Four Corners region into the \nSouthern Plains. This sys",
   "analogs": [
     {
-      "datetime_utc": "2025-08-31T11:28Z",
-      "source_file": "EWX_2025_31_1128.txt",
-      "similarity": 0.4822838604450226,
+      "datetime_utc": "2025-08-31T06:34Z",
+      "source_file": "EWX_2025_31_0634.txt",
+      "similarity": 0.48228389024734497,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2025-08-31T06:34Z",
-      "source_file": "EWX_2025_31_0634.txt",
-      "similarity": 0.4822838604450226,
+      "datetime_utc": "2025-08-31T11:28Z",
+      "source_file": "EWX_2025_31_1128.txt",
+      "similarity": 0.48228389024734497,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-01-02T08:20Z",
+      "source_file": "EWX_2017_02_0820.txt",
+      "similarity": 0.47078320384025574,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2017-01-02T11:24Z",
       "source_file": "EWX_2017_02_1124.txt",
-      "similarity": 0.47078317403793335,
+      "similarity": 0.47078320384025574,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-01-02T14:39Z",
       "source_file": "EWX_2017_02_1439.txt",
-      "similarity": 0.47078317403793335,
+      "similarity": 0.47078320384025574,
       "label": "winter",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-01-02T08:20Z",
-      "source_file": "EWX_2017_02_0820.txt",
-      "similarity": 0.47078317403793335,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-11-11T20:42Z",
-      "source_file": "EWX_2018_11_2042.txt",
-      "similarity": 0.47051358222961426,
-      "label": "severe_hail",
-      "is_severe": true
     },
     {
       "datetime_utc": "2018-11-12T00:07Z",
       "source_file": "EWX_2018_12_0007.txt",
-      "similarity": 0.47051358222961426,
+      "similarity": 0.47051364183425903,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2018-11-12T05:03Z",
       "source_file": "EWX_2018_12_0503.txt",
-      "similarity": 0.47051358222961426,
+      "similarity": 0.47051364183425903,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-01-12T04:01Z",
-      "source_file": "EWX_2018_12_0401.txt",
-      "similarity": 0.47017672657966614,
+      "datetime_utc": "2018-11-11T20:42Z",
+      "source_file": "EWX_2018_11_2042.txt",
+      "similarity": 0.47051364183425903,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-01-12T02:27Z",
+      "source_file": "EWX_2018_12_0227.txt",
+      "similarity": 0.4701767563819885,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-01-12T06:12Z",
-      "source_file": "EWX_2018_12_0612_1.txt",
-      "similarity": 0.47017672657966614,
+      "datetime_utc": "2018-01-12T04:55Z",
+      "source_file": "EWX_2018_12_0455.txt",
+      "similarity": 0.4701767563819885,
       "label": "winter",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.472881144285202,
+    "mean_similarity": 0.47288118302822113,
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202611291826-KEWX-FXUS64-AFDEWX",
-    "afd_time": "2026-11-29T18:26:00Z",
-    "updated": "2026-11-29T19:21:42.376924+00:00"
+    "product_id": "202611300016-KEWX-FXUS64-AFDEWX",
+    "afd_time": "2026-11-30T00:16:00Z",
+    "updated": "2026-11-30T01:59:04.056725+00:00"
   }
 }

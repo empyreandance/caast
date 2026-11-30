@@ -1,91 +1,91 @@
 {
   "office": "FGZ",
-  "product_id": "202611291736-KFGZ-FXUS65-AFDFGZ",
-  "afd_time": "2026-11-29T17:36:00Z",
+  "product_id": "202611292323-KFGZ-FXUS65-AFDFGZ",
+  "afd_time": "2026-11-29T23:23:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-29T19:21:42.376924+00:00",
-  "query_preview": "..Today and Monday...High pressure will keep mild \ntemperatures and dry conditions for today. Winds begin to increase\non Monday as the ridge begins to break down, along with slightly \ncooler temperatures with the suppressed heights. \n\nTuesday and Wednesday...A trough will eject off the Pacific late ",
+  "updated": "2026-11-30T01:59:04.056725+00:00",
+  "query_preview": "..Dry weather and near normal temperatures will\ncontinue through Monday. Deep low pressure off the Pac NW coast is\ncausing strengthening winds aloft, and downslope areas just east\nof higher terrain will see gusts 25-35 mph later this evening.\nGusts to 20-35 mph will become more widespread on Monday\n",
   "analogs": [
     {
       "datetime_utc": "2013-09-24T14:58Z",
       "source_file": "FGZ_2013_24_1458.txt",
-      "similarity": 0.5167863965034485,
+      "similarity": 0.4748387336730957,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-09-08T22:42Z",
       "source_file": "FGZ_2017_08_2242.txt",
-      "similarity": 0.49243906140327454,
+      "similarity": 0.4696916341781616,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-03-17T11:47Z",
+      "source_file": "FGZ_2024_17_1147.txt",
+      "similarity": 0.45956945419311523,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-03-17T09:28Z",
+      "source_file": "FGZ_2024_17_0928.txt",
+      "similarity": 0.45956945419311523,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2009-03-20T22:18Z",
       "source_file": "FGZ_2009_20_2218.txt",
-      "similarity": 0.48217153549194336,
+      "similarity": 0.45372071862220764,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2025-10-18T22:55Z",
-      "source_file": "FGZ_2025_18_2255.txt",
-      "similarity": 0.4807460308074951,
+      "datetime_utc": "2016-09-12T03:10Z",
+      "source_file": "FGZ_2016_12_0310.txt",
+      "similarity": 0.4484633803367615,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-12-02T21:51Z",
+      "source_file": "FGZ_2019_02_2151.txt",
+      "similarity": 0.44148874282836914,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2025-10-18T19:39Z",
+      "source_file": "FGZ_2025_18_1939.txt",
+      "similarity": 0.4414762556552887,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2025-10-19T04:45Z",
       "source_file": "FGZ_2025_19_0445.txt",
-      "similarity": 0.4807460308074951,
+      "similarity": 0.4414762556552887,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2025-10-18T19:39Z",
-      "source_file": "FGZ_2025_18_1939.txt",
-      "similarity": 0.4807460308074951,
+      "datetime_utc": "2025-10-18T22:55Z",
+      "source_file": "FGZ_2025_18_2255.txt",
+      "similarity": 0.4414762556552887,
       "label": "flood",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-09-12T03:10Z",
-      "source_file": "FGZ_2016_12_0310.txt",
-      "similarity": 0.4799273610115051,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-04-15T01:25Z",
-      "source_file": "FGZ_2013_15_0125.txt",
-      "similarity": 0.47977977991104126,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-10-05T03:59Z",
-      "source_file": "FGZ_2014_05_0359.txt",
-      "similarity": 0.4760649502277374,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-10-04T22:30Z",
-      "source_file": "FGZ_2014_04_2230.txt",
-      "similarity": 0.4760649502277374,
-      "label": "severe_hail",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4845472127199173,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.45317708849906924,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202611291736-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-11-29T17:36:00Z",
-    "updated": "2026-11-29T19:21:42.376924+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202611292323-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-11-29T23:23:00Z",
+    "updated": "2026-11-30T01:59:04.056725+00:00"
   }
 }

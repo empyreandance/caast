@@ -1,9 +1,9 @@
 {
   "office": "MEG",
-  "product_id": "202611291803-KMEG-FXUS64-AFDMEG",
-  "afd_time": "2026-11-29T18:03:00Z",
+  "product_id": "202611292328-KMEG-FXUS64-AFDMEG",
+  "afd_time": "2026-11-29T23:28:00Z",
   "section_type": "long_term",
-  "updated": "2026-11-29T19:21:42.376924+00:00",
+  "updated": "2026-11-30T01:59:04.056725+00:00",
   "query_preview": "deterministic and ensemble models continue to show\nupper-level ridging building across the Lower Mississippi Valley\nwith upper-level flow transitioning to the southwest. This\npattern change will allow initially for drier weather and milder\ntemperatures to return to the area through mid-week. An uppe",
   "analogs": [
     {
@@ -35,22 +35,15 @@
       "is_severe": false
     },
     {
-      "datetime_utc": "2012-12-13T03:37Z",
-      "source_file": "MEG_2012_13_0337.txt",
-      "similarity": 0.5530508756637573,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-12-12T21:40Z",
-      "source_file": "MEG_2012_12_2140.txt",
+      "datetime_utc": "2012-12-12T23:08Z",
+      "source_file": "MEG_2012_12_2308.txt",
       "similarity": 0.5530508756637573,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-12-12T23:08Z",
-      "source_file": "MEG_2012_12_2308.txt",
+      "datetime_utc": "2012-12-12T21:40Z",
+      "source_file": "MEG_2012_12_2140.txt",
       "similarity": 0.5530508756637573,
       "label": "severe_hail",
       "is_severe": true
@@ -63,9 +56,16 @@
       "is_severe": true
     },
     {
+      "datetime_utc": "2012-12-13T03:37Z",
+      "source_file": "MEG_2012_13_0337.txt",
+      "similarity": 0.5530508756637573,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2007-03-02T16:08Z",
       "source_file": "MEG_2007_02_1608.txt",
-      "similarity": 0.548925518989563,
+      "similarity": 0.5489253997802734,
       "label": "quiet",
       "is_severe": false
     },
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.5558821201324463,
+    "mean_similarity": 0.5558821082115173,
     "n_severe": 7,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.56 below confidence floor 0.7",
-    "product_id": "202611291803-KMEG-FXUS64-AFDMEG",
-    "afd_time": "2026-11-29T18:03:00Z",
-    "updated": "2026-11-29T19:21:42.376924+00:00"
+    "product_id": "202611292328-KMEG-FXUS64-AFDMEG",
+    "afd_time": "2026-11-29T23:28:00Z",
+    "updated": "2026-11-30T01:59:04.056725+00:00"
   }
 }
