@@ -1,91 +1,91 @@
 {
   "office": "SEW",
-  "product_id": "202611302333-KSEW-FXUS66-AFDSEW",
-  "afd_time": "2026-11-30T23:33:00Z",
+  "product_id": "202612011731-KSEW-FXUS66-AFDSEW",
+  "afd_time": "2026-12-01T17:31:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-01T02:20:02.811092+00:00",
-  "query_preview": "/THURSDAY THROUGH MONDAY/...\nA weather system will cross over western Washington on Thursday,\nbringing another round of showers with snow levels around\n3500-4000 feet. Drier conditions are on track to return by\nFriday, with ridging passing over the region through much of the\nweekend. While condition",
+  "updated": "2026-12-01T21:17:02.709959+00:00",
+  "query_preview": "/THURSDAY NIGHT THROUGH MONDAY/...\nDrier conditions are favored from Thursday night through\nSaturday as high pressure builds over the weekend. This will\nalso introduce cooler temperatures as highs lower into the mid\n40s with lows in the low to mid 30s. A weak system may move\nthrough Sunday into earl",
   "analogs": [
     {
-      "datetime_utc": "2015-03-25T04:47Z",
-      "source_file": "SEW_2015_25_0447.txt",
-      "similarity": 0.5028650760650635,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-??-02T04:11Z",
-      "source_file": "SEW_2005_02_0411.txt",
-      "similarity": 0.49588215351104736,
-      "label": "quiet",
+      "datetime_utc": "2016-01-16T11:29Z",
+      "source_file": "SEW_2016_16_1129.txt",
+      "similarity": 0.41286513209342957,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-03-09T05:13Z",
-      "source_file": "SEW_2016_09_0513.txt",
-      "similarity": 0.49565884470939636,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-12-12T17:55Z",
-      "source_file": "SEW_2005_12_1755.txt",
-      "similarity": 0.495307981967926,
-      "label": "winter",
+      "datetime_utc": "2006-05-26T04:25Z",
+      "source_file": "SEW_2006_26_0425.txt",
+      "similarity": 0.4087991714477539,
+      "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-01-21T11:11Z",
       "source_file": "SEW_2005_21_1111.txt",
-      "similarity": 0.4952867329120636,
+      "similarity": 0.3937840461730957,
       "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-05-25T22:05Z",
+      "source_file": "SEW_2006_25_2205.txt",
+      "similarity": 0.3931921720504761,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-02-13T18:09Z",
+      "source_file": "SEW_2014_13_1809.txt",
+      "similarity": 0.39175212383270264,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-12-18T12:34Z",
+      "source_file": "SEW_2016_18_1234.txt",
+      "similarity": 0.39006882905960083,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2014-07-28T21:39Z",
       "source_file": "SEW_2014_28_2139.txt",
-      "similarity": 0.49329912662506104,
+      "similarity": 0.3900044560432434,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2016-01-16T11:29Z",
-      "source_file": "SEW_2016_16_1129.txt",
-      "similarity": 0.49094855785369873,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-09-12T03:25Z",
-      "source_file": "SEW_2017_12_0325.txt",
-      "similarity": 0.4886847734451294,
+      "datetime_utc": "2015-03-25T04:47Z",
+      "source_file": "SEW_2015_25_0447.txt",
+      "similarity": 0.3867080807685852,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-09-06T00:05Z",
-      "source_file": "SEW_2013_06_0005.txt",
-      "similarity": 0.48775506019592285,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2016-03-09T05:13Z",
+      "source_file": "SEW_2016_09_0513.txt",
+      "similarity": 0.3788638114929199,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2014-01-31T05:30Z",
-      "source_file": "SEW_2014_31_0530.txt",
-      "similarity": 0.486645370721817,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2013-04-01T21:48Z",
+      "source_file": "SEW_2013_01_2148.txt",
+      "similarity": 0.37699460983276367,
+      "label": "severe_hail",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4932333678007126,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.3923032432794571,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202611302333-KSEW-FXUS66-AFDSEW",
-    "afd_time": "2026-11-30T23:33:00Z",
-    "updated": "2026-12-01T02:20:02.811092+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612011731-KSEW-FXUS66-AFDSEW",
+    "afd_time": "2026-12-01T17:31:00Z",
+    "updated": "2026-12-01T21:17:02.709959+00:00"
   }
 }

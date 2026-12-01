@@ -1,91 +1,91 @@
 {
   "office": "SGF",
-  "product_id": "202612010008-KSGF-FXUS63-AFDSGF",
-  "afd_time": "2026-12-01T00:08:00Z",
+  "product_id": "202612011735-KSGF-FXUS63-AFDSGF",
+  "afd_time": "2026-12-01T17:35:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-01T02:20:02.811092+00:00",
-  "query_preview": "/WEDNESDAY THROUGH MONDAY/...\nIssued at 1200 PM CST Mon Nov 30 2026\n\nHeading into Tuesday night/midweek, the upper-level pattern\ntakes on more of a zonal flow as an upper level low pushes onto\nthe west coast and begins trekking east. Wednesday will be the\nwarmest day in the forecast period, with abo",
+  "updated": "2026-12-01T21:17:02.709959+00:00",
+  "query_preview": "/WEDNESDAY NIGHT THROUGH MONDAY/...\nIssued at 1049 AM CST Tue Dec 1 2026\n\nCloud cover will begin to increase across the Ozarks as the \nstorm system in the Desert Southwest begins to pivot and lift \nnorth across the plains late Wednesday night into Thursday \nmorning. This system will then shift to th",
   "analogs": [
+    {
+      "datetime_utc": "2021-10-01T11:58Z",
+      "source_file": "SGF_2021_01_1158.txt",
+      "similarity": 0.5156034827232361,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2021-10-01T18:06Z",
       "source_file": "SGF_2021_01_1806.txt",
-      "similarity": 0.5474693775177002,
+      "similarity": 0.5156034827232361,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2021-10-01T08:42Z",
       "source_file": "SGF_2021_01_0842.txt",
-      "similarity": 0.5474693775177002,
+      "similarity": 0.5156034827232361,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-10-01T11:58Z",
-      "source_file": "SGF_2021_01_1158.txt",
-      "similarity": 0.5474693775177002,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-11-03T05:26Z",
-      "source_file": "SGF_2014_03_0526.txt",
-      "similarity": 0.5386871099472046,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-11-02T20:51Z",
-      "source_file": "SGF_2014_02_2051.txt",
-      "similarity": 0.5386871099472046,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-11-02T23:09Z",
-      "source_file": "SGF_2014_02_2309.txt",
-      "similarity": 0.5386871099472046,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-03-25T11:27Z",
-      "source_file": "SGF_2022_25_1127.txt",
-      "similarity": 0.5373045802116394,
-      "label": "tornado",
-      "is_severe": true
     },
     {
       "datetime_utc": "2022-03-25T08:15Z",
       "source_file": "SGF_2022_25_0815_1.txt",
-      "similarity": 0.5373045802116394,
+      "similarity": 0.49957966804504395,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-01-09T23:55Z",
-      "source_file": "SGF_2018_09_2355.txt",
-      "similarity": 0.5361045002937317,
-      "label": "winter",
+      "datetime_utc": "2022-03-25T11:27Z",
+      "source_file": "SGF_2022_25_1127.txt",
+      "similarity": 0.49957966804504395,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-01-11T05:19Z",
+      "source_file": "SGF_2019_11_0519.txt",
+      "similarity": 0.4952584207057953,
+      "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-01-09T19:54Z",
-      "source_file": "SGF_2018_09_1954_1.txt",
-      "similarity": 0.5361045002937317,
-      "label": "winter",
+      "datetime_utc": "2019-01-10T21:52Z",
+      "source_file": "SGF_2019_10_2152.txt",
+      "similarity": 0.4952584207057953,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-01-10T23:40Z",
+      "source_file": "SGF_2019_10_2340.txt",
+      "similarity": 0.4952584207057953,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-10-24T17:27Z",
+      "source_file": "SGF_2018_24_1727.txt",
+      "similarity": 0.48981454968452454,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-10-24T11:15Z",
+      "source_file": "SGF_2018_24_1115.txt",
+      "similarity": 0.48981454968452454,
+      "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.5405287623405457,
+    "mean_similarity": 0.5011374145746231,
     "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.54 below confidence floor 0.7",
-    "product_id": "202612010008-KSGF-FXUS63-AFDSGF",
-    "afd_time": "2026-12-01T00:08:00Z",
-    "updated": "2026-12-01T02:20:02.811092+00:00"
+    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
+    "product_id": "202612011735-KSGF-FXUS63-AFDSGF",
+    "afd_time": "2026-12-01T17:35:00Z",
+    "updated": "2026-12-01T21:17:02.709959+00:00"
   }
 }
