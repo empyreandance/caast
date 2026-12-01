@@ -1,91 +1,91 @@
 {
   "office": "GRR",
-  "product_id": "202611300754-KGRR-FXUS63-AFDGRR",
-  "afd_time": "2026-11-30T07:54:00Z",
+  "product_id": "202611302315-KGRR-FXUS63-AFDGRR",
+  "afd_time": "2026-11-30T23:15:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-30T11:44:58.496493+00:00",
-  "query_preview": "..\nIssued at 252 AM EST Mon Nov 30 2026\n\n- Lingering Clouds with cold northwesterly flow early this week\n\nLatest satellite shows the cold front continues to fade as it \nmoves eastward. Northwesterly flow continues to take hold with \ngusty winds overnight. There are several forecast questions over \nt",
+  "updated": "2026-12-01T02:20:02.811092+00:00",
+  "query_preview": "..\nIssued at 149 PM EST Mon Nov 30 2026\n\n- Cool today and tomorrow, but warming up Wednesday and Thursday.\n\nWhile what little lake effect showers did develop last night have \ndiminished, widespread cloud cover remains in place, leading to a \nchilly and gray November afternoon throughout the lower pe",
   "analogs": [
     {
-      "datetime_utc": "2006-01-19T16:45Z",
-      "source_file": "GRR_2006_19_1645.txt",
-      "similarity": 0.3272498548030853,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2006-03-26T03:46Z",
+      "source_file": "GRR_2006_26_0346.txt",
+      "similarity": 0.36562949419021606,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2006-01-19T08:29Z",
-      "source_file": "GRR_2006_19_0829.txt",
-      "similarity": 0.3272498548030853,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2011-05-20T19:55Z",
+      "source_file": "GRR_2011_20_1955.txt",
+      "similarity": 0.3612024188041687,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2015-12-04T04:33Z",
-      "source_file": "GRR_2015_04_0433.txt",
-      "similarity": 0.323616623878479,
+      "datetime_utc": "2011-05-21T03:33Z",
+      "source_file": "GRR_2011_21_0333.txt",
+      "similarity": 0.3612024188041687,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-05-20T23:56Z",
+      "source_file": "GRR_2011_20_2356.txt",
+      "similarity": 0.3612024188041687,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-12-03T23:27Z",
+      "source_file": "GRR_2015_03_2327.txt",
+      "similarity": 0.35328683257102966,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-12-03T20:15Z",
       "source_file": "GRR_2015_03_2015.txt",
-      "similarity": 0.323616623878479,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-12-03T23:27Z",
-      "source_file": "GRR_2015_03_2327.txt",
-      "similarity": 0.323616623878479,
+      "similarity": 0.35328683257102966,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-12-03T17:31Z",
       "source_file": "GRR_2015_03_1731.txt",
-      "similarity": 0.323616623878479,
+      "similarity": 0.35328683257102966,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-03-26T03:46Z",
-      "source_file": "GRR_2006_26_0346.txt",
-      "similarity": 0.3229633867740631,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-09T08:40Z",
-      "source_file": "GRR_2007_09_0840.txt",
-      "similarity": 0.31929299235343933,
+      "datetime_utc": "2015-12-04T04:33Z",
+      "source_file": "GRR_2015_04_0433.txt",
+      "similarity": 0.35328683257102966,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-09T11:51Z",
-      "source_file": "GRR_2007_09_1151.txt",
-      "similarity": 0.31929299235343933,
-      "label": "quiet",
+      "datetime_utc": "2006-01-19T16:45Z",
+      "source_file": "GRR_2006_19_1645.txt",
+      "similarity": 0.34925782680511475,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-09T16:18Z",
-      "source_file": "GRR_2007_09_1618.txt",
-      "similarity": 0.31929299235343933,
-      "label": "quiet",
+      "datetime_utc": "2006-01-19T08:29Z",
+      "source_file": "GRR_2006_19_0829.txt",
+      "similarity": 0.34925782680511475,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.32298085689544676,
-    "n_severe": 1,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.35608997344970705,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
-    "product_id": "202611300754-KGRR-FXUS63-AFDGRR",
-    "afd_time": "2026-11-30T07:54:00Z",
-    "updated": "2026-11-30T11:44:58.496493+00:00"
+    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
+    "product_id": "202611302315-KGRR-FXUS63-AFDGRR",
+    "afd_time": "2026-11-30T23:15:00Z",
+    "updated": "2026-12-01T02:20:02.811092+00:00"
   }
 }

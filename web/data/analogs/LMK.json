@@ -1,91 +1,91 @@
 {
   "office": "LMK",
-  "product_id": "202611301112-KLMK-FXUS63-AFDLMK",
-  "afd_time": "2026-11-30T11:12:00Z",
+  "product_id": "202612010013-KLMK-FXUS63-AFDLMK",
+  "afd_time": "2026-12-01T00:13:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-30T11:44:58.496493+00:00",
-  "query_preview": "..\nIssued at 303 AM EST Mon Nov 30 2026\n\nNow through Thursday...\n\nThe storm system that brought the showers/storms to the region \ncontinues to lift off to the northeast this morning.  In the wake of \nthe system, we have plenty of low clouds hanging back across the \nregion with breezy northwest winds",
+  "updated": "2026-12-01T02:20:02.811092+00:00",
+  "query_preview": "..\nIssued at 253 PM EST Mon Nov 30 2026\n\nMonday through Tuesday Night...\n\nCurrently, we are clearing out from west to east with a low \nlingering cumulus layer east of Louisville/Campbellsville/Glasgow \nand a scattered cumulus field to the west. Temps are in the mid-40s, \nand quiet weather will persi",
   "analogs": [
     {
-      "datetime_utc": "2011-10-03T10:39Z",
-      "source_file": "LMK_2011_03_1039.txt",
-      "similarity": 0.3663051128387451,
-      "label": "quiet",
+      "datetime_utc": "2012-02-02T08:48Z",
+      "source_file": "LMK_2012_02_0848.txt",
+      "similarity": 0.3307064473628998,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-03T15:47Z",
-      "source_file": "LMK_2011_03_1547.txt",
-      "similarity": 0.3663051128387451,
-      "label": "quiet",
+      "datetime_utc": "2012-02-02T23:14Z",
+      "source_file": "LMK_2012_02_2314.txt",
+      "similarity": 0.3307064473628998,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-03T13:23Z",
-      "source_file": "LMK_2011_03_1323.txt",
-      "similarity": 0.3663051128387451,
-      "label": "quiet",
+      "datetime_utc": "2012-02-02T10:50Z",
+      "source_file": "LMK_2012_02_1050.txt",
+      "similarity": 0.3307064473628998,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-03T17:29Z",
-      "source_file": "LMK_2011_03_1729.txt",
-      "similarity": 0.3663051128387451,
-      "label": "quiet",
+      "datetime_utc": "2012-02-02T14:59Z",
+      "source_file": "LMK_2012_02_1459.txt",
+      "similarity": 0.3307064473628998,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-03T08:45Z",
-      "source_file": "LMK_2011_03_0845.txt",
-      "similarity": 0.3663051128387451,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-11-16T08:04Z",
-      "source_file": "LMK_2011_16_0804.txt",
-      "similarity": 0.3558797240257263,
-      "label": "severe_hail",
+      "datetime_utc": "2011-09-13T10:38Z",
+      "source_file": "LMK_2011_13_1038.txt",
+      "similarity": 0.32607075572013855,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2011-11-16T14:58Z",
-      "source_file": "LMK_2011_16_1458.txt",
-      "similarity": 0.3558797240257263,
-      "label": "severe_hail",
+      "datetime_utc": "2011-09-13T14:46Z",
+      "source_file": "LMK_2011_13_1446.txt",
+      "similarity": 0.32607075572013855,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-09-13T17:52Z",
+      "source_file": "LMK_2011_13_1752.txt",
+      "similarity": 0.32607075572013855,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-09-13T07:14Z",
+      "source_file": "LMK_2011_13_0714.txt",
+      "similarity": 0.32607075572013855,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-11-16T11:24Z",
       "source_file": "LMK_2011_16_1124_1.txt",
-      "similarity": 0.3558797240257263,
+      "similarity": 0.32499706745147705,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-11-16T17:19Z",
       "source_file": "LMK_2011_16_1719.txt",
-      "similarity": 0.3558797240257263,
+      "similarity": 0.32499706745147705,
       "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-08-29T16:59Z",
-      "source_file": "LMK_2008_29_1659.txt",
-      "similarity": 0.34698858857154846,
-      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.36020330488681795,
-    "n_severe": 5,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.32771029472351076,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
-    "product_id": "202611301112-KLMK-FXUS63-AFDLMK",
-    "afd_time": "2026-11-30T11:12:00Z",
-    "updated": "2026-11-30T11:44:58.496493+00:00"
+    "reason": "top-10 mean similarity 0.33 below confidence floor 0.7",
+    "product_id": "202612010013-KLMK-FXUS63-AFDLMK",
+    "afd_time": "2026-12-01T00:13:00Z",
+    "updated": "2026-12-01T02:20:02.811092+00:00"
   }
 }

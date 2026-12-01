@@ -1,91 +1,91 @@
 {
   "office": "PIH",
-  "product_id": "202611301134-KPIH-FXUS65-AFDPIH",
-  "afd_time": "2026-11-30T11:34:00Z",
+  "product_id": "202612010018-KPIH-FXUS65-AFDPIH",
+  "afd_time": "2026-12-01T00:18:00Z",
   "section_type": "discussion",
-  "updated": "2026-11-30T11:44:58.496493+00:00",
-  "query_preview": "..\nIssued at 233 AM MST Mon Nov 30 2026\n\nUpper level system pushing through eastern Idaho today with\nwidespread rain and snow. Snow levels beginning near valley\nfloors before 7 am quickly rising to around 6 thousand to 6500\nfeet through the morning into early afternoon. Heaviest snow in\nthe Sawtooth",
+  "updated": "2026-12-01T02:20:02.811092+00:00",
+  "query_preview": "..\nIssued at 247 PM MST Mon Nov 30 2026\n\nAn upper-level trough moving across eastern Idaho today\ncontinues to produce widespread cloud cover along with scattered\nrain and snow chances. Mild valley temperatures continue to\nsupport rainfall across lower elevations, with snow levels\nholding around 6,50",
   "analogs": [
+    {
+      "datetime_utc": "2006-05-17T01:41Z",
+      "source_file": "PIH_2006_17_0141.txt",
+      "similarity": 0.33967679738998413,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2006-09-13T01:34Z",
       "source_file": "PIH_2006_13_0134.txt",
-      "similarity": 0.28230005502700806,
+      "similarity": 0.3327043056488037,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2008-04-27T09:12Z",
       "source_file": "PIH_2008_27_0912.txt",
-      "similarity": 0.28168511390686035,
+      "similarity": 0.32942503690719604,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-08-09T08:34Z",
-      "source_file": "PIH_2020_09_0834.txt",
-      "similarity": 0.27225691080093384,
+      "datetime_utc": "2006-01-16T22:18Z",
+      "source_file": "PIH_2006_16_2218.txt",
+      "similarity": 0.3211773931980133,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-07-01T08:46Z",
+      "source_file": "PIH_2010_01_0846.txt",
+      "similarity": 0.3187265992164612,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-05-17T01:41Z",
-      "source_file": "PIH_2006_17_0141.txt",
-      "similarity": 0.2705646753311157,
+      "datetime_utc": "2010-06-28T09:33Z",
+      "source_file": "PIH_2010_28_0933.txt",
+      "similarity": 0.318266361951828,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-05-03T09:16Z",
-      "source_file": "PIH_2006_03_0916.txt",
-      "similarity": 0.2681424915790558,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-01-18T10:31Z",
-      "source_file": "PIH_2009_18_1031.txt",
-      "similarity": 0.2652984857559204,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-01-18T16:15Z",
-      "source_file": "PIH_2009_18_1615.txt",
-      "similarity": 0.2652984857559204,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-12-23T10:18Z",
-      "source_file": "PIH_2008_23_1018.txt",
-      "similarity": 0.2648160457611084,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-12-23T16:56Z",
-      "source_file": "PIH_2008_23_1656.txt",
-      "similarity": 0.2648160457611084,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2023-06-30T19:52Z",
-      "source_file": "PIH_2023_30_1952.txt",
-      "similarity": 0.2640678286552429,
+      "datetime_utc": "2006-06-02T15:42Z",
+      "source_file": "PIH_2006_02_1542.txt",
+      "similarity": 0.31754112243652344,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-27T19:45Z",
+      "source_file": "PIH_2010_27_1945.txt",
+      "similarity": 0.31508880853652954,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-28T02:28Z",
+      "source_file": "PIH_2010_28_0228.txt",
+      "similarity": 0.31508880853652954,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-11-02T07:42Z",
+      "source_file": "PIH_2010_02_0742.txt",
+      "similarity": 0.3146148920059204,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.2699246138334274,
-    "n_severe": 2,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.3222310125827789,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.27 below confidence floor 0.7",
-    "product_id": "202611301134-KPIH-FXUS65-AFDPIH",
-    "afd_time": "2026-11-30T11:34:00Z",
-    "updated": "2026-11-30T11:44:58.496493+00:00"
+    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
+    "product_id": "202612010018-KPIH-FXUS65-AFDPIH",
+    "afd_time": "2026-12-01T00:18:00Z",
+    "updated": "2026-12-01T02:20:02.811092+00:00"
   }
 }
