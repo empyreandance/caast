@@ -1,91 +1,91 @@
 {
   "office": "ILX",
-  "product_id": "202612011918-KILX-FXUS63-AFDILX",
-  "afd_time": "2026-12-01T19:18:00Z",
+  "product_id": "202612021124-KILX-FXUS63-AFDILX",
+  "afd_time": "2026-12-02T11:24:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-01T21:17:02.709959+00:00",
-  "query_preview": "..\nIssued at 114 PM CST Tue Dec 1 2026\n\nToday through Thursday...\nEarly this afternoon, central Illinois lies between an \nexpansive surface ridge centered along the Appalachians and low \npressure centered over the Canadian Rockies with troughing \nextending southeast into the central Great Plains. So",
+  "updated": "2026-12-02T16:55:00.611251+00:00",
+  "query_preview": "..\nIssued at 213 AM CST Wed Dec 2 2026\n\nA high pressure still sits over the eastern half of the United \nStates with southeast winds generating additional WAA and moisture \nreturn. Highs will be in the upper 50s today, then ranging in the \n60s for Thursday and Friday. Friday's highs may be overdone, ",
   "analogs": [
     {
       "datetime_utc": "2004-10-14T02:11Z",
       "source_file": "ILX_2004_14_0211.txt",
-      "similarity": 0.4686436653137207,
+      "similarity": 0.4631792902946472,
       "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T17:59Z",
+      "source_file": "ILX_2020_21_1759.txt",
+      "similarity": 0.45956289768218994,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T15:54Z",
+      "source_file": "ILX_2020_21_1554.txt",
+      "similarity": 0.45956289768218994,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T10:47Z",
+      "source_file": "ILX_2020_21_1047.txt",
+      "similarity": 0.45956289768218994,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-10-21T08:41Z",
+      "source_file": "ILX_2020_21_0841.txt",
+      "similarity": 0.45956289768218994,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-04-25T11:24Z",
       "source_file": "ILX_2008_25_1124.txt",
-      "similarity": 0.45520633459091187,
+      "similarity": 0.45499855279922485,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-11-19T20:56Z",
-      "source_file": "ILX_2013_19_2056.txt",
-      "similarity": 0.44821682572364807,
-      "label": "winter",
+      "datetime_utc": "2005-01-08T16:38Z",
+      "source_file": "ILX_2005_08_1638.txt",
+      "similarity": 0.45122408866882324,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-11-19T23:20Z",
-      "source_file": "ILX_2013_19_2320.txt",
-      "similarity": 0.44821682572364807,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-20T02:29Z",
-      "source_file": "ILX_2013_20_0229.txt",
-      "similarity": 0.44821682572364807,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-20T05:34Z",
-      "source_file": "ILX_2013_20_0534.txt",
-      "similarity": 0.44821682572364807,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-01-31T21:19Z",
-      "source_file": "ILX_2006_31_2119.txt",
-      "similarity": 0.4479224681854248,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-01-01T03:00Z",
-      "source_file": "ILX_2006_01_0300.txt",
-      "similarity": 0.4479224681854248,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-01-12T17:48Z",
-      "source_file": "ILX_2009_12_1748.txt",
-      "similarity": 0.44694018363952637,
-      "label": "winter",
+      "datetime_utc": "2005-01-08T09:05Z",
+      "source_file": "ILX_2005_08_0905.txt",
+      "similarity": 0.45122408866882324,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2009-01-12T16:38Z",
       "source_file": "ILX_2009_12_1638_1.txt",
-      "similarity": 0.44694018363952637,
+      "similarity": 0.4461072087287903,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-01-12T11:36Z",
+      "source_file": "ILX_2009_12_1136.txt",
+      "similarity": 0.4461072087287903,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4506442606449127,
-    "n_severe": 3,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.4551092028617859,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612011918-KILX-FXUS63-AFDILX",
-    "afd_time": "2026-12-01T19:18:00Z",
-    "updated": "2026-12-01T21:17:02.709959+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612021124-KILX-FXUS63-AFDILX",
+    "afd_time": "2026-12-02T11:24:00Z",
+    "updated": "2026-12-02T16:55:00.611251+00:00"
   }
 }
