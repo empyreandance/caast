@@ -1,91 +1,91 @@
 {
   "office": "PBZ",
-  "product_id": "202612031820-KPBZ-FXUS61-AFDPBZ",
-  "afd_time": "2026-12-03T18:20:00Z",
+  "product_id": "202612040600-KPBZ-FXUS61-AFDPBZ",
+  "afd_time": "2026-12-04T06:00:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-03T18:53:51.358219+00:00",
-  "query_preview": "..\nKEY MESSAGE 1... \nWarm, dry weather continues through tonight with upper ridging \nand warm advection. High temperatures will range from mid-50s to\nlow-60s. \n\n\nKEY MESSAGE 2... \nTwo rain chances are expected in the coming days: showers Friday\ninto Saturday, and more widespread rain chances Sunday ",
+  "updated": "2026-12-04T09:59:42.916752+00:00",
+  "query_preview": "..\nKEY MESSAGE 1... \nA shortwave trough will advance northeastward from the central \nCONUS today. Vorticity and moist advection in southwest flow\nahead of the main trough should result in rain overspreading the\nregion from W-E later this morning through the afternoon. A low\nlevel jet should also enh",
   "analogs": [
     {
-      "datetime_utc": "2017-08-23T09:08Z",
-      "source_file": "PBZ_2017_23_0908.txt",
-      "similarity": 0.47670257091522217,
+      "datetime_utc": "2017-08-23T11:54Z",
+      "source_file": "PBZ_2017_23_1154.txt",
+      "similarity": 0.4693579077720642,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-08-23T06:38Z",
       "source_file": "PBZ_2017_23_0638.txt",
-      "similarity": 0.47670257091522217,
+      "similarity": 0.4693579077720642,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-08-23T11:54Z",
-      "source_file": "PBZ_2017_23_1154.txt",
-      "similarity": 0.47670257091522217,
+      "datetime_utc": "2017-08-23T09:08Z",
+      "source_file": "PBZ_2017_23_0908.txt",
+      "similarity": 0.4693579077720642,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-06-06T07:21Z",
       "source_file": "PBZ_2006_06_0721.txt",
-      "similarity": 0.4648323357105255,
+      "similarity": 0.4566324055194855,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-03-16T11:38Z",
-      "source_file": "PBZ_2008_16_1138.txt",
-      "similarity": 0.46108999848365784,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-03-16T05:34Z",
-      "source_file": "PBZ_2008_16_0534.txt",
-      "similarity": 0.46108999848365784,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-03-23T17:38Z",
-      "source_file": "PBZ_2018_23_1738.txt",
-      "similarity": 0.45989924669265747,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-03-23T08:09Z",
-      "source_file": "PBZ_2018_23_0809.txt",
-      "similarity": 0.45989924669265747,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-03-23T16:37Z",
-      "source_file": "PBZ_2018_23_1637.txt",
-      "similarity": 0.45989924669265747,
+      "datetime_utc": "2018-03-22T21:49Z",
+      "source_file": "PBZ_2018_22_2149.txt",
+      "similarity": 0.4518507421016693,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2018-03-22T23:44Z",
       "source_file": "PBZ_2018_22_2344.txt",
-      "similarity": 0.45989924669265747,
+      "similarity": 0.4518507421016693,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-03-23T16:37Z",
+      "source_file": "PBZ_2018_23_1637.txt",
+      "similarity": 0.4518507421016693,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-03-23T12:21Z",
+      "source_file": "PBZ_2018_23_1221.txt",
+      "similarity": 0.4518507421016693,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-03-23T08:09Z",
+      "source_file": "PBZ_2018_23_0809.txt",
+      "similarity": 0.4518507421016693,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-03-23T17:38Z",
+      "source_file": "PBZ_2018_23_1738.txt",
+      "similarity": 0.4518507421016693,
       "label": "flood",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.46567170321941376,
-    "n_severe": 3,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.4575810581445694,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202612031820-KPBZ-FXUS61-AFDPBZ",
-    "afd_time": "2026-12-03T18:20:00Z",
-    "updated": "2026-12-03T18:53:51.358219+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612040600-KPBZ-FXUS61-AFDPBZ",
+    "afd_time": "2026-12-04T06:00:00Z",
+    "updated": "2026-12-04T09:59:42.916752+00:00"
   }
 }

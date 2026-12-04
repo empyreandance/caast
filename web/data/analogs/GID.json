@@ -1,91 +1,91 @@
 {
   "office": "GID",
-  "product_id": "202612031745-KGID-FXUS63-AFDGID",
-  "afd_time": "2026-12-03T17:45:00Z",
+  "product_id": "202612040729-KGID-FXUS63-AFDGID",
+  "afd_time": "2026-12-04T07:29:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-03T18:53:51.358219+00:00",
-  "query_preview": "..\nIssued at 335 PM CST Wed Dec 2 2026\n\nAnother pleasant day across the region today, with a mix of sun\nand high clouds, light winds, and mild temperatures in the 50s\nto near 60F. Dry/quiet weather will persist through midnight.\n\nLate tonight, our next storm system will begin to affect the\nregion as",
+  "updated": "2026-12-04T09:59:42.916752+00:00",
+  "query_preview": "..\nIssued at 425 PM CST Thu Dec 3 2026\n\n-- FORECAST CHANGES OF NOTE/BIG PICTURE COMMENTS/PRIMARY\n UNCERTAINTIES:\n\n- In the very short term (next 12-18 hours), we have hit the\n  \"fog throttle\" harder, as it now appears that at least light\n  fog will be rather widespread this evening into Fri AM...wit",
   "analogs": [
+    {
+      "datetime_utc": "2015-01-14T17:29Z",
+      "source_file": "GID_2015_14_1729.txt",
+      "similarity": 0.4100131392478943,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-01-14T09:20Z",
+      "source_file": "GID_2015_14_0920_2.txt",
+      "similarity": 0.4100131392478943,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-01-14T11:23Z",
+      "source_file": "GID_2015_14_1123.txt",
+      "similarity": 0.4100131392478943,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-12-31T12:36Z",
+      "source_file": "GID_2018_31_1236.txt",
+      "similarity": 0.4035840928554535,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-12-31T17:27Z",
+      "source_file": "GID_2018_31_1727.txt",
+      "similarity": 0.4035840928554535,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2006-10-02T08:58Z",
       "source_file": "GID_2006_02_0858.txt",
-      "similarity": 0.4720328152179718,
+      "similarity": 0.40073394775390625,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-12-09T02:12Z",
-      "source_file": "GID_2004_09_0212.txt",
-      "similarity": 0.4666692614555359,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-05-21T05:49Z",
-      "source_file": "GID_2014_21_0549.txt",
-      "similarity": 0.45945650339126587,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-05-20T21:05Z",
-      "source_file": "GID_2014_20_2105.txt",
-      "similarity": 0.45945650339126587,
+      "datetime_utc": "2005-11-26T14:46Z",
+      "source_file": "GID_2005_26_1446.txt",
+      "similarity": 0.3942165970802307,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-05-20T23:07Z",
       "source_file": "GID_2014_20_2307.txt",
-      "similarity": 0.45945650339126587,
+      "similarity": 0.39409855008125305,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-05-21T04:29Z",
       "source_file": "GID_2014_21_0429.txt",
-      "similarity": 0.45945650339126587,
+      "similarity": 0.39409855008125305,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-09-26T23:51Z",
-      "source_file": "GID_2012_26_2351.txt",
-      "similarity": 0.4556766748428345,
-      "label": "severe_hail",
+      "datetime_utc": "2014-05-20T21:05Z",
+      "source_file": "GID_2014_20_2105.txt",
+      "similarity": 0.39409855008125305,
+      "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-09-27T05:09Z",
-      "source_file": "GID_2012_27_0509.txt",
-      "similarity": 0.4556766748428345,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-09-26T20:44Z",
-      "source_file": "GID_2012_26_2044.txt",
-      "similarity": 0.4556766748428345,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-12-31T17:27Z",
-      "source_file": "GID_2018_31_1727.txt",
-      "similarity": 0.4530699849128723,
-      "label": "quiet",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.4596628099679947,
-    "n_severe": 7,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.4014453798532486,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612031745-KGID-FXUS63-AFDGID",
-    "afd_time": "2026-12-03T17:45:00Z",
-    "updated": "2026-12-03T18:53:51.358219+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612040729-KGID-FXUS63-AFDGID",
+    "afd_time": "2026-12-04T07:29:00Z",
+    "updated": "2026-12-04T09:59:42.916752+00:00"
   }
 }

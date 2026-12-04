@@ -1,91 +1,91 @@
 {
   "office": "LZK",
-  "product_id": "202612031805-KLZK-FXUS64-AFDLZK",
-  "afd_time": "2026-12-03T18:05:00Z",
+  "product_id": "202612040820-KLZK-FXUS64-AFDLZK",
+  "afd_time": "2026-12-04T08:20:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-03T18:53:51.358219+00:00",
-  "query_preview": "..\nIssued at 1212 AM CST Thu Dec 3 2026\n\nOvernight upper air analysis and satellite obs show the center of low \npressure has started its trek off the West Coast towards the Mid-\nWest. As this approaches early Thurs morning skies will become \nincreasingly cloudy. Very low ceilings within this cloud d",
+  "updated": "2026-12-04T09:59:42.916752+00:00",
+  "query_preview": "..\nIssued at 217 AM CST Fri Dec 4 2026\n\nCurrently, as of 1 AM CST (transitioning into early Friday morning) \nlatest radar does indicate a complex of showers and thunderstorms \ntracking northeastward across far eastern Arkansas which will soon \nbe east of the state. In behind the complex of rain and ",
   "analogs": [
-    {
-      "datetime_utc": "2022-08-27T19:30Z",
-      "source_file": "LZK_2022_27_1930.txt",
-      "similarity": 0.4644232988357544,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2022-08-27T23:20Z",
-      "source_file": "LZK_2022_27_2320.txt",
-      "similarity": 0.4644232988357544,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2020-11-23T05:34Z",
       "source_file": "LZK_2020_23_0534.txt",
-      "similarity": 0.45929980278015137,
+      "similarity": 0.44385963678359985,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2020-11-22T20:16Z",
       "source_file": "LZK_2020_22_2016.txt",
-      "similarity": 0.45929980278015137,
+      "similarity": 0.44385963678359985,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-18T19:49Z",
-      "source_file": "LZK_2021_18_1949.txt",
-      "similarity": 0.4589329957962036,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2007-01-19T23:36Z",
+      "source_file": "LZK_2007_19_2336_1.txt",
+      "similarity": 0.43105465173721313,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2021-03-18T08:01Z",
-      "source_file": "LZK_2021_18_0801.txt",
-      "similarity": 0.4589329957962036,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-09-20T20:11Z",
-      "source_file": "LZK_2005_20_2011.txt",
-      "similarity": 0.45537036657333374,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2019-05-11T20:12Z",
-      "source_file": "LZK_2019_11_2012.txt",
-      "similarity": 0.4539526700973511,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2007-01-19T20:57Z",
+      "source_file": "LZK_2007_19_2057.txt",
+      "similarity": 0.43105465173721313,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2019-05-12T06:12Z",
       "source_file": "LZK_2019_12_0612.txt",
-      "similarity": 0.4539526700973511,
+      "similarity": 0.43006670475006104,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2019-05-11T23:55Z",
       "source_file": "LZK_2019_11_2355.txt",
-      "similarity": 0.4539526700973511,
+      "similarity": 0.43006670475006104,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-05-11T20:12Z",
+      "source_file": "LZK_2019_11_2012.txt",
+      "similarity": 0.43006670475006104,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-01-13T20:08Z",
+      "source_file": "LZK_2005_13_2008_1.txt",
+      "similarity": 0.4288899004459381,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-08-27T23:20Z",
+      "source_file": "LZK_2022_27_2320.txt",
+      "similarity": 0.4277632236480713,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2022-08-27T19:30Z",
+      "source_file": "LZK_2022_27_1930.txt",
+      "similarity": 0.4277632236480713,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 1.0,
-    "mean_similarity": 0.45825405716896056,
-    "n_severe": 10,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.43244450390338895,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612031805-KLZK-FXUS64-AFDLZK",
-    "afd_time": "2026-12-03T18:05:00Z",
-    "updated": "2026-12-03T18:53:51.358219+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612040820-KLZK-FXUS64-AFDLZK",
+    "afd_time": "2026-12-04T08:20:00Z",
+    "updated": "2026-12-04T09:59:42.916752+00:00"
   }
 }

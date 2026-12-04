@@ -1,91 +1,91 @@
 {
   "office": "MFR",
-  "product_id": "202612031801-KMFR-FXUS66-AFDMFR",
-  "afd_time": "2026-12-03T18:01:00Z",
+  "product_id": "202612040959-KMFR-FXUS66-AFDMFR",
+  "afd_time": "2026-12-04T09:59:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-03T18:53:51.358219+00:00",
-  "query_preview": "..\n\nGlobal deterministic models remain in fairly good agreement on \nthe track of the upper low coming into the PacNW today. This is a \nstacked low with good dynamics in place. However, there are some \nnotable differences in play. For example, ensembles from the EC \nand GFS indicate notable differenc",
+  "updated": "2026-12-04T09:59:42.916752+00:00",
+  "query_preview": "..Radar imagery early this morning shows an area of\nlight rain and mountain snow (above 4000 ft) moving from Curry and\nJosephine counties into northwestern California, including western\nSiskiyou County. A little curl in the reflectivity on the north \nside of this area marks the center of the surface",
   "analogs": [
     {
       "datetime_utc": "2011-08-15T03:40Z",
       "source_file": "MFR_2011_15_0340.txt",
-      "similarity": 0.4645022749900818,
+      "similarity": 0.44333893060684204,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-06-19T15:36Z",
-      "source_file": "MFR_2007_19_1536_1.txt",
-      "similarity": 0.4524284601211548,
+      "datetime_utc": "2009-08-18T03:50Z",
+      "source_file": "MFR_2009_18_0350.txt",
+      "similarity": 0.4415537118911743,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-06-19T09:34Z",
-      "source_file": "MFR_2007_19_0934.txt",
-      "similarity": 0.4524284601211548,
-      "label": "quiet",
+      "datetime_utc": "2008-02-01T04:39Z",
+      "source_file": "MFR_2008_01_0439.txt",
+      "similarity": 0.4372546374797821,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-02-29T22:02Z",
+      "source_file": "MFR_2008_29_2202.txt",
+      "similarity": 0.4372546374797821,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-04-17T08:00Z",
+      "source_file": "MFR_2009_17_0800.txt",
+      "similarity": 0.43444305658340454,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-04-13T21:36Z",
       "source_file": "MFR_2005_13_2136.txt",
-      "similarity": 0.4447234272956848,
+      "similarity": 0.4326486587524414,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-07-12T09:57Z",
-      "source_file": "MFR_2007_12_0957.txt",
-      "similarity": 0.4437907934188843,
+      "datetime_utc": "2015-08-26T04:03Z",
+      "source_file": "MFR_2015_26_0403.txt",
+      "similarity": 0.43199267983436584,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-06-11T16:51Z",
+      "source_file": "MFR_2008_11_1651.txt",
+      "similarity": 0.4302810728549957,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-01-09T22:32Z",
+      "source_file": "MFR_2004_09_2232.txt",
+      "similarity": 0.4241231083869934,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-08-02T15:59Z",
+      "source_file": "MFR_2008_02_1559.txt",
+      "similarity": 0.423867791891098,
       "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-07-12T16:06Z",
-      "source_file": "MFR_2007_12_1606.txt",
-      "similarity": 0.4437907934188843,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-05-16T10:23Z",
-      "source_file": "MFR_2005_16_1023.txt",
-      "similarity": 0.4408227503299713,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-11-05T04:32Z",
-      "source_file": "MFR_2008_05_0432.txt",
-      "similarity": 0.43648841977119446,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-11-04T22:15Z",
-      "source_file": "MFR_2008_04_2215.txt",
-      "similarity": 0.43648841977119446,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-11-13T10:51Z",
-      "source_file": "MFR_2005_13_1051.txt",
-      "similarity": 0.43500685691833496,
-      "label": "quiet",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.445047065615654,
-    "n_severe": 3,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.43367582857608794,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612031801-KMFR-FXUS66-AFDMFR",
-    "afd_time": "2026-12-03T18:01:00Z",
-    "updated": "2026-12-03T18:53:51.358219+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612040959-KMFR-FXUS66-AFDMFR",
+    "afd_time": "2026-12-04T09:59:00Z",
+    "updated": "2026-12-04T09:59:42.916752+00:00"
   }
 }
