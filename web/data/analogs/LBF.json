@@ -1,91 +1,91 @@
 {
   "office": "LBF",
-  "product_id": "202612041728-KLBF-FXUS63-AFDLBF",
-  "afd_time": "2026-12-04T17:28:00Z",
+  "product_id": "202612042330-KLBF-FXUS63-AFDLBF",
+  "afd_time": "2026-12-04T23:30:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-04T19:12:52.037169+00:00",
-  "query_preview": "/SUNDAY THROUGH THURSDAY/...\nIssued at 229 AM CST Fri Dec 4 2026\n\nThe precipitation continues into Sunday morning, though any \naccumulations are expected to remain light as the system begins to \nquickly depart by late morning. Dry conditions return for the entire \narea by late afternoon, and this sh",
+  "updated": "2026-12-05T01:54:47.673468+00:00",
+  "query_preview": "/SUNDAY THROUGH FRIDAY/...\nIssued at 156 PM CST Fri Dec 4 2026\n\nThe precipitation continues into Sunday morning, ending from north \nto south by early afternoon as the northern stream trough pushes \ninto the region. Cold air advection will support a changeover to \nsnow for areas near and south of I80",
   "analogs": [
+    {
+      "datetime_utc": "2012-10-02T20:49Z",
+      "source_file": "LBF_2012_02_2049.txt",
+      "similarity": 0.47104519605636597,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-02T23:43Z",
+      "source_file": "LBF_2012_02_2343.txt",
+      "similarity": 0.47104519605636597,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-03T05:39Z",
+      "source_file": "LBF_2012_03_0539.txt",
+      "similarity": 0.47104519605636597,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-05-24T18:35Z",
+      "source_file": "LBF_2004_24_1835.txt",
+      "similarity": 0.46832433342933655,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-11-15T23:26Z",
+      "source_file": "LBF_2012_15_2326.txt",
+      "similarity": 0.467659056186676,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2012-11-15T21:12Z",
       "source_file": "LBF_2012_15_2112.txt",
-      "similarity": 0.5048619508743286,
+      "similarity": 0.467659056186676,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2012-11-16T05:20Z",
       "source_file": "LBF_2012_16_0520.txt",
-      "similarity": 0.5048619508743286,
+      "similarity": 0.467659056186676,
       "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-11-15T23:26Z",
-      "source_file": "LBF_2012_15_2326.txt",
-      "similarity": 0.5048619508743286,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-30T12:14Z",
-      "source_file": "LBF_2013_30_1214.txt",
-      "similarity": 0.4966385066509247,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-30T09:55Z",
-      "source_file": "LBF_2013_30_0955_1.txt",
-      "similarity": 0.4966385066509247,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-01-20T19:03Z",
-      "source_file": "LBF_2012_20_1903.txt",
-      "similarity": 0.493243932723999,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-01-20T11:42Z",
-      "source_file": "LBF_2012_20_1142.txt",
-      "similarity": 0.493243932723999,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-01-20T17:30Z",
-      "source_file": "LBF_2012_20_1730.txt",
-      "similarity": 0.493243932723999,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-01-20T09:29Z",
-      "source_file": "LBF_2012_20_0929_1.txt",
-      "similarity": 0.493243932723999,
-      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-08-12T20:19Z",
       "source_file": "LBF_2007_12_2019.txt",
-      "similarity": 0.49147528409957886,
+      "similarity": 0.46422919631004333,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-12-17T09:09Z",
+      "source_file": "LBF_2007_17_0909.txt",
+      "similarity": 0.4641786217689514,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-01-02T21:14Z",
+      "source_file": "LBF_2005_02_2114.txt",
+      "similarity": 0.46022486686706543,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.49723138809204104,
-    "n_severe": 1,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.46730697751045225,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612041728-KLBF-FXUS63-AFDLBF",
-    "afd_time": "2026-12-04T17:28:00Z",
-    "updated": "2026-12-04T19:12:52.037169+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612042330-KLBF-FXUS63-AFDLBF",
+    "afd_time": "2026-12-04T23:30:00Z",
+    "updated": "2026-12-05T01:54:47.673468+00:00"
   }
 }

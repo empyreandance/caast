@@ -1,91 +1,91 @@
 {
   "office": "PIH",
-  "product_id": "202612041808-KPIH-FXUS65-AFDPIH",
-  "afd_time": "2026-12-04T18:08:00Z",
+  "product_id": "202612050006-KPIH-FXUS65-AFDPIH",
+  "afd_time": "2026-12-05T00:06:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-04T19:12:52.037169+00:00",
-  "query_preview": "..\nIssued at 235 AM MST Fri Dec 4 2026\n\nWinter Storm Warnings and Winter Weather Advisories still in\neffect today, tonight and Saturday across much of the region as\nupper low and cold front progress east. Main problem with\nforecast is deciding on onset of cold air in the Eastern Magic\nValley and Sna",
+  "updated": "2026-12-05T01:54:47.673468+00:00",
+  "query_preview": "..\nIssued at 1135 AM MST Fri Dec 4 2026\n\nThe forecast continues to change, including some more \"drastic\nchanges\" along the 15/84/86 corridor south and east into the\nhighlands. The heavier band of precipitation continues basically\nfrom the eastern highlands southwest across the Upper Snake\nPlain thro",
   "analogs": [
+    {
+      "datetime_utc": "2006-06-02T15:42Z",
+      "source_file": "PIH_2006_02_1542.txt",
+      "similarity": 0.33794188499450684,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2008-04-27T09:12Z",
       "source_file": "PIH_2008_27_0912.txt",
-      "similarity": 0.36684030294418335,
+      "similarity": 0.3321036100387573,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-07-27T19:45Z",
+      "source_file": "PIH_2010_27_1945.txt",
+      "similarity": 0.3241652250289917,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-28T02:28Z",
+      "source_file": "PIH_2010_28_0228.txt",
+      "similarity": 0.3241652250289917,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-01-20T16:52Z",
+      "source_file": "PIH_2010_20_1652.txt",
+      "similarity": 0.3173253536224365,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-01-20T10:22Z",
+      "source_file": "PIH_2010_20_1022.txt",
+      "similarity": 0.3173253536224365,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-02-13T10:17Z",
+      "source_file": "PIH_2010_13_1017.txt",
+      "similarity": 0.3160656690597534,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2025-08-08T04:38Z",
       "source_file": "PIH_2025_08_0438.txt",
-      "similarity": 0.3646854758262634,
+      "similarity": 0.31511926651000977,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2025-08-07T23:49Z",
       "source_file": "PIH_2025_07_2349.txt",
-      "similarity": 0.3646854758262634,
+      "similarity": 0.31511926651000977,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-04-18T09:33Z",
-      "source_file": "PIH_2004_18_0933.txt",
-      "similarity": 0.3547811806201935,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-01-16T22:18Z",
-      "source_file": "PIH_2006_16_2218.txt",
-      "similarity": 0.35346007347106934,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-07-01T08:46Z",
-      "source_file": "PIH_2010_01_0846.txt",
-      "similarity": 0.35249248147010803,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-07-28T02:28Z",
-      "source_file": "PIH_2010_28_0228.txt",
-      "similarity": 0.35028931498527527,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-07-27T19:45Z",
-      "source_file": "PIH_2010_27_1945.txt",
-      "similarity": 0.35028931498527527,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-11T19:26Z",
-      "source_file": "PIH_2009_11_1926.txt",
-      "similarity": 0.3467743694782257,
-      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-05-17T01:41Z",
       "source_file": "PIH_2006_17_0141.txt",
-      "similarity": 0.34526923298835754,
+      "similarity": 0.31460535526275635,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.35495672225952146,
-    "n_severe": 6,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.321393620967865,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
-    "product_id": "202612041808-KPIH-FXUS65-AFDPIH",
-    "afd_time": "2026-12-04T18:08:00Z",
-    "updated": "2026-12-04T19:12:52.037169+00:00"
+    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
+    "product_id": "202612050006-KPIH-FXUS65-AFDPIH",
+    "afd_time": "2026-12-05T00:06:00Z",
+    "updated": "2026-12-05T01:54:47.673468+00:00"
   }
 }

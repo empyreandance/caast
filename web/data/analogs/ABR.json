@@ -1,91 +1,91 @@
 {
   "office": "ABR",
-  "product_id": "202612041721-KABR-FXUS63-AFDABR-AAB",
-  "afd_time": "2026-12-04T17:21:00Z",
+  "product_id": "202612042349-KABR-FXUS63-AFDABR-AAA",
+  "afd_time": "2026-12-04T23:49:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-04T19:12:52.037169+00:00",
-  "query_preview": "..\nIssued at 1242 AM CST Fri Dec 4 2026\n\nAs of 12:30 AM CST, temperatures across the area are in the mid 30s. \nWinds are out of the northeast and generally less than 5 mph. Cloud \ncover will continue as the low to our south continues to circulate \nand slowly move northeast. \n\nThe challenge for the f",
+  "updated": "2026-12-05T01:54:47.673468+00:00",
+  "query_preview": "..\nIssued at 145 PM CST Fri Dec 4 2026\n\nRain has exited the forecast area this afternoon, but low clouds \nsticking around over parts of eastern South Dakota may produce \nsome lingering drizzle over the next couple of hours. Further \nwest, a broken mid-cloud deck is in place, and the threat for \nany ",
   "analogs": [
     {
-      "datetime_utc": "2012-10-16T09:16Z",
-      "source_file": "ABR_2012_16_0916.txt",
-      "similarity": 0.4981549084186554,
+      "datetime_utc": "2007-03-08T16:10Z",
+      "source_file": "ABR_2007_08_1610.txt",
+      "similarity": 0.4963703453540802,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-02-25T20:58Z",
+      "source_file": "ABR_2005_25_2058.txt",
+      "similarity": 0.494505375623703,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-15T20:04Z",
+      "source_file": "ABR_2012_15_2004.txt",
+      "similarity": 0.49005281925201416,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-10-16T01:27Z",
       "source_file": "ABR_2012_16_0127.txt",
-      "similarity": 0.4981549084186554,
+      "similarity": 0.49005281925201416,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-10-15T20:04Z",
-      "source_file": "ABR_2012_15_2004.txt",
-      "similarity": 0.4981549084186554,
+      "datetime_utc": "2012-10-16T09:16Z",
+      "source_file": "ABR_2012_16_0916.txt",
+      "similarity": 0.49005281925201416,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-02-25T20:58Z",
-      "source_file": "ABR_2005_25_2058.txt",
-      "similarity": 0.4897160530090332,
-      "label": "quiet",
+      "datetime_utc": "2019-09-01T08:39Z",
+      "source_file": "ABR_2019_01_0839.txt",
+      "similarity": 0.48317721486091614,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-03-09T20:52Z",
+      "source_file": "ABR_2009_09_2052.txt",
+      "similarity": 0.4829992651939392,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-03-08T16:10Z",
-      "source_file": "ABR_2007_08_1610.txt",
-      "similarity": 0.4869246482849121,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-11-09T01:32Z",
-      "source_file": "ABR_2009_09_0132.txt",
-      "similarity": 0.48560991883277893,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-11-08T20:30Z",
-      "source_file": "ABR_2009_08_2030.txt",
-      "similarity": 0.48560991883277893,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-10-29T09:23Z",
-      "source_file": "ABR_2021_29_0923.txt",
-      "similarity": 0.4830321967601776,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-10-29T20:31Z",
-      "source_file": "ABR_2021_29_2031.txt",
-      "similarity": 0.4830321967601776,
-      "label": "quiet",
+      "datetime_utc": "2009-03-10T00:40Z",
+      "source_file": "ABR_2009_10_0040.txt",
+      "similarity": 0.4829992651939392,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-05-07T20:38Z",
       "source_file": "ABR_2016_07_2038.txt",
-      "similarity": 0.48104721307754517,
+      "similarity": 0.4812963604927063,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-05-08T08:46Z",
+      "source_file": "ABR_2016_08_0846.txt",
+      "similarity": 0.4812963604927063,
       "label": "severe_hail",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.48894368708133695,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.4872802644968033,
+    "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202612041721-KABR-FXUS63-AFDABR-AAB",
-    "afd_time": "2026-12-04T17:21:00Z",
-    "updated": "2026-12-04T19:12:52.037169+00:00"
+    "product_id": "202612042349-KABR-FXUS63-AFDABR-AAA",
+    "afd_time": "2026-12-04T23:49:00Z",
+    "updated": "2026-12-05T01:54:47.673468+00:00"
   }
 }
