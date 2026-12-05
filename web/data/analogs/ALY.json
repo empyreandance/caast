@@ -1,91 +1,91 @@
 {
   "office": "ALY",
-  "product_id": "202612050632-KALY-FXUS61-AFDALY",
-  "afd_time": "2026-12-05T06:32:00Z",
+  "product_id": "202612051907-KALY-FXUS61-AFDALY",
+  "afd_time": "2026-12-05T19:07:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-05T10:50:23.131021+00:00",
-  "query_preview": "..\n\nKEY MESSAGE 1... \n\nRegional radar imagery shows areas of light to moderate rainfall \nmoving to the east-northeast across the region. Short range model \nguidance indicates that much of the rain will be east of the region \nby 7 AM. Total rainfall amounts are expected to range from 0.1-0.25 \ninches",
+  "updated": "2026-12-05T19:21:23.644379+00:00",
+  "query_preview": "..\nKEY MESSAGE 1... \n\nCurrent KENX radar shows some isolated to scattered showers entering \nfrom the northwest due to subtle forcing from the passing shortwave \nand moisture off the Great Lakes. With the low pressure system now \noff the Canadian maritime, much of the region in the warm sector of \nth",
   "analogs": [
+    {
+      "datetime_utc": "2024-08-19T07:30Z",
+      "source_file": "ALY_2024_19_0730.txt",
+      "similarity": 0.4433242380619049,
+      "label": "severe_hail",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2024-08-18T23:38Z",
       "source_file": "ALY_2024_18_2338.txt",
-      "similarity": 0.41741424798965454,
+      "similarity": 0.4433242380619049,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2024-08-18T19:58Z",
+      "source_file": "ALY_2024_18_1958.txt",
+      "similarity": 0.4433242380619049,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2024-08-19T02:33Z",
       "source_file": "ALY_2024_19_0233.txt",
-      "similarity": 0.41741424798965454,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-08-19T07:30Z",
-      "source_file": "ALY_2024_19_0730.txt",
-      "similarity": 0.41741424798965454,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-08-18T19:58Z",
-      "source_file": "ALY_2024_18_1958.txt",
-      "similarity": 0.41741424798965454,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-03-05T09:55Z",
-      "source_file": "ALY_2005_05_0955.txt",
-      "similarity": 0.4122050404548645,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-10-09T21:41Z",
-      "source_file": "ALY_2005_09_2141.txt",
-      "similarity": 0.41140905022621155,
+      "similarity": 0.4433242380619049,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-10-10T01:56Z",
       "source_file": "ALY_2005_10_0156.txt",
-      "similarity": 0.41140905022621155,
+      "similarity": 0.4363003373146057,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-08-17T23:31Z",
-      "source_file": "ALY_2023_17_2331.txt",
-      "similarity": 0.4099772274494171,
-      "label": "tornado",
+      "datetime_utc": "2005-10-09T21:41Z",
+      "source_file": "ALY_2005_09_2141.txt",
+      "similarity": 0.4363003373146057,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-08-18T05:40Z",
-      "source_file": "ALY_2023_18_0540.txt",
-      "similarity": 0.4099772274494171,
+      "datetime_utc": "2005-03-05T09:55Z",
+      "source_file": "ALY_2005_05_0955.txt",
+      "similarity": 0.4316827654838562,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2023-08-18T05:25Z",
-      "source_file": "ALY_2023_18_0525.txt",
-      "similarity": 0.4099772274494171,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2021-07-20T01:45Z",
+      "source_file": "ALY_2021_20_0145.txt",
+      "similarity": 0.42869824171066284,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-07-20T04:52Z",
+      "source_file": "ALY_2021_20_0452.txt",
+      "similarity": 0.42869824171066284,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-07-20T05:44Z",
+      "source_file": "ALY_2021_20_0544.txt",
+      "similarity": 0.42869824171066284,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.4134611815214157,
-    "n_severe": 5,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4363675117492676,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612050632-KALY-FXUS61-AFDALY",
-    "afd_time": "2026-12-05T06:32:00Z",
-    "updated": "2026-12-05T10:50:23.131021+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612051907-KALY-FXUS61-AFDALY",
+    "afd_time": "2026-12-05T19:07:00Z",
+    "updated": "2026-12-05T19:21:23.644379+00:00"
   }
 }

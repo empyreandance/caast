@@ -1,91 +1,91 @@
 {
   "office": "MSO",
-  "product_id": "202612042048-KMSO-FXUS65-AFDMSO",
-  "afd_time": "2026-12-04T20:48:00Z",
+  "product_id": "202612051057-KMSO-FXUS65-AFDMSO",
+  "afd_time": "2026-12-05T10:57:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-05T01:54:47.673468+00:00",
-  "query_preview": "..\n\nKEY MESSAGES:\n\n-  Wintry impacts continue from central Idaho to western Montana\n   through Friday night from light snow. \n\n-  Drier weather with freezing fog potential this weekend. \n\n-  Pattern Change starting next Wednesday with accumulating snow\n   in both mountain and valleys at times that c",
+  "updated": "2026-12-05T19:21:23.644379+00:00",
+  "query_preview": "..\n\nKEY MESSAGES:\n\n- Lingering mountain snow tapers this morning; \n  Bitterroot/Sapphire Advisory continues until 9 AM MST.\n\n- High pressure Sunday brings clearing, cold temperatures, and \n  morning valley freezing fog/low stratus.\n\n- Prolonged storm cycle begins Tuesday night with fluctuating snow\n",
   "analogs": [
     {
       "datetime_utc": "2005-10-24T23:35Z",
       "source_file": "MSO_2005_24_2335.txt",
-      "similarity": 0.36831384897232056,
+      "similarity": 0.38190585374832153,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-12-19T17:00Z",
-      "source_file": "MSO_2009_19_1700.txt",
-      "similarity": 0.36674627661705017,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2024-07-30T19:44Z",
-      "source_file": "MSO_2024_30_1944.txt",
-      "similarity": 0.355449914932251,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-07-31T08:20Z",
-      "source_file": "MSO_2024_31_0820.txt",
-      "similarity": 0.355449914932251,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-03-25T03:37Z",
-      "source_file": "MSO_2008_25_0337.txt",
-      "similarity": 0.35383984446525574,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-03-24T20:50Z",
-      "source_file": "MSO_2008_24_2050.txt",
-      "similarity": 0.35383984446525574,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2021-01-05T21:45Z",
       "source_file": "MSO_2021_05_2145.txt",
-      "similarity": 0.35277247428894043,
+      "similarity": 0.38085702061653137,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-04-18T13:57Z",
-      "source_file": "MSO_2004_18_1357.txt",
-      "similarity": 0.35272079706192017,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-04-18T08:58Z",
-      "source_file": "MSO_2004_18_0858.txt",
-      "similarity": 0.35272079706192017,
-      "label": "quiet",
+      "datetime_utc": "2009-12-19T17:00Z",
+      "source_file": "MSO_2009_19_1700.txt",
+      "similarity": 0.3792685866355896,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2012-03-31T17:50Z",
       "source_file": "MSO_2012_31_1750.txt",
-      "similarity": 0.35188940167427063,
+      "similarity": 0.37871766090393066,
       "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-06-28T20:53Z",
+      "source_file": "MSO_2004_28_2053_1.txt",
+      "similarity": 0.37504857778549194,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-01-05T21:34Z",
+      "source_file": "MSO_2006_05_2134.txt",
+      "similarity": 0.3725799024105072,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-01-06T04:26Z",
+      "source_file": "MSO_2006_06_0426.txt",
+      "similarity": 0.3725799024105072,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-06-20T09:44Z",
+      "source_file": "MSO_2018_20_0944.txt",
+      "similarity": 0.37119147181510925,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-12-14T03:10Z",
+      "source_file": "MSO_2008_14_0310.txt",
+      "similarity": 0.36891481280326843,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2024-07-31T08:20Z",
+      "source_file": "MSO_2024_31_0820.txt",
+      "similarity": 0.3660067319869995,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.35637431144714354,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.3747070521116257,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
-    "product_id": "202612042048-KMSO-FXUS65-AFDMSO",
-    "afd_time": "2026-12-04T20:48:00Z",
-    "updated": "2026-12-05T01:54:47.673468+00:00"
+    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
+    "product_id": "202612051057-KMSO-FXUS65-AFDMSO",
+    "afd_time": "2026-12-05T10:57:00Z",
+    "updated": "2026-12-05T19:21:23.644379+00:00"
   }
 }

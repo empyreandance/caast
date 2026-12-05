@@ -1,91 +1,91 @@
 {
   "office": "DDC",
-  "product_id": "202612051015-KDDC-FXUS63-AFDDDC",
-  "afd_time": "2026-12-05T10:15:00Z",
+  "product_id": "202612051830-KDDC-FXUS63-AFDDDC",
+  "afd_time": "2026-12-05T18:30:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-05T10:50:23.131021+00:00",
-  "query_preview": "..\nIssued at 1223 AM CST Sat Dec 5 2026\n\nLate night water vapor loop and RAP analysis showed a significant \nupper level low pressure area centered near Salt Lake City. This \nstorm will take a track that will favor moderate to potentially heavy \nprecipitation across much of western Kansas. This much ",
+  "updated": "2026-12-05T19:21:23.644379+00:00",
+  "query_preview": "..\nIssued at 1225 PM CST Sat Dec 5 2026\n\nThe upper-level low is centered over the Utah/Colorado border. The \nrest of the synoptic pattern aloft is quiet, but the singular low is \nenough to keep the forecast cycle very busy. It still appears to be \na slam dunk for widespread precipitation for the ent",
   "analogs": [
     {
-      "datetime_utc": "2012-06-16T00:01Z",
-      "source_file": "DDC_2012_16_0001.txt",
-      "similarity": 0.42610034346580505,
-      "label": "tornado",
+      "datetime_utc": "2010-01-22T21:22Z",
+      "source_file": "DDC_2010_22_2122.txt",
+      "similarity": 0.4477836787700653,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-08-29T18:06Z",
+      "source_file": "DDC_2004_29_1806.txt",
+      "similarity": 0.4416382908821106,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-03-25T05:46Z",
       "source_file": "DDC_2015_25_0546.txt",
-      "similarity": 0.42465299367904663,
+      "similarity": 0.43633806705474854,
       "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-01-22T21:22Z",
-      "source_file": "DDC_2010_22_2122.txt",
-      "similarity": 0.42314526438713074,
-      "label": "winter",
-      "is_severe": false
     },
     {
       "datetime_utc": "2006-04-15T19:45Z",
       "source_file": "DDC_2006_15_1945.txt",
-      "similarity": 0.4212811589241028,
+      "similarity": 0.4353051781654358,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-11-09T08:05Z",
-      "source_file": "DDC_2024_09_0805.txt",
-      "similarity": 0.4193967282772064,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2024-11-09T10:24Z",
-      "source_file": "DDC_2024_09_1024.txt",
-      "similarity": 0.4193967282772064,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-05-18T01:37Z",
-      "source_file": "DDC_2021_18_0137.txt",
-      "similarity": 0.41808652877807617,
+      "datetime_utc": "2012-06-16T00:01Z",
+      "source_file": "DDC_2012_16_0001.txt",
+      "similarity": 0.4347977936267853,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-08-29T18:06Z",
-      "source_file": "DDC_2004_29_1806.txt",
-      "similarity": 0.417137086391449,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2013-11-15T17:25Z",
+      "source_file": "DDC_2013_15_1725.txt",
+      "similarity": 0.433112233877182,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2012-06-19T05:50Z",
-      "source_file": "DDC_2012_19_0550.txt",
-      "similarity": 0.41534948348999023,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2013-11-15T12:54Z",
+      "source_file": "DDC_2013_15_1254.txt",
+      "similarity": 0.433112233877182,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2012-06-19T09:05Z",
-      "source_file": "DDC_2012_19_0905.txt",
-      "similarity": 0.41534948348999023,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2013-11-15T19:00Z",
+      "source_file": "DDC_2013_15_1900.txt",
+      "similarity": 0.433112233877182,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-11-15T10:20Z",
+      "source_file": "DDC_2013_15_1020.txt",
+      "similarity": 0.433112233877182,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-11-15T10:16Z",
+      "source_file": "DDC_2013_15_1016.txt",
+      "similarity": 0.433112233877182,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4199895799160004,
-    "n_severe": 6,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.43614241778850554,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612051015-KDDC-FXUS63-AFDDDC",
-    "afd_time": "2026-12-05T10:15:00Z",
-    "updated": "2026-12-05T10:50:23.131021+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612051830-KDDC-FXUS63-AFDDDC",
+    "afd_time": "2026-12-05T18:30:00Z",
+    "updated": "2026-12-05T19:21:23.644379+00:00"
   }
 }
