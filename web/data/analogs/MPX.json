@@ -1,91 +1,92 @@
 {
   "office": "MPX",
-  "product_id": "202612052340-KMPX-FXUS63-AFDMPX",
-  "afd_time": "2026-12-05T23:40:00Z",
+  "product_id": "202612060716-KMPX-FXUS63-AFDMPX",
+  "afd_time": "2026-12-06T07:16:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-06T01:46:32.004514+00:00",
-  "query_preview": "..\nIssued at 148 PM CST Sat Dec 5 2026\n\nOngoing low level clouds and areas have fog continue to persist into \nthe afternoon as satellite imagery shows widespread cloud cover \nacross the MPX CWA, with cloud bases generally under 2000ft. Radar \nhas continued to show light echoes across much of western",
+  "updated": "2026-12-06T10:30:31.104067+00:00",
+  "query_preview": "..\nIssued at 115 AM CST Sun Dec 6 2026\n\nThe Upper Midwest remains socked into the persistent soupy weather \nscenario, with widespread low stratus, areas of dense fog, and \npockets of drizzle. Surface observations reveal uniform temperatures \nin the upper 30s/lower 40s along with associated dew point",
   "analogs": [
     {
       "datetime_utc": "2006-04-16T08:35Z",
       "source_file": "MPX_2006_16_0835.txt",
-      "similarity": 0.6785763502120972,
+      "similarity": 0.8123947978019714,
       "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-06-25T20:37Z",
+      "source_file": "MPX_2010_25_2037.txt",
+      "similarity": 0.8120355606079102,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-06-04T08:37Z",
+      "source_file": "MPX_2005_04_0837.txt",
+      "similarity": 0.805597186088562,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-11T08:22Z",
       "source_file": "MPX_2010_11_0822.txt",
-      "similarity": 0.669690728187561,
+      "similarity": 0.805057942867279,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-11T17:47Z",
       "source_file": "MPX_2010_11_1747.txt",
-      "similarity": 0.669690728187561,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-11-17T09:29Z",
-      "source_file": "MPX_2005_17_0929.txt",
-      "similarity": 0.6687644720077515,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-06-04T08:37Z",
-      "source_file": "MPX_2005_04_0837.txt",
-      "similarity": 0.6672810316085815,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-06-25T20:37Z",
-      "source_file": "MPX_2010_25_2037.txt",
-      "similarity": 0.6628214120864868,
+      "similarity": 0.805057942867279,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-07-13T20:20Z",
       "source_file": "MPX_2010_13_2020.txt",
-      "similarity": 0.6610509157180786,
+      "similarity": 0.746921181678772,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-07-14T00:01Z",
       "source_file": "MPX_2010_14_0001.txt",
-      "similarity": 0.6610509157180786,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-08-01T20:00Z",
-      "source_file": "MPX_2010_01_2000.txt",
-      "similarity": 0.6488434076309204,
+      "similarity": 0.746921181678772,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-09-22T20:10Z",
       "source_file": "MPX_2006_22_2010.txt",
-      "similarity": 0.6436284780502319,
+      "similarity": 0.7296667695045471,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T09:22Z",
+      "source_file": "MPX_2012_19_0922.txt",
+      "similarity": 0.7243149280548096,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T11:59Z",
+      "source_file": "MPX_2012_19_1159.txt",
+      "similarity": 0.7243149280548096,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.6631398439407349,
-    "n_severe": 9,
+    "level": "HIGH",
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.7712282419204712,
+    "base_rate": 0.5050053904204528,
+    "signal_value": 0.4949946095795472,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.66 below confidence floor 0.7",
-    "product_id": "202612052340-KMPX-FXUS63-AFDMPX",
-    "afd_time": "2026-12-05T23:40:00Z",
-    "updated": "2026-12-06T01:46:32.004514+00:00"
+    "product_id": "202612060716-KMPX-FXUS63-AFDMPX",
+    "afd_time": "2026-12-06T07:16:00Z",
+    "updated": "2026-12-06T10:30:31.104067+00:00"
   }
 }

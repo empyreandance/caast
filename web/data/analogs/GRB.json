@@ -1,91 +1,91 @@
 {
   "office": "GRB",
-  "product_id": "202612052352-KGRB-FXUS63-AFDGRB",
-  "afd_time": "2026-12-05T23:52:00Z",
+  "product_id": "202612060600-KGRB-FXUS63-AFDGRB",
+  "afd_time": "2026-12-06T06:00:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-06T01:46:32.004514+00:00",
-  "query_preview": "..\nIssued at 1120 AM CST Sat Dec 5 2026\n\nThe latest RAP analysis and satellite and radar imagery show an \narea of low pressure over northeast Illinois while high pressure \nis centered over northern Ontario. Between these two features, \nnortheast winds are advecting a shallow cool airmass into the \nr",
+  "updated": "2026-12-06T10:30:31.104067+00:00",
+  "query_preview": "..\nIssued at 1133 PM CST Sat Dec 5 2026\n\nDrizzle And Light Rain Through Sunday Evening... \n\nSaturation in the low levels coupled with ongoing moisture\nadvection will keep periods of fog and drizzle in place across the\nregion overnight, although measurable precipitation will be near\nzero. The fog wil",
   "analogs": [
     {
-      "datetime_utc": "2005-04-17T04:08Z",
-      "source_file": "GRB_2005_17_0408.txt",
-      "similarity": 0.4599887728691101,
+      "datetime_utc": "2008-01-13T09:40Z",
+      "source_file": "GRB_2008_13_0940.txt",
+      "similarity": 0.4516206979751587,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-01-22T20:49Z",
+      "source_file": "GRB_2009_22_2049_1.txt",
+      "similarity": 0.4482024013996124,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-01-22T20:49Z",
+      "source_file": "GRB_2009_22_2049_2.txt",
+      "similarity": 0.4482024013996124,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-01-04T09:33Z",
+      "source_file": "GRB_2004_04_0933.txt",
+      "similarity": 0.44760918617248535,
       "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-11-19T20:20Z",
+      "source_file": "GRB_2011_19_2020.txt",
+      "similarity": 0.4475303292274475,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-11-20T00:14Z",
       "source_file": "GRB_2011_20_0014.txt",
-      "similarity": 0.4542101323604584,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-11-20T04:47Z",
-      "source_file": "GRB_2011_20_0447.txt",
-      "similarity": 0.4542101323604584,
+      "similarity": 0.4475303292274475,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-11-20T02:56Z",
       "source_file": "GRB_2011_20_0256.txt",
-      "similarity": 0.4542101323604584,
+      "similarity": 0.4475303292274475,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-11-19T20:20Z",
-      "source_file": "GRB_2011_19_2020.txt",
-      "similarity": 0.4542101323604584,
+      "datetime_utc": "2011-11-20T04:47Z",
+      "source_file": "GRB_2011_20_0447.txt",
+      "similarity": 0.4475303292274475,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2008-01-13T09:40Z",
-      "source_file": "GRB_2008_13_0940.txt",
-      "similarity": 0.4491734504699707,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2004-08-26T19:16Z",
+      "source_file": "GRB_2004_26_1916.txt",
+      "similarity": 0.4467719793319702,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2008-02-13T09:36Z",
-      "source_file": "GRB_2008_13_0936.txt",
-      "similarity": 0.4465072751045227,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-03-14T21:13Z",
-      "source_file": "GRB_2005_14_2113.txt",
-      "similarity": 0.4455098807811737,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-04-13T20:09Z",
-      "source_file": "GRB_2009_13_2009.txt",
-      "similarity": 0.44081801176071167,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-03-05T18:30Z",
-      "source_file": "GRB_2004_05_1830.txt",
-      "similarity": 0.4408055245876312,
+      "datetime_utc": "2007-??-21T07:56Z",
+      "source_file": "GRB_2007_21_0756.txt",
+      "similarity": 0.44385844469070435,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.44996434450149536,
-    "n_severe": 0,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.44763864278793336,
+    "n_severe": 1,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612052352-KGRB-FXUS63-AFDGRB",
-    "afd_time": "2026-12-05T23:52:00Z",
-    "updated": "2026-12-06T01:46:32.004514+00:00"
+    "product_id": "202612060600-KGRB-FXUS63-AFDGRB",
+    "afd_time": "2026-12-06T06:00:00Z",
+    "updated": "2026-12-06T10:30:31.104067+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "LSX",
-  "product_id": "202612052350-KLSX-FXUS63-AFDLSX",
-  "afd_time": "2026-12-05T23:50:00Z",
+  "product_id": "202612060832-KLSX-FXUS63-AFDLSX",
+  "afd_time": "2026-12-06T08:32:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-06T01:46:32.004514+00:00",
-  "query_preview": "/MONDAY THROUGH SATURDAY/...\nIssued at 146 PM CST Sat Dec 5 2026\n\nDry weather is expected by midnight Monday morning. The cold frontal \npassage will tank temperatures between Sunday and Monday (60s and \n70s -> 40s and 50s). Though the change may feel harsh, temperatures \nwill only fall to normal for",
+  "updated": "2026-12-06T10:30:31.104067+00:00",
+  "query_preview": "/MONDAY THROUGH SATURDAY/...\nIssued at 231 AM CST Sun Dec 6 2026\n\nA broad ridge of high pressure will gradually move from north to \nsouth across the mid-Mississippi Valley early/mid week, promoting \ndry and near to below normal temperatures. Deterministic guidance \nshows a southern stream shortwave ",
   "analogs": [
-    {
-      "datetime_utc": "2005-07-22T20:56Z",
-      "source_file": "LSX_2005_22_2056.txt",
-      "similarity": 0.43203413486480713,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-01-20T03:41Z",
-      "source_file": "LSX_2005_20_0341.txt",
-      "similarity": 0.42786502838134766,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2005-11-23T08:49Z",
       "source_file": "LSX_2005_23_0849.txt",
-      "similarity": 0.42496293783187866,
+      "similarity": 0.4770505130290985,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-10-23T23:07Z",
-      "source_file": "LSX_2007_23_2307.txt",
-      "similarity": 0.4224928021430969,
+      "datetime_utc": "2005-11-22T08:53Z",
+      "source_file": "LSX_2005_22_0853.txt",
+      "similarity": 0.46429479122161865,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-10-09T08:42Z",
+      "source_file": "LSX_2005_09_0842.txt",
+      "similarity": 0.46389394998550415,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-10-23T20:42Z",
-      "source_file": "LSX_2007_23_2042.txt",
-      "similarity": 0.4224928021430969,
+      "datetime_utc": "2005-12-09T22:10Z",
+      "source_file": "LSX_2005_09_2210.txt",
+      "similarity": 0.46084654331207275,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-09-10T07:34Z",
+      "source_file": "LSX_2004_10_0734.txt",
+      "similarity": 0.4523744583129883,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-10-24T04:06Z",
-      "source_file": "LSX_2007_24_0406.txt",
-      "similarity": 0.4224928021430969,
+      "datetime_utc": "2005-07-10T08:06Z",
+      "source_file": "LSX_2005_10_0806.txt",
+      "similarity": 0.4513912796974182,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-03-23T08:50Z",
-      "source_file": "LSX_2005_23_0850_1.txt",
-      "similarity": 0.4080706238746643,
+      "datetime_utc": "2005-03-23T20:31Z",
+      "source_file": "LSX_2005_23_2031_1.txt",
+      "similarity": 0.45040440559387207,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-07-20T07:18Z",
       "source_file": "LSX_2004_20_0718.txt",
-      "similarity": 0.40114718675613403,
+      "similarity": 0.4491935074329376,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-01-05T05:02Z",
-      "source_file": "LSX_2005_05_0502.txt",
-      "similarity": 0.3996962904930115,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2012-06-05T07:59Z",
+      "source_file": "LSX_2012_05_0759.txt",
+      "similarity": 0.44839996099472046,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2025-07-16T17:30Z",
-      "source_file": "LSX_2025_16_1730_1.txt",
-      "similarity": 0.39967578649520874,
-      "label": "severe_wind",
+      "datetime_utc": "2005-12-31T16:34Z",
+      "source_file": "LSX_2005_31_1634.txt",
+      "similarity": 0.4482055902481079,
+      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.41609303951263427,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.45660549998283384,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612052350-KLSX-FXUS63-AFDLSX",
-    "afd_time": "2026-12-05T23:50:00Z",
-    "updated": "2026-12-06T01:46:32.004514+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612060832-KLSX-FXUS63-AFDLSX",
+    "afd_time": "2026-12-06T08:32:00Z",
+    "updated": "2026-12-06T10:30:31.104067+00:00"
   }
 }
