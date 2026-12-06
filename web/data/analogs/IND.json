@@ -1,18 +1,11 @@
 {
   "office": "IND",
-  "product_id": "202612051859-KIND-FXUS63-AFDIND",
-  "afd_time": "2026-12-05T18:59:00Z",
+  "product_id": "202612052317-KIND-FXUS63-AFDIND",
+  "afd_time": "2026-12-05T23:17:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-05T19:21:23.644379+00:00",
+  "updated": "2026-12-06T01:46:32.004514+00:00",
   "query_preview": "(This evening through Saturday)...\nIssued at 159 PM EST Sat Dec 5 2026\n\nRest of This Afternoon into This Evening...\n\nMuch of the fog has lifted across central Indiana early this \nafternoon, but stratus lingers most areas. High clouds were above \nthe stratus. Believe the stratus will hold on, keeping",
   "analogs": [
-    {
-      "datetime_utc": "2007-06-26T10:23Z",
-      "source_file": "IND_2007_26_1023.txt",
-      "similarity": 0.48561006784439087,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2007-06-26T07:20Z",
       "source_file": "IND_2007_26_0720_1.txt",
@@ -21,10 +14,17 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2020-02-13T04:26Z",
-      "source_file": "IND_2020_13_0426.txt",
+      "datetime_utc": "2007-06-26T10:23Z",
+      "source_file": "IND_2007_26_1023.txt",
+      "similarity": 0.48561006784439087,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-02-12T22:41Z",
+      "source_file": "IND_2020_12_2241.txt",
       "similarity": 0.4686526656150818,
-      "label": "quiet",
+      "label": "flood",
       "is_severe": false
     },
     {
@@ -35,17 +35,17 @@
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-02-13T03:01Z",
-      "source_file": "IND_2020_13_0301.txt",
+      "datetime_utc": "2020-02-13T04:26Z",
+      "source_file": "IND_2020_13_0426.txt",
       "similarity": 0.4686526656150818,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-02-12T22:41Z",
-      "source_file": "IND_2020_12_2241.txt",
+      "datetime_utc": "2020-02-13T03:01Z",
+      "source_file": "IND_2020_13_0301.txt",
       "similarity": 0.4686526656150818,
-      "label": "flood",
+      "label": "quiet",
       "is_severe": false
     },
     {
@@ -70,9 +70,9 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2015-10-14T08:24Z",
-      "source_file": "IND_2015_14_0824.txt",
-      "similarity": 0.45216602087020874,
+      "datetime_utc": "2015-10-14T07:22Z",
+      "source_file": "IND_2015_14_0722.txt",
+      "similarity": 0.45216605067253113,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.4679871082305908,
+    "mean_similarity": 0.46798711121082304,
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202612051859-KIND-FXUS63-AFDIND",
-    "afd_time": "2026-12-05T18:59:00Z",
-    "updated": "2026-12-05T19:21:23.644379+00:00"
+    "product_id": "202612052317-KIND-FXUS63-AFDIND",
+    "afd_time": "2026-12-05T23:17:00Z",
+    "updated": "2026-12-06T01:46:32.004514+00:00"
   }
 }
