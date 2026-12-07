@@ -1,91 +1,91 @@
 {
   "office": "SEW",
-  "product_id": "202612062206-KSEW-FXUS66-AFDSEW",
-  "afd_time": "2026-12-06T22:06:00Z",
+  "product_id": "202612071100-KSEW-FXUS66-AFDSEW",
+  "afd_time": "2026-12-07T11:00:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-07T01:56:49.700585+00:00",
-  "query_preview": "/WEDNESDAY THROUGH SUNDAY/...\nWednesday will likely bring a brief lull in between systems with\nthis atmospheric river pattern. The next system is expected to\narrive late Wednesday along the coast, and further inland\nThursday morning, continuing into early Friday. This second \nsystem is the stronger ",
+  "updated": "2026-12-07T11:41:36.926602+00:00",
+  "query_preview": "/WEDNESDAY NIGHT THROUGH SUNDAY/...\nAs the parent upper level trough digs further southward Thursday, \nthis will finally be the push to start moving the atmospheric river \neastward. That said, precip amounts Thursday are still nothing to \nsneeze at, with an additional 1-1.5 inches expected for the w",
   "analogs": [
+    {
+      "datetime_utc": "2006-05-25T22:05Z",
+      "source_file": "SEW_2006_25_2205.txt",
+      "similarity": 0.44007423520088196,
+      "label": "flood",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2015-03-25T04:47Z",
       "source_file": "SEW_2015_25_0447.txt",
-      "similarity": 0.47562843561172485,
+      "similarity": 0.4389190673828125,
       "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-01-21T11:11Z",
-      "source_file": "SEW_2005_21_1111.txt",
-      "similarity": 0.4730239510536194,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2016-01-16T11:29Z",
       "source_file": "SEW_2016_16_1129.txt",
-      "similarity": 0.46912163496017456,
+      "similarity": 0.43788832426071167,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2014-07-28T21:39Z",
-      "source_file": "SEW_2014_28_2139.txt",
-      "similarity": 0.46901485323905945,
+      "datetime_utc": "2016-03-09T05:13Z",
+      "source_file": "SEW_2016_09_0513.txt",
+      "similarity": 0.4367883503437042,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-10-05T09:50Z",
-      "source_file": "SEW_2019_05_0950.txt",
-      "similarity": 0.46539273858070374,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2006-05-26T04:25Z",
+      "source_file": "SEW_2006_26_0425.txt",
+      "similarity": 0.4355304539203644,
+      "label": "flood",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-12T03:25Z",
-      "source_file": "SEW_2017_12_0325.txt",
-      "similarity": 0.46478891372680664,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-09-06T00:05Z",
-      "source_file": "SEW_2013_06_0005.txt",
-      "similarity": 0.46462005376815796,
+      "datetime_utc": "2017-08-01T04:42Z",
+      "source_file": "SEW_2017_01_0442_1.txt",
+      "similarity": 0.4346265494823456,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-??-02T04:11Z",
-      "source_file": "SEW_2005_02_0411.txt",
-      "similarity": 0.4641152024269104,
+      "datetime_utc": "2021-06-22T21:11Z",
+      "source_file": "SEW_2021_22_2111.txt",
+      "similarity": 0.43461373448371887,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-12-12T17:55Z",
-      "source_file": "SEW_2005_12_1755.txt",
-      "similarity": 0.4636329114437103,
-      "label": "winter",
+      "datetime_utc": "2021-06-23T03:06Z",
+      "source_file": "SEW_2021_23_0306.txt",
+      "similarity": 0.43461373448371887,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-04-01T21:48Z",
-      "source_file": "SEW_2013_01_2148.txt",
-      "similarity": 0.46355104446411133,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2021-06-22T09:55Z",
+      "source_file": "SEW_2021_22_0955.txt",
+      "similarity": 0.43461373448371887,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2021-06-22T16:01Z",
+      "source_file": "SEW_2021_22_1601.txt",
+      "similarity": 0.43461373448371887,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.46728897392749785,
-    "n_severe": 5,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.43622819185256956,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202612062206-KSEW-FXUS66-AFDSEW",
-    "afd_time": "2026-12-06T22:06:00Z",
-    "updated": "2026-12-07T01:56:49.700585+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612071100-KSEW-FXUS66-AFDSEW",
+    "afd_time": "2026-12-07T11:00:00Z",
+    "updated": "2026-12-07T11:41:36.926602+00:00"
   }
 }

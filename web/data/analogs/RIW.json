@@ -1,91 +1,91 @@
 {
   "office": "RIW",
-  "product_id": "202612062316-KRIW-FXUS65-AFDRIW",
-  "afd_time": "2026-12-06T23:16:00Z",
+  "product_id": "202612071010-KRIW-FXUS65-AFDRIW",
+  "afd_time": "2026-12-07T10:10:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-07T01:56:49.700585+00:00",
-  "query_preview": "..\nIssued at 1235 AM MST Sun Dec 6 2026\n\nThe weather system impacting the area over the past couple of days \nis quickly shifting south and east, with drying and cooling \nconditions behind it today into tonight. A little recap of this \nwinter storm and what went wrong with the original forecast. The ",
+  "updated": "2026-12-07T11:41:36.926602+00:00",
+  "query_preview": "..\nIssued at 1259 AM MST Mon Dec 7 2026\n\nI've sometimes been asked about the origin of the fog monster. It is \nunknown, but I personally believe he had his origins in the Moors of \nScotland and he hitched a ride on the wind to Wyoming. He is a \nmysterious creature, appearing some random and some pre",
   "analogs": [
     {
-      "datetime_utc": "2020-05-21T17:32Z",
-      "source_file": "RIW_2020_21_1732.txt",
-      "similarity": 0.4002242088317871,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-05-21T08:00Z",
-      "source_file": "RIW_2020_21_0800.txt",
-      "similarity": 0.4002242088317871,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-11-11T09:32Z",
-      "source_file": "RIW_2013_11_0932.txt",
-      "similarity": 0.39832842350006104,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-11T18:04Z",
-      "source_file": "RIW_2013_11_1804.txt",
-      "similarity": 0.39832842350006104,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-01-13T11:14Z",
-      "source_file": "RIW_2022_13_1114.txt",
-      "similarity": 0.3883334994316101,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-01-13T17:54Z",
-      "source_file": "RIW_2022_13_1754.txt",
-      "similarity": 0.3883334994316101,
-      "label": "winter",
+      "datetime_utc": "2018-04-16T04:52Z",
+      "source_file": "RIW_2018_16_0452.txt",
+      "similarity": 0.36701953411102295,
+      "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2018-04-16T04:16Z",
       "source_file": "RIW_2018_16_0416.txt",
-      "similarity": 0.388147234916687,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-04-16T04:52Z",
-      "source_file": "RIW_2018_16_0452.txt",
-      "similarity": 0.388147234916687,
+      "similarity": 0.36701953411102295,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2018-04-15T19:16Z",
       "source_file": "RIW_2018_15_1916.txt",
-      "similarity": 0.388147234916687,
+      "similarity": 0.36701953411102295,
       "label": "flood",
       "is_severe": false
     },
     {
+      "datetime_utc": "2015-05-06T05:13Z",
+      "source_file": "RIW_2015_06_0513.txt",
+      "similarity": 0.3555143475532532,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-05-05T22:04Z",
+      "source_file": "RIW_2015_05_2204.txt",
+      "similarity": 0.3555143475532532,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-05-06T04:59Z",
+      "source_file": "RIW_2015_06_0459.txt",
+      "similarity": 0.3555143475532532,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2017-11-24T20:38Z",
       "source_file": "RIW_2017_24_2038.txt",
-      "similarity": 0.38710540533065796,
+      "similarity": 0.3517225682735443,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-11-25T05:05Z",
+      "source_file": "RIW_2017_25_0505.txt",
+      "similarity": 0.3517225682735443,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-06-09T10:46Z",
+      "source_file": "RIW_2021_09_1046.txt",
+      "similarity": 0.3481879234313965,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-06-09T10:04Z",
+      "source_file": "RIW_2021_09_1004.txt",
+      "similarity": 0.3481879234313965,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.3925319373607635,
-    "n_severe": 3,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.356742262840271,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612062316-KRIW-FXUS65-AFDRIW",
-    "afd_time": "2026-12-06T23:16:00Z",
-    "updated": "2026-12-07T01:56:49.700585+00:00"
+    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
+    "product_id": "202612071010-KRIW-FXUS65-AFDRIW",
+    "afd_time": "2026-12-07T10:10:00Z",
+    "updated": "2026-12-07T11:41:36.926602+00:00"
   }
 }
