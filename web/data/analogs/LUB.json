@@ -1,91 +1,91 @@
 {
   "office": "LUB",
-  "product_id": "202612060438-KLUB-FXUS64-AFDLUB",
-  "afd_time": "2026-12-06T04:38:00Z",
+  "product_id": "202612062310-KLUB-FXUS64-AFDLUB",
+  "afd_time": "2026-12-06T23:10:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-06T10:30:31.104067+00:00",
-  "query_preview": "..\n(Monday night through next Saturday)\nIssued at 1034 PM CST Sat Dec 5 2026\n\nFollowing Sunday's cold front, a cooler start is on track for\nearly next week, with highs in the mid 40s to low 50s Mon-Tues. \nSfc high pressure will be in place over the Plains, so winds will \nbe much lighter than they we",
+  "updated": "2026-12-07T01:56:49.700585+00:00",
+  "query_preview": "..\n(Monday night through next Saturday)\nIssued at 1212 PM CST Sun Dec 6 2026\n\nA number of reinforcing shots of cooler air will keep temperatures \nwell below seasonal averages for most of this week. The most \nsignificant forecast issue this week will be a positively tilted \nupper level trough approac",
   "analogs": [
-    {
-      "datetime_utc": "2024-04-23T23:22Z",
-      "source_file": "LUB_2024_23_2322_1.txt",
-      "similarity": 0.5293481349945068,
-      "label": "tornado",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2018-12-10T20:42Z",
       "source_file": "LUB_2018_10_2042.txt",
-      "similarity": 0.5274573564529419,
+      "similarity": 0.4633598029613495,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2021-01-17T09:19Z",
-      "source_file": "LUB_2021_17_0919.txt",
-      "similarity": 0.5262174606323242,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2024-04-23T23:22Z",
+      "source_file": "LUB_2024_23_2322_1.txt",
+      "similarity": 0.44680026173591614,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-01-17T17:25Z",
-      "source_file": "LUB_2021_17_1725_1.txt",
-      "similarity": 0.5262174606323242,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2008-04-23T21:13Z",
+      "source_file": "LUB_2008_23_2113.txt",
+      "similarity": 0.4364701509475708,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-01-17T11:11Z",
-      "source_file": "LUB_2021_17_1111.txt",
-      "similarity": 0.5262174606323242,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-01-23T17:25Z",
-      "source_file": "LUB_2011_23_1725.txt",
-      "similarity": 0.5207647085189819,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-01-23T11:26Z",
-      "source_file": "LUB_2011_23_1126.txt",
-      "similarity": 0.5207647085189819,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-01-23T08:29Z",
-      "source_file": "LUB_2011_23_0829.txt",
-      "similarity": 0.5207647085189819,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2016-03-04T11:29Z",
+      "source_file": "LUB_2016_04_1129.txt",
+      "similarity": 0.43241816759109497,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
       "datetime_utc": "2016-03-04T09:03Z",
       "source_file": "LUB_2016_04_0903.txt",
-      "similarity": 0.5178054571151733,
+      "similarity": 0.43241816759109497,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-03-04T17:25Z",
       "source_file": "LUB_2016_04_1725.txt",
-      "similarity": 0.5178054571151733,
+      "similarity": 0.43241816759109497,
       "label": "severe_hail",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-11-03T20:28Z",
+      "source_file": "LUB_2007_03_2028.txt",
+      "similarity": 0.4297095537185669,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-12T09:01Z",
+      "source_file": "LUB_2005_12_0901.txt",
+      "similarity": 0.4264053702354431,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-09-10T00:18Z",
+      "source_file": "LUB_2020_10_0018.txt",
+      "similarity": 0.4256942868232727,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-09-10T05:49Z",
+      "source_file": "LUB_2020_10_0549.txt",
+      "similarity": 0.4256942868232727,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.5233362913131714,
-    "n_severe": 4,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4351388216018677,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
-    "product_id": "202612060438-KLUB-FXUS64-AFDLUB",
-    "afd_time": "2026-12-06T04:38:00Z",
-    "updated": "2026-12-06T10:30:31.104067+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612062310-KLUB-FXUS64-AFDLUB",
+    "afd_time": "2026-12-06T23:10:00Z",
+    "updated": "2026-12-07T01:56:49.700585+00:00"
   }
 }

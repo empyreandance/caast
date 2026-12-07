@@ -1,91 +1,91 @@
 {
   "office": "VEF",
-  "product_id": "202612060725-KVEF-FXUS65-AFDVEF",
-  "afd_time": "2026-12-06T07:25:00Z",
+  "product_id": "202612062252-KVEF-FXUS65-AFDVEF",
+  "afd_time": "2026-12-06T22:52:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-06T10:30:31.104067+00:00",
-  "query_preview": "..Today through Saturday.\n\nDry conditions are expected through the upcoming week, but a series \nof weak shortwaves dropping into the region will bring periods of \ngusty winds, especially Monday and Tuesday. Most areas will see \nnortherly winds 15-25 mph with the higher elevations and north-south \nor",
+  "updated": "2026-12-07T01:56:49.700585+00:00",
+  "query_preview": "..Today through Saturday.\n\nExpect dry northwesterly flow aloft through the remainder of the \nweekend and next week. A shortwave will drop along this flow Monday \ninto Tuesday, which will be mostly dry, but will work to elevate \nwind gusts across the region. Forecast wind gusts Monday night \nthrough ",
   "analogs": [
+    {
+      "datetime_utc": "2005-11-23T17:50Z",
+      "source_file": "VEF_2005_23_1750.txt",
+      "similarity": 0.46381375193595886,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-11-23T10:57Z",
+      "source_file": "VEF_2005_23_1057.txt",
+      "similarity": 0.46381375193595886,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-12T17:09Z",
+      "source_file": "VEF_2005_12_1709.txt",
+      "similarity": 0.46298307180404663,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-12T09:26Z",
+      "source_file": "VEF_2005_12_0926.txt",
+      "similarity": 0.46298307180404663,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-01-17T22:27Z",
+      "source_file": "VEF_2005_17_2227.txt",
+      "similarity": 0.46227380633354187,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2010-01-13T17:43Z",
       "source_file": "VEF_2010_13_1743.txt",
-      "similarity": 0.4155479073524475,
+      "similarity": 0.4596322774887085,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-01-13T11:06Z",
       "source_file": "VEF_2010_13_1106_1.txt",
-      "similarity": 0.4155479073524475,
+      "similarity": 0.4596322774887085,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-04-04T16:52Z",
-      "source_file": "VEF_2005_04_1652.txt",
-      "similarity": 0.41476166248321533,
+      "datetime_utc": "2005-10-30T22:05Z",
+      "source_file": "VEF_2005_30_2205.txt",
+      "similarity": 0.4556874930858612,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-04-04T11:01Z",
-      "source_file": "VEF_2005_04_1101.txt",
-      "similarity": 0.41476166248321533,
+      "datetime_utc": "2005-10-31T05:09Z",
+      "source_file": "VEF_2005_31_0509.txt",
+      "similarity": 0.4556874930858612,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-03-08T12:15Z",
-      "source_file": "VEF_2013_08_1215.txt",
-      "similarity": 0.4122875928878784,
-      "label": "winter",
+      "datetime_utc": "2006-04-20T22:17Z",
+      "source_file": "VEF_2006_20_2217.txt",
+      "similarity": 0.4547962546348572,
+      "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-03-08T18:08Z",
-      "source_file": "VEF_2013_08_1808.txt",
-      "similarity": 0.4122875928878784,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-10-20T18:24Z",
-      "source_file": "VEF_2015_20_1824.txt",
-      "similarity": 0.41157087683677673,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-10-20T16:39Z",
-      "source_file": "VEF_2015_20_1639.txt",
-      "similarity": 0.41157087683677673,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-10-20T09:32Z",
-      "source_file": "VEF_2015_20_0932.txt",
-      "similarity": 0.41157087683677673,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-10-20T15:00Z",
-      "source_file": "VEF_2015_20_1500.txt",
-      "similarity": 0.41157087683677673,
-      "label": "severe_hail",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4131477832794189,
-    "n_severe": 6,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.4601303249597549,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612060725-KVEF-FXUS65-AFDVEF",
-    "afd_time": "2026-12-06T07:25:00Z",
-    "updated": "2026-12-06T10:30:31.104067+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612062252-KVEF-FXUS65-AFDVEF",
+    "afd_time": "2026-12-06T22:52:00Z",
+    "updated": "2026-12-07T01:56:49.700585+00:00"
   }
 }

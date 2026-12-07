@@ -1,91 +1,91 @@
 {
   "office": "DLH",
-  "product_id": "202612060729-KDLH-FXUS63-AFDDLH",
-  "afd_time": "2026-12-06T07:29:00Z",
+  "product_id": "202612062327-KDLH-FXUS63-AFDDLH",
+  "afd_time": "2026-12-06T23:27:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-06T10:30:31.104067+00:00",
-  "query_preview": "..\nIssued at 153 PM CST Sat Dec 5 2026\n\nREST OF TODAY - SUNDAY:\n\nExpansive low cloud cover and breezy east winds with onshore\nflow off of Lake Superior has led to a gloomy day so far, though\nafternoon temperatures remain seasonably mild in the mid 30s to\nmid 40s, warmest in the St. Croix River Valle",
+  "updated": "2026-12-07T01:56:49.700585+00:00",
+  "query_preview": "..\nIssued at 105 PM CST Sun Dec 6 2026\n\nREST OF TODAY - TONIGHT:\n\nThe surface cold front has exited east of the Northland, with\nsome lingering light rain/light snow ending across north-\ncentral Wisconsin and the tip of the Arrowhead within the next\ncouple hours. Gusty northwest winds of 20-30 mph, a",
   "analogs": [
+    {
+      "datetime_utc": "2004-01-19T23:10Z",
+      "source_file": "DLH_2004_19_2310.txt",
+      "similarity": 0.3202500641345978,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-03-20T09:43Z",
+      "source_file": "DLH_2005_20_0943.txt",
+      "similarity": 0.3123130798339844,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2013-01-05T18:00Z",
       "source_file": "DLH_2013_05_1800.txt",
-      "similarity": 0.4476315379142761,
+      "similarity": 0.3073653280735016,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-01-26T11:42Z",
-      "source_file": "DLH_2023_26_1142.txt",
-      "similarity": 0.44635480642318726,
+      "datetime_utc": "2024-02-09T23:35Z",
+      "source_file": "DLH_2024_09_2335.txt",
+      "similarity": 0.306458979845047,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2023-01-26T10:11Z",
-      "source_file": "DLH_2023_26_1011.txt",
-      "similarity": 0.44635480642318726,
+      "datetime_utc": "2024-02-09T21:59Z",
+      "source_file": "DLH_2024_09_2159.txt",
+      "similarity": 0.306458979845047,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2023-01-26T17:49Z",
-      "source_file": "DLH_2023_26_1749.txt",
-      "similarity": 0.44635480642318726,
+      "datetime_utc": "2024-02-10T05:29Z",
+      "source_file": "DLH_2024_10_0529_1.txt",
+      "similarity": 0.306458979845047,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-01-07T09:46Z",
-      "source_file": "DLH_2015_07_0946.txt",
-      "similarity": 0.4375862777233124,
+      "datetime_utc": "2009-01-09T09:46Z",
+      "source_file": "DLH_2009_09_0946.txt",
+      "similarity": 0.30458104610443115,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-01-07T12:21Z",
-      "source_file": "DLH_2015_07_1221.txt",
-      "similarity": 0.4375862777233124,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2023-09-25T21:00Z",
+      "source_file": "DLH_2023_25_2100.txt",
+      "similarity": 0.30142858624458313,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2015-01-07T21:25Z",
-      "source_file": "DLH_2015_07_2125.txt",
-      "similarity": 0.4375862777233124,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-01-03T23:38Z",
-      "source_file": "DLH_2010_03_2338.txt",
-      "similarity": 0.4361345171928406,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2023-09-25T23:38Z",
+      "source_file": "DLH_2023_25_2338.txt",
+      "similarity": 0.30142858624458313,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2010-01-04T05:16Z",
       "source_file": "DLH_2010_04_0516.txt",
-      "similarity": 0.4361345171928406,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-01-04T03:34Z",
-      "source_file": "DLH_2010_04_0334.txt",
-      "similarity": 0.4361345171928406,
+      "similarity": 0.2990633249282837,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.4407858341932297,
-    "n_severe": 1,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.3065806955099106,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612060729-KDLH-FXUS63-AFDDLH",
-    "afd_time": "2026-12-06T07:29:00Z",
-    "updated": "2026-12-06T10:30:31.104067+00:00"
+    "reason": "top-10 mean similarity 0.31 below confidence floor 0.7",
+    "product_id": "202612062327-KDLH-FXUS63-AFDDLH",
+    "afd_time": "2026-12-06T23:27:00Z",
+    "updated": "2026-12-07T01:56:49.700585+00:00"
   }
 }

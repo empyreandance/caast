@@ -1,91 +1,91 @@
 {
   "office": "GID",
-  "product_id": "202612060712-KGID-FXUS63-AFDGID",
-  "afd_time": "2026-12-06T07:12:00Z",
+  "product_id": "202612062330-KGID-FXUS63-AFDGID",
+  "afd_time": "2026-12-06T23:30:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-06T10:30:31.104067+00:00",
-  "query_preview": "..\nIssued at 328 PM CST Sat Dec 5 2026\n\nA surface low pressure system moving northwest across \nOklahoma into SE Kansas/W Missouri brings moisture up from the Gulf \ninto our area. Rain will begin moving in from the southeast in the \nlate afternoon/around sunset as the comma head and TROWAL wrap \narou",
+  "updated": "2026-12-07T01:56:49.700585+00:00",
+  "query_preview": "..\nIssued at 329 PM CST Sun Dec 6 2026\n\nThe low pressure system that brought the rain and clouds \nhas now moved off to the east. Drier air and subsidence following \nbehind the upper-level trough clear the clouds out of our area to \nthe south. Lingering clouds and strong winds bringing cooler air \ndo",
   "analogs": [
+    {
+      "datetime_utc": "2004-12-09T02:12Z",
+      "source_file": "GID_2004_09_0212.txt",
+      "similarity": 0.46141621470451355,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2006-10-02T08:58Z",
       "source_file": "GID_2006_02_0858.txt",
-      "similarity": 0.421487033367157,
+      "similarity": 0.45128118991851807,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-01-14T17:29Z",
-      "source_file": "GID_2015_14_1729.txt",
-      "similarity": 0.4188855290412903,
+      "datetime_utc": "2005-11-16T00:46Z",
+      "source_file": "GID_2005_16_0046.txt",
+      "similarity": 0.4429601728916168,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-01-14T11:23Z",
-      "source_file": "GID_2015_14_1123.txt",
-      "similarity": 0.4188855290412903,
+      "datetime_utc": "2005-11-15T20:58Z",
+      "source_file": "GID_2005_15_2058.txt",
+      "similarity": 0.4429601728916168,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-01-14T09:20Z",
-      "source_file": "GID_2015_14_0920_2.txt",
-      "similarity": 0.4188855290412903,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-12-31T12:36Z",
-      "source_file": "GID_2018_31_1236.txt",
-      "similarity": 0.4151313304901123,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-12-31T17:27Z",
-      "source_file": "GID_2018_31_1727.txt",
-      "similarity": 0.4151313304901123,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-05-21T04:29Z",
-      "source_file": "GID_2014_21_0429.txt",
-      "similarity": 0.41420966386795044,
-      "label": "tornado",
+      "datetime_utc": "2012-09-27T05:09Z",
+      "source_file": "GID_2012_27_0509.txt",
+      "similarity": 0.4428589642047882,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-05-20T21:05Z",
-      "source_file": "GID_2014_20_2105.txt",
-      "similarity": 0.41420966386795044,
-      "label": "tornado",
+      "datetime_utc": "2012-09-26T23:51Z",
+      "source_file": "GID_2012_26_2351.txt",
+      "similarity": 0.4428589642047882,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-05-21T05:49Z",
-      "source_file": "GID_2014_21_0549.txt",
-      "similarity": 0.41420966386795044,
-      "label": "tornado",
+      "datetime_utc": "2012-09-26T20:44Z",
+      "source_file": "GID_2012_26_2044.txt",
+      "similarity": 0.4428589642047882,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-05-20T23:07Z",
-      "source_file": "GID_2014_20_2307.txt",
-      "similarity": 0.41420966386795044,
-      "label": "tornado",
+      "datetime_utc": "2006-07-03T10:50Z",
+      "source_file": "GID_2006_03_1050.txt",
+      "similarity": 0.4401125907897949,
+      "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-12-20T23:20Z",
+      "source_file": "GID_2020_20_2320.txt",
+      "similarity": 0.4378698766231537,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-12-21T05:49Z",
+      "source_file": "GID_2020_21_0549.txt",
+      "similarity": 0.4378698766231537,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.41652449369430544,
+    "mean_similarity": 0.44430469870567324,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612060712-KGID-FXUS63-AFDGID",
-    "afd_time": "2026-12-06T07:12:00Z",
-    "updated": "2026-12-06T10:30:31.104067+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612062330-KGID-FXUS63-AFDGID",
+    "afd_time": "2026-12-06T23:30:00Z",
+    "updated": "2026-12-07T01:56:49.700585+00:00"
   }
 }
