@@ -1,91 +1,91 @@
 {
   "office": "GRB",
-  "product_id": "202612070556-KGRB-FXUS63-AFDGRB",
-  "afd_time": "2026-12-07T05:56:00Z",
+  "product_id": "202612071808-KGRB-FXUS63-AFDGRB",
+  "afd_time": "2026-12-07T18:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-07T11:41:36.926602+00:00",
-  "query_preview": "..\nIssued at 1059 PM CST Sun Dec 6 2026\n\nWinds tonight and Monday...\nWinds will remain gusty overnight behind the recently departed \nactive weather, with gusts up to 20 to 30 mph at times. These\nwinds will likely persist into Monday afternoon before subsiding\nthrough the day. The influx of cooler an",
+  "updated": "2026-12-08T02:10:15.680178+00:00",
+  "query_preview": "..\nIssued at 1208 PM CST Mon Dec 7 2026\n\nRest of Today through Wednesday: A weak ridge of high pressure is \nbuilding over the western Great Lakes this afternoon returning dry \nand mostly clear conditions to the forecast area through at least \nWednesday. Breezy northwest winds will continue to decrea",
   "analogs": [
+    {
+      "datetime_utc": "2005-03-14T21:13Z",
+      "source_file": "GRB_2005_14_2113.txt",
+      "similarity": 0.44197678565979004,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-01-13T09:40Z",
+      "source_file": "GRB_2008_13_0940.txt",
+      "similarity": 0.43923455476760864,
+      "label": "winter",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2024-12-18T20:12Z",
       "source_file": "GRB_2024_18_2012.txt",
-      "similarity": 0.34727931022644043,
+      "similarity": 0.4386599063873291,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2024-12-18T23:55Z",
       "source_file": "GRB_2024_18_2355.txt",
-      "similarity": 0.34727931022644043,
+      "similarity": 0.4386599063873291,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2024-12-19T03:29Z",
       "source_file": "GRB_2024_19_0329.txt",
-      "similarity": 0.34727931022644043,
+      "similarity": 0.4386599063873291,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-05-22T08:59Z",
-      "source_file": "GRB_2007_22_0859.txt",
-      "similarity": 0.33617210388183594,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-10-03T04:07Z",
-      "source_file": "GRB_2024_03_0407.txt",
-      "similarity": 0.33242127299308777,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-10-02T19:45Z",
-      "source_file": "GRB_2024_02_1945.txt",
-      "similarity": 0.33242127299308777,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-10-02T23:55Z",
-      "source_file": "GRB_2024_02_2355.txt",
-      "similarity": 0.33242127299308777,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-01-13T09:40Z",
-      "source_file": "GRB_2008_13_0940.txt",
-      "similarity": 0.32794785499572754,
+      "datetime_utc": "2009-01-22T20:49Z",
+      "source_file": "GRB_2009_22_2049_2.txt",
+      "similarity": 0.43619921803474426,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-01-04T09:33Z",
-      "source_file": "GRB_2004_04_0933.txt",
-      "similarity": 0.3277078866958618,
-      "label": "quiet",
+      "datetime_utc": "2009-01-22T20:49Z",
+      "source_file": "GRB_2009_22_2049_1.txt",
+      "similarity": 0.43619921803474426,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-11-10T09:36Z",
-      "source_file": "GRB_2024_10_0936.txt",
-      "similarity": 0.3274938464164734,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2024-02-27T20:59Z",
+      "source_file": "GRB_2024_27_2059.txt",
+      "similarity": 0.43502551317214966,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-02-28T04:53Z",
+      "source_file": "GRB_2024_28_0453.txt",
+      "similarity": 0.43502551317214966,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-02-27T23:26Z",
+      "source_file": "GRB_2024_27_2326.txt",
+      "similarity": 0.43502551317214966,
+      "label": "severe_hail",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.3358423441648483,
-    "n_severe": 4,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.43746660351753236,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.34 below confidence floor 0.7",
-    "product_id": "202612070556-KGRB-FXUS63-AFDGRB",
-    "afd_time": "2026-12-07T05:56:00Z",
-    "updated": "2026-12-07T11:41:36.926602+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612071808-KGRB-FXUS63-AFDGRB",
+    "afd_time": "2026-12-07T18:08:00Z",
+    "updated": "2026-12-08T02:10:15.680178+00:00"
   }
 }

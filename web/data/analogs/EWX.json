@@ -1,91 +1,91 @@
 {
   "office": "EWX",
-  "product_id": "202612070949-KEWX-FXUS64-AFDEWX-AAA",
-  "afd_time": "2026-12-07T09:49:00Z",
+  "product_id": "202612072333-KEWX-FXUS64-AFDEWX",
+  "afd_time": "2026-12-07T23:33:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-07T11:41:36.926602+00:00",
-  "query_preview": "..\n(Tuesday night through Sunday)\nIssued at 1226 AM CST Mon Dec 7 2026\n\nBy Wednesday, another storm system will take shape over the Four \nCorners, but as it gets further east, it'll get stretched further, \nlimiting the impact it will have on our area. We'll carry a low \nchance (30-40%) for rain on W",
+  "updated": "2026-12-08T02:10:15.680178+00:00",
+  "query_preview": "..\n(Wednesday through next Monday)\nIssued at 1225 PM CST Mon Dec 7 2026\n\nMainly dry and mild weather through the extended period. \nTemperatures will be in the 60s mid to late week, increasing into \nthe 70s ahead of another front arriving sometime late weekend. Lows \nremain in the 30s or 40s with Fri",
   "analogs": [
     {
-      "datetime_utc": "2025-08-31T11:28Z",
-      "source_file": "EWX_2025_31_1128.txt",
-      "similarity": 0.5176577568054199,
+      "datetime_utc": "2008-05-09T20:31Z",
+      "source_file": "EWX_2008_09_2031.txt",
+      "similarity": 0.49742934107780457,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-04-03T19:37Z",
+      "source_file": "EWX_2016_03_1937.txt",
+      "similarity": 0.49512606859207153,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-07-19T08:19Z",
+      "source_file": "EWX_2014_19_0819.txt",
+      "similarity": 0.4907645881175995,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2025-08-31T06:34Z",
-      "source_file": "EWX_2025_31_0634.txt",
-      "similarity": 0.5176577568054199,
+      "datetime_utc": "2014-07-19T17:51Z",
+      "source_file": "EWX_2014_19_1751.txt",
+      "similarity": 0.4907645881175995,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2019-12-24T09:53Z",
-      "source_file": "EWX_2019_24_0953.txt",
-      "similarity": 0.5021650791168213,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-12-24T11:28Z",
-      "source_file": "EWX_2019_24_1128.txt",
-      "similarity": 0.5021650791168213,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2025-01-31T07:32Z",
-      "source_file": "EWX_2025_31_0732.txt",
-      "similarity": 0.5011863708496094,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2025-01-31T11:50Z",
-      "source_file": "EWX_2025_31_1150.txt",
-      "similarity": 0.5011863708496094,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2017-07-21T19:51Z",
       "source_file": "EWX_2017_21_1951.txt",
-      "similarity": 0.5008101463317871,
+      "similarity": 0.4906975328922272,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-03-28T05:49Z",
       "source_file": "EWX_2018_28_0549.txt",
-      "similarity": 0.5000460147857666,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-03-28T01:13Z",
-      "source_file": "EWX_2018_28_0113.txt",
-      "similarity": 0.5000460147857666,
+      "similarity": 0.4902641177177429,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-03-27T19:56Z",
       "source_file": "EWX_2018_27_1956.txt",
-      "similarity": 0.5000460147857666,
+      "similarity": 0.4902641177177429,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-03-28T01:13Z",
+      "source_file": "EWX_2018_28_0113.txt",
+      "similarity": 0.4902641177177429,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-12-12T10:20Z",
+      "source_file": "EWX_2005_12_1020.txt",
+      "similarity": 0.4891701936721802,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2025-08-31T11:28Z",
+      "source_file": "EWX_2025_31_1128.txt",
+      "similarity": 0.489008367061615,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.5042966604232788,
-    "n_severe": 6,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.4913753032684326,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612070949-KEWX-FXUS64-AFDEWX-AAA",
-    "afd_time": "2026-12-07T09:49:00Z",
-    "updated": "2026-12-07T11:41:36.926602+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612072333-KEWX-FXUS64-AFDEWX",
+    "afd_time": "2026-12-07T23:33:00Z",
+    "updated": "2026-12-08T02:10:15.680178+00:00"
   }
 }

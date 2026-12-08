@@ -1,91 +1,92 @@
 {
   "office": "MPX",
-  "product_id": "202612071120-KMPX-FXUS63-AFDMPX",
-  "afd_time": "2026-12-07T11:20:00Z",
+  "product_id": "202612072321-KMPX-FXUS63-AFDMPX",
+  "afd_time": "2026-12-07T23:21:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-07T11:41:36.926602+00:00",
-  "query_preview": "..\nIssued at 215 AM CST Mon Dec 7 2026\n\nSatellite displays the back edge of stratus located just east of \nthe MN/WI state line early this morning. Significant clearing \nwas observed for much of MN yesterday afternoon, which allowed \nfor a window of sunshine to end the weekend. Stratus will \ncontinue",
+  "updated": "2026-12-08T02:10:15.680178+00:00",
+  "query_preview": "..\nIssued at 308 PM CST Mon Dec 7 2026\n\nNot too much going in the very near-term weather wise. Latest water \nvapor imagery shows a weak wave moving across North Dakota this \nafternoon which has advected in some mid to high level cloud cover. \nNo precip is associated with these clouds given a favorab",
   "analogs": [
     {
       "datetime_utc": "2006-04-16T08:35Z",
       "source_file": "MPX_2006_16_0835.txt",
-      "similarity": 0.6278772354125977,
+      "similarity": 0.7986116409301758,
       "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-06-11T17:47Z",
-      "source_file": "MPX_2010_11_1747.txt",
-      "similarity": 0.6230332851409912,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-11T08:22Z",
       "source_file": "MPX_2010_11_0822.txt",
-      "similarity": 0.6230332851409912,
+      "similarity": 0.7811463475227356,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-06-25T20:37Z",
-      "source_file": "MPX_2010_25_2037.txt",
-      "similarity": 0.6227297186851501,
+      "datetime_utc": "2010-06-11T17:47Z",
+      "source_file": "MPX_2010_11_1747.txt",
+      "similarity": 0.7811463475227356,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-06-04T08:37Z",
       "source_file": "MPX_2005_04_0837.txt",
-      "similarity": 0.6145287752151489,
+      "similarity": 0.7730704545974731,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-11-17T09:29Z",
-      "source_file": "MPX_2005_17_0929.txt",
-      "similarity": 0.6047271490097046,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2010-06-25T20:37Z",
+      "source_file": "MPX_2010_25_2037.txt",
+      "similarity": 0.7721407413482666,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2010-07-13T20:20Z",
       "source_file": "MPX_2010_13_2020.txt",
-      "similarity": 0.5972619652748108,
+      "similarity": 0.7268998622894287,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-07-14T00:01Z",
       "source_file": "MPX_2010_14_0001.txt",
-      "similarity": 0.5972619652748108,
+      "similarity": 0.7268998622894287,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-08-01T20:00Z",
       "source_file": "MPX_2010_01_2000.txt",
-      "similarity": 0.5881581902503967,
+      "similarity": 0.7062311768531799,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-08-01T23:05Z",
       "source_file": "MPX_2010_01_2305.txt",
-      "similarity": 0.5823942422866821,
+      "similarity": 0.6970898509025574,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-08-02T05:44Z",
+      "source_file": "MPX_2010_02_0544.txt",
+      "similarity": 0.6970898509025574,
       "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.6081005811691285,
-    "n_severe": 9,
+    "level": "HIGH",
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.7460326135158539,
+    "base_rate": 0.5050053904204528,
+    "signal_value": 0.4949946095795472,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.61 below confidence floor 0.7",
-    "product_id": "202612071120-KMPX-FXUS63-AFDMPX",
-    "afd_time": "2026-12-07T11:20:00Z",
-    "updated": "2026-12-07T11:41:36.926602+00:00"
+    "product_id": "202612072321-KMPX-FXUS63-AFDMPX",
+    "afd_time": "2026-12-07T23:21:00Z",
+    "updated": "2026-12-08T02:10:15.680178+00:00"
   }
 }

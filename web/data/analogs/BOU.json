@@ -1,91 +1,91 @@
 {
   "office": "BOU",
-  "product_id": "202612071109-KBOU-FXUS65-AFDBOU",
-  "afd_time": "2026-12-07T11:09:00Z",
+  "product_id": "202612072338-KBOU-FXUS65-AFDBOU",
+  "afd_time": "2026-12-07T23:38:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-07T11:41:36.926602+00:00",
-  "query_preview": "/Through Sunday/...\nIssued at 1201 AM MST Mon Dec 7 2026\n\nAn area of high pressure associated with a drier airmass has began \nto drift over northern Colorado, bringing a swath of subsidence \nvisible on water vapor imagery as well as ACARS soundings. This push \nof drier air has allowed cloud cover to",
+  "updated": "2026-12-08T02:10:15.680178+00:00",
+  "query_preview": "/Through Monday/...\nIssued at 1106 AM MST Mon Dec 7 2026\n\nA few wisps of high clouds are the only indication of the weak \nupper-level low still floating over the state. Beneath it, a \nmarkedly dry airmass is in place, with impressive dewpoints of -30\nto -50F near 700mb per soundings and high mountai",
   "analogs": [
     {
-      "datetime_utc": "2004-08-12T08:29Z",
-      "source_file": "BOU_2004_12_0829.txt",
-      "similarity": 0.4287799298763275,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2015-03-02T16:43Z",
+      "source_file": "BOU_2015_02_1643.txt",
+      "similarity": 0.37004196643829346,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-03-02T10:47Z",
+      "source_file": "BOU_2015_02_1047.txt",
+      "similarity": 0.37004196643829346,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-12-12T11:10Z",
+      "source_file": "BOU_2014_12_1110.txt",
+      "similarity": 0.3623063862323761,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-12-12T17:57Z",
+      "source_file": "BOU_2014_12_1757.txt",
+      "similarity": 0.3623063862323761,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2014-12-05T03:51Z",
       "source_file": "BOU_2014_05_0351.txt",
-      "similarity": 0.42663148045539856,
+      "similarity": 0.3603660464286804,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2014-12-04T21:37Z",
       "source_file": "BOU_2014_04_2137.txt",
-      "similarity": 0.42663148045539856,
+      "similarity": 0.3603660464286804,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-06-27T20:18Z",
-      "source_file": "BOU_2024_27_2018.txt",
-      "similarity": 0.425637423992157,
-      "label": "tornado",
+      "datetime_utc": "2006-07-10T21:13Z",
+      "source_file": "BOU_2006_10_2113.txt",
+      "similarity": 0.3596267104148865,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-06-28T05:42Z",
-      "source_file": "BOU_2024_28_0542.txt",
-      "similarity": 0.425637423992157,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-06-28T03:39Z",
-      "source_file": "BOU_2024_28_0339.txt",
-      "similarity": 0.425637423992157,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-06-28T00:11Z",
-      "source_file": "BOU_2024_28_0011.txt",
-      "similarity": 0.425637423992157,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-11-19T09:48Z",
-      "source_file": "BOU_2017_19_0948.txt",
-      "similarity": 0.4242537319660187,
+      "datetime_utc": "2008-01-01T21:57Z",
+      "source_file": "BOU_2008_01_2157.txt",
+      "similarity": 0.35343194007873535,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-11-19T17:17Z",
-      "source_file": "BOU_2017_19_1717.txt",
-      "similarity": 0.4242537319660187,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2009-03-14T09:02Z",
+      "source_file": "BOU_2009_14_0902.txt",
+      "similarity": 0.3509017825126648,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2005-01-04T15:54Z",
-      "source_file": "BOU_2005_04_1554.txt",
-      "similarity": 0.4225269854068756,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2009-06-30T21:18Z",
+      "source_file": "BOU_2009_30_2118_1.txt",
+      "similarity": 0.35073065757751465,
+      "label": "tornado",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.4255627036094666,
-    "n_severe": 5,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.36001198887825014,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612071109-KBOU-FXUS65-AFDBOU",
-    "afd_time": "2026-12-07T11:09:00Z",
-    "updated": "2026-12-07T11:41:36.926602+00:00"
+    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
+    "product_id": "202612072338-KBOU-FXUS65-AFDBOU",
+    "afd_time": "2026-12-07T23:38:00Z",
+    "updated": "2026-12-08T02:10:15.680178+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "ILN",
-  "product_id": "202612071044-KILN-FXUS61-AFDILN",
-  "afd_time": "2026-12-07T10:44:00Z",
+  "product_id": "202612072336-KILN-FXUS61-AFDILN",
+  "afd_time": "2026-12-07T23:36:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-07T11:41:36.926602+00:00",
-  "query_preview": "..\nKEY MESSAGE 1)\nThe cold front is just about out of our area early this morning and\nwith it, the severe threat will be over across our far east within \nthe next hour. Some light showers will linger in its wake through the\npredawn hours. Otherwise, expect dry conditions later this morning \nand into",
+  "updated": "2026-12-08T02:10:15.680178+00:00",
+  "query_preview": "..\nKEY MESSAGE 1)\nThe cool airmass behind last night's frontal passage will remain in \nplace through the remainder of the week. Expect daytime highs only \nin the 40s through Friday and nighttime lows below freezing. \n\nMid level ridging will build in from the west Friday night, allowing\nfor a slight ",
   "analogs": [
     {
-      "datetime_utc": "2023-05-24T23:40Z",
-      "source_file": "ILN_2023_24_2340_1.txt",
-      "similarity": 0.44327762722969055,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2023-04-24T01:47Z",
+      "source_file": "ILN_2023_24_0147.txt",
+      "similarity": 0.42940554022789,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-24T19:06Z",
-      "source_file": "ILN_2023_24_1906.txt",
-      "similarity": 0.44327762722969055,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2023-04-24T05:11Z",
+      "source_file": "ILN_2023_24_0511.txt",
+      "similarity": 0.42940554022789,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-25T05:02Z",
-      "source_file": "ILN_2023_25_0502.txt",
-      "similarity": 0.44327762722969055,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2023-04-23T23:32Z",
+      "source_file": "ILN_2023_23_2332.txt",
+      "similarity": 0.42940554022789,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-25T01:33Z",
-      "source_file": "ILN_2023_25_0133.txt",
-      "similarity": 0.44327762722969055,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2023-04-23T19:16Z",
+      "source_file": "ILN_2023_23_1916.txt",
+      "similarity": 0.42940554022789,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-06-17T05:21Z",
-      "source_file": "ILN_2021_17_0521.txt",
-      "similarity": 0.43713104724884033,
-      "label": "tornado",
+      "datetime_utc": "2004-05-14T18:48Z",
+      "source_file": "ILN_2004_14_1848.txt",
+      "similarity": 0.4256957769393921,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2021-06-16T23:53Z",
       "source_file": "ILN_2021_16_2353.txt",
-      "similarity": 0.43713104724884033,
+      "similarity": 0.42444682121276855,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-06-17T05:21Z",
+      "source_file": "ILN_2021_17_0521.txt",
+      "similarity": 0.42444682121276855,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2021-06-16T20:00Z",
       "source_file": "ILN_2021_16_2000.txt",
-      "similarity": 0.43713104724884033,
+      "similarity": 0.42444682121276855,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-06-16T16:17Z",
-      "source_file": "ILN_2024_16_1617.txt",
-      "similarity": 0.43397256731987,
+      "datetime_utc": "2014-04-02T00:07Z",
+      "source_file": "ILN_2014_02_0007.txt",
+      "similarity": 0.42202305793762207,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-06-16T10:45Z",
-      "source_file": "ILN_2024_16_1045.txt",
-      "similarity": 0.43397256731987,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-06-16T07:55Z",
-      "source_file": "ILN_2024_16_0755.txt",
-      "similarity": 0.43397256731987,
+      "datetime_utc": "2014-04-02T01:47Z",
+      "source_file": "ILN_2014_02_0147.txt",
+      "similarity": 0.42202305793762207,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4386421352624893,
-    "n_severe": 6,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.4260704517364502,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612071044-KILN-FXUS61-AFDILN",
-    "afd_time": "2026-12-07T10:44:00Z",
-    "updated": "2026-12-07T11:41:36.926602+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612072336-KILN-FXUS61-AFDILN",
+    "afd_time": "2026-12-07T23:36:00Z",
+    "updated": "2026-12-08T02:10:15.680178+00:00"
   }
 }
