@@ -1,91 +1,91 @@
 {
   "office": "BRO",
-  "product_id": "202612072321-KBRO-FXUS64-AFDBRO",
-  "afd_time": "2026-12-07T23:21:00Z",
+  "product_id": "202612081123-KBRO-FXUS64-AFDBRO-AAA",
+  "afd_time": "2026-12-08T11:23:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-08T02:10:15.680178+00:00",
-  "query_preview": "..\nIssued at 1115 AM CST Mon Dec 7 2026\n\nFollowing the passage of a cold front, temperatures will be \nunseasonably cool this afternoon, with highs reaching the mid-to-\nupper 60s and mostly sunny skies. Winds will shift to a more \neasterly direction tomorrow, allowing temperatures to warm to \nseasona",
+  "updated": "2026-12-08T13:21:25.863504+00:00",
+  "query_preview": "..\nIssued at 1040 PM CST Mon Dec 7 2026\n\nNear to below normal temperatures will continue through the week. \nEasterly winds Tuesday will begin to return moisture and slightly \nwarmer temperatures, with highs in the low to mid 70s across the \nboard. A midlevel sweeping across N TX Wednesday will bring",
   "analogs": [
     {
       "datetime_utc": "2017-09-09T09:08Z",
       "source_file": "BRO_2017_09_0908.txt",
-      "similarity": 0.5236704349517822,
+      "similarity": 0.5424606800079346,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-10-14T20:52Z",
-      "source_file": "BRO_2004_14_2052.txt",
-      "similarity": 0.5191295742988586,
+      "datetime_utc": "2004-02-17T15:31Z",
+      "source_file": "BRO_2004_17_1531.txt",
+      "similarity": 0.5401374101638794,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-08-29T08:48Z",
       "source_file": "BRO_2015_29_0848.txt",
-      "similarity": 0.5153036117553711,
+      "similarity": 0.538652241230011,
       "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-02-15T15:51Z",
-      "source_file": "BRO_2009_15_1551.txt",
-      "similarity": 0.5138718485832214,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-03-23T20:13Z",
-      "source_file": "BRO_2004_23_2013.txt",
-      "similarity": 0.5067948698997498,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-12T09:31Z",
-      "source_file": "BRO_2005_12_0931.txt",
-      "similarity": 0.506091833114624,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-12T16:12Z",
-      "source_file": "BRO_2005_12_1612.txt",
-      "similarity": 0.506091833114624,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-02-28T21:09Z",
-      "source_file": "BRO_2004_28_2109.txt",
-      "similarity": 0.5060610175132751,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-12-28T20:45Z",
-      "source_file": "BRO_2015_28_2045.txt",
-      "similarity": 0.5059241652488708,
-      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-02-04T03:59Z",
       "source_file": "BRO_2011_04_0359.txt",
-      "similarity": 0.5058013200759888,
+      "similarity": 0.5341342687606812,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-02-20T17:45Z",
+      "source_file": "BRO_2015_20_1745.txt",
+      "similarity": 0.531227707862854,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-02-20T09:53Z",
+      "source_file": "BRO_2015_20_0953.txt",
+      "similarity": 0.531227707862854,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-03-08T09:46Z",
+      "source_file": "BRO_2010_08_0946.txt",
+      "similarity": 0.5265930891036987,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-08-30T01:13Z",
+      "source_file": "BRO_2008_30_0113.txt",
+      "similarity": 0.5259846448898315,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-06-20T09:30Z",
+      "source_file": "BRO_2011_20_0930.txt",
+      "similarity": 0.5249655842781067,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-12-28T20:45Z",
+      "source_file": "BRO_2015_28_2045.txt",
+      "similarity": 0.5237969160079956,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.5108740508556366,
-    "n_severe": 0,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.5319180250167846,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612072321-KBRO-FXUS64-AFDBRO",
-    "afd_time": "2026-12-07T23:21:00Z",
-    "updated": "2026-12-08T02:10:15.680178+00:00"
+    "reason": "top-10 mean similarity 0.53 below confidence floor 0.7",
+    "product_id": "202612081123-KBRO-FXUS64-AFDBRO-AAA",
+    "afd_time": "2026-12-08T11:23:00Z",
+    "updated": "2026-12-08T13:21:25.863504+00:00"
   }
 }

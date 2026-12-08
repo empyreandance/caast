@@ -1,91 +1,92 @@
 {
   "office": "GYX",
-  "product_id": "202612080009-KGYX-FXUS61-AFDGYX",
-  "afd_time": "2026-12-08T00:09:00Z",
+  "product_id": "202612081118-KGYX-FXUS61-AFDGYX",
+  "afd_time": "2026-12-08T11:18:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-08T02:10:15.680178+00:00",
-  "query_preview": "..\nKEY MESSAGE 1 DESCRIPTION...\n\nA cold front is sweeping across Maine as of this writing with\nwesterly winds ramping up in its wake. Rainfall from early today \nhas produced some saturated soils and recent reports suggest\nthat winds of 40 mph have produced downed trees. Latest\nmesoanalysis show pres",
+  "updated": "2026-12-08T13:21:25.863504+00:00",
+  "query_preview": "..\nKEY MESSAGE 1 DESCRIPTION...Surface high pressure will build \nto our west today as the H5 pattern becomes more zonal. The \nlingering pressure gradient between the high to our west and \ndeparting low pressure to the northeast will result in continued\nbreezy conditions with westerly gusts up to aro",
   "analogs": [
-    {
-      "datetime_utc": "2021-03-26T10:37Z",
-      "source_file": "GYX_2021_26_1037.txt",
-      "similarity": 0.8372805714607239,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2007-04-11T13:41Z",
       "source_file": "GYX_2007_11_1341.txt",
-      "similarity": 0.7977449297904968,
+      "similarity": 0.8460113406181335,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-04-12T01:34Z",
-      "source_file": "GYX_2009_12_0134.txt",
-      "similarity": 0.6049209833145142,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2021-03-26T10:37Z",
+      "source_file": "GYX_2021_26_1037.txt",
+      "similarity": 0.8036825060844421,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2009-04-11T18:41Z",
-      "source_file": "GYX_2009_11_1841.txt",
-      "similarity": 0.6049209833145142,
+      "datetime_utc": "2004-03-25T06:56Z",
+      "source_file": "GYX_2004_25_0656.txt",
+      "similarity": 0.7352355718612671,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-02-14T03:33Z",
       "source_file": "GYX_2015_14_0333.txt",
-      "similarity": 0.5819047689437866,
+      "similarity": 0.7036670446395874,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-02-14T00:25Z",
       "source_file": "GYX_2015_14_0025.txt",
-      "similarity": 0.5819047689437866,
+      "similarity": 0.7036670446395874,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-03-25T06:56Z",
-      "source_file": "GYX_2004_25_0656.txt",
-      "similarity": 0.5767021179199219,
+      "datetime_utc": "2009-04-12T01:34Z",
+      "source_file": "GYX_2009_12_0134.txt",
+      "similarity": 0.6932560205459595,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-28T18:55Z",
-      "source_file": "GYX_2007_28_1855.txt",
-      "similarity": 0.5687680840492249,
+      "datetime_utc": "2009-04-11T18:41Z",
+      "source_file": "GYX_2009_11_1841.txt",
+      "similarity": 0.6932560205459595,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-29T01:48Z",
-      "source_file": "GYX_2007_29_0148.txt",
-      "similarity": 0.5687680840492249,
+      "datetime_utc": "2005-03-17T15:08Z",
+      "source_file": "GYX_2005_17_1508.txt",
+      "similarity": 0.6892099380493164,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-10-16T10:43Z",
-      "source_file": "GYX_2024_16_1043.txt",
-      "similarity": 0.5681161880493164,
-      "label": "quiet",
+      "datetime_utc": "2018-11-19T01:25Z",
+      "source_file": "GYX_2018_19_0125.txt",
+      "similarity": 0.6854673027992249,
+      "label": "winter",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-06-07T19:28Z",
+      "source_file": "GYX_2004_07_1928.txt",
+      "similarity": 0.6772218346595764,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.629103147983551,
-    "n_severe": 1,
+    "level": "QUIET",
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.7230674624443054,
+    "base_rate": 0.3880771607663106,
+    "signal_value": -0.1880771607663106,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
-    "product_id": "202612080009-KGYX-FXUS61-AFDGYX",
-    "afd_time": "2026-12-08T00:09:00Z",
-    "updated": "2026-12-08T02:10:15.680178+00:00"
+    "product_id": "202612081118-KGYX-FXUS61-AFDGYX",
+    "afd_time": "2026-12-08T11:18:00Z",
+    "updated": "2026-12-08T13:21:25.863504+00:00"
   }
 }

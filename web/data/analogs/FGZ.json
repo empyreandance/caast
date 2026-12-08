@@ -1,91 +1,91 @@
 {
   "office": "FGZ",
-  "product_id": "202612072356-KFGZ-FXUS65-AFDFGZ",
-  "afd_time": "2026-12-07T23:56:00Z",
+  "product_id": "202612081045-KFGZ-FXUS65-AFDFGZ",
+  "afd_time": "2026-12-08T10:45:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-08T02:10:15.680178+00:00",
-  "query_preview": "..Water vapor satellite imagery show a broad, weak \ntrough across the southwestern United Sates, with a low near \nsouthern California. The low is expected to move across southern \nArizona later today through Tuesday morning, with the main axis of \nthe trough passing through and east of Arizona Tuesd",
+  "updated": "2026-12-08T13:21:25.863504+00:00",
+  "query_preview": "..A weak disturbance is moving through eastern Arizona\nthis morning with a few isolated showers over the White Mountain\nregion. Once this disturbance moves out this morning, a ridge of\nhigh pressure will move into the area bringing a gradual warming\ntrend starting on Wednesday and peaking on Friday ",
   "analogs": [
+    {
+      "datetime_utc": "2013-09-24T14:58Z",
+      "source_file": "FGZ_2013_24_1458.txt",
+      "similarity": 0.5023219585418701,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-10-05T03:59Z",
+      "source_file": "FGZ_2014_05_0359.txt",
+      "similarity": 0.5009058117866516,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-10-04T22:30Z",
+      "source_file": "FGZ_2014_04_2230.txt",
+      "similarity": 0.5009058117866516,
+      "label": "severe_hail",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2008-12-28T03:36Z",
       "source_file": "FGZ_2008_28_0336.txt",
-      "similarity": 0.43666720390319824,
+      "similarity": 0.49786970019340515,
       "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-04-09T16:27Z",
+      "source_file": "FGZ_2012_09_1627.txt",
+      "similarity": 0.4970563054084778,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-12-11T16:59Z",
+      "source_file": "FGZ_2012_11_1659.txt",
+      "similarity": 0.4922269582748413,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-03-28T16:09Z",
+      "source_file": "FGZ_2014_28_1609.txt",
+      "similarity": 0.48966991901397705,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-10-14T16:24Z",
+      "source_file": "FGZ_2012_14_1624.txt",
+      "similarity": 0.4844673275947571,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-05-04T17:18Z",
       "source_file": "FGZ_2015_04_1718.txt",
-      "similarity": 0.42619556188583374,
+      "similarity": 0.4840427041053772,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-11-24T03:15Z",
-      "source_file": "FGZ_2012_24_0315.txt",
-      "similarity": 0.42376357316970825,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-11-24T09:30Z",
-      "source_file": "FGZ_2012_24_0930.txt",
-      "similarity": 0.42376357316970825,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-10-14T03:41Z",
-      "source_file": "FGZ_2010_14_0341.txt",
-      "similarity": 0.42018765211105347,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-04-09T16:27Z",
-      "source_file": "FGZ_2012_09_1627.txt",
-      "similarity": 0.4193740487098694,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-12-26T03:05Z",
-      "source_file": "FGZ_2011_26_0305.txt",
-      "similarity": 0.4169938564300537,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-02-29T16:12Z",
-      "source_file": "FGZ_2016_29_1612.txt",
-      "similarity": 0.41492486000061035,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-02-27T16:39Z",
-      "source_file": "FGZ_2012_27_1639.txt",
-      "similarity": 0.4103257656097412,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-03-28T16:09Z",
-      "source_file": "FGZ_2014_28_1609.txt",
-      "similarity": 0.4098051190376282,
+      "datetime_utc": "2014-03-24T03:50Z",
+      "source_file": "FGZ_2014_24_0350.txt",
+      "similarity": 0.4812141954898834,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4202001214027405,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.49306806921958923,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612072356-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-12-07T23:56:00Z",
-    "updated": "2026-12-08T02:10:15.680178+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612081045-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-12-08T10:45:00Z",
+    "updated": "2026-12-08T13:21:25.863504+00:00"
   }
 }
