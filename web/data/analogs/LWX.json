@@ -1,92 +1,91 @@
 {
   "office": "LWX",
-  "product_id": "202612080819-KLWX-FXUS61-AFDLWX",
-  "afd_time": "2026-12-08T08:19:00Z",
+  "product_id": "202612081935-KLWX-FXUS61-AFDLWX",
+  "afd_time": "2026-12-08T19:35:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-08T13:21:25.863504+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...After quiescent weather through Wednesday, the\nnext potential for precipitation arrives Thursday. \n\nA large area of surface high pressure currently centered near\nArkansas will spread eastward through Wednesday beneath zonal\nflow aloft. Expect seasonal temperatures both days, perha",
+  "updated": "2026-12-09T00:50:09.871279+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...High pressure through Wednesday. The next chance\nfor precipitation will be later Thursday through Friday morning.\n\nA broad area of high pressure building at the surface and in the\nmid-levels will promote dry conditions and light and variable\nwinds tonight through much of the day W",
   "analogs": [
-    {
-      "datetime_utc": "2005-09-28T19:05Z",
-      "source_file": "LWX_2005_28_1905.txt",
-      "similarity": 0.8659846782684326,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2008-06-17T18:20Z",
       "source_file": "LWX_2008_17_1820.txt",
-      "similarity": 0.8594210147857666,
+      "similarity": 0.7338191270828247,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-10-23T08:04Z",
-      "source_file": "LWX_2013_23_0804.txt",
-      "similarity": 0.8478235006332397,
+      "datetime_utc": "2014-01-16T09:00Z",
+      "source_file": "LWX_2014_16_0900_1.txt",
+      "similarity": 0.7100390791893005,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-04-16T01:47Z",
-      "source_file": "LWX_2007_16_0147.txt",
-      "similarity": 0.8358563780784607,
-      "label": "quiet",
+      "datetime_utc": "2014-01-16T15:03Z",
+      "source_file": "LWX_2014_16_1503.txt",
+      "similarity": 0.7100390791893005,
+      "label": "winter",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-28T19:05Z",
+      "source_file": "LWX_2005_28_1905.txt",
+      "similarity": 0.6880948543548584,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2018-07-03T19:11Z",
       "source_file": "LWX_2018_03_1911.txt",
-      "similarity": 0.827843427658081,
+      "similarity": 0.6819230318069458,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-07-04T02:04Z",
       "source_file": "LWX_2018_04_0204.txt",
-      "similarity": 0.827843427658081,
+      "similarity": 0.6819230318069458,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-01-16T15:03Z",
-      "source_file": "LWX_2014_16_1503.txt",
-      "similarity": 0.7750812768936157,
+      "datetime_utc": "2013-10-23T08:04Z",
+      "source_file": "LWX_2013_23_0804.txt",
+      "similarity": 0.6711094975471497,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2014-01-16T09:00Z",
-      "source_file": "LWX_2014_16_0900_1.txt",
-      "similarity": 0.7750812768936157,
-      "label": "winter",
+      "datetime_utc": "2007-04-16T01:47Z",
+      "source_file": "LWX_2007_16_0147.txt",
+      "similarity": 0.6483412384986877,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-04-17T07:26Z",
-      "source_file": "LWX_2006_17_0726.txt",
-      "similarity": 0.7238277196884155,
-      "label": "severe_wind",
+      "datetime_utc": "2009-07-11T19:35Z",
+      "source_file": "LWX_2009_11_1935.txt",
+      "similarity": 0.5909766554832458,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-04-17T15:40Z",
-      "source_file": "LWX_2006_17_1540.txt",
-      "similarity": 0.7238277196884155,
-      "label": "severe_wind",
+      "datetime_utc": "2009-07-12T06:41Z",
+      "source_file": "LWX_2009_12_0641.txt",
+      "similarity": 0.5909766554832458,
+      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
+    "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.8062590420246124,
-    "base_rate": 0.5958263093646458,
-    "signal_value": 0.004173690635354221,
+    "mean_similarity": 0.6707242250442504,
     "n_severe": 6,
     "n_total": 10,
-    "product_id": "202612080819-KLWX-FXUS61-AFDLWX",
-    "afd_time": "2026-12-08T08:19:00Z",
-    "updated": "2026-12-08T13:21:25.863504+00:00"
+    "reason": "top-10 mean similarity 0.67 below confidence floor 0.7",
+    "product_id": "202612081935-KLWX-FXUS61-AFDLWX",
+    "afd_time": "2026-12-08T19:35:00Z",
+    "updated": "2026-12-09T00:50:09.871279+00:00"
   }
 }

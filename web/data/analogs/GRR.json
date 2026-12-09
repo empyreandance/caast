@@ -1,91 +1,91 @@
 {
   "office": "GRR",
-  "product_id": "202612081131-KGRR-FXUS63-AFDGRR",
-  "afd_time": "2026-12-08T11:31:00Z",
+  "product_id": "202612082301-KGRR-FXUS63-AFDGRR",
+  "afd_time": "2026-12-08T23:01:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-08T13:21:25.863504+00:00",
-  "query_preview": "..\nIssued at 300 AM EST Tue Dec 8 2026\n\n- Dry through Thursday\n\nIR loop shows mostly clear skies stretching from Michigan west to\nthe Plains. However, water vapor imagery shows a short wave moving\nfrom North Dakota into Minnesota and this short wave will have a\nminor effect on our weather this after",
+  "updated": "2026-12-09T00:50:09.871279+00:00",
+  "query_preview": "..\nIssued at 115 PM EST Tue Dec 8 2026\n\n- Patchy Fog Possible Wednesday Morning\n\nCloud cover clears tonight with the potential for shallow patchy\nfog Wednesday morning. With temperatures falling into the 20s\nwe'll have to watch for slick spots for the morning commute.\nSouthwest winds are expected wi",
   "analogs": [
     {
-      "datetime_utc": "2006-01-19T08:29Z",
-      "source_file": "GRR_2006_19_0829.txt",
-      "similarity": 0.39610376954078674,
-      "label": "winter",
+      "datetime_utc": "2015-12-04T04:33Z",
+      "source_file": "GRR_2015_04_0433.txt",
+      "similarity": 0.4670279026031494,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-01-19T16:45Z",
-      "source_file": "GRR_2006_19_1645.txt",
-      "similarity": 0.39610376954078674,
-      "label": "winter",
+      "datetime_utc": "2015-12-03T23:27Z",
+      "source_file": "GRR_2015_03_2327.txt",
+      "similarity": 0.4670279026031494,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-04-16T00:01Z",
-      "source_file": "GRR_2015_16_0001.txt",
-      "similarity": 0.3927099108695984,
-      "label": "winter",
+      "datetime_utc": "2015-12-03T20:15Z",
+      "source_file": "GRR_2015_03_2015.txt",
+      "similarity": 0.4670279026031494,
+      "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-12-03T17:31Z",
+      "source_file": "GRR_2015_03_1731.txt",
+      "similarity": 0.4670279026031494,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-11-05T18:58Z",
+      "source_file": "GRR_2011_05_1858.txt",
+      "similarity": 0.4651035666465759,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-11-06T04:17Z",
+      "source_file": "GRR_2011_06_0417.txt",
+      "similarity": 0.4651035666465759,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-11-06T00:11Z",
+      "source_file": "GRR_2011_06_0011.txt",
+      "similarity": 0.4651035666465759,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2015-04-15T19:27Z",
       "source_file": "GRR_2015_15_1927.txt",
-      "similarity": 0.3927099108695984,
+      "similarity": 0.459520161151886,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-04-16T04:05Z",
       "source_file": "GRR_2015_16_0405.txt",
-      "similarity": 0.3927099108695984,
+      "similarity": 0.459520161151886,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-01-17T08:29Z",
-      "source_file": "GRR_2016_17_0829.txt",
-      "similarity": 0.3893314599990845,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-01-17T12:11Z",
-      "source_file": "GRR_2016_17_1211.txt",
-      "similarity": 0.3893314599990845,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-01-17T16:23Z",
-      "source_file": "GRR_2016_17_1623.txt",
-      "similarity": 0.3893314599990845,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-01-17T17:57Z",
-      "source_file": "GRR_2016_17_1757.txt",
-      "similarity": 0.3893314599990845,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-01-17T17:33Z",
-      "source_file": "GRR_2016_17_1733.txt",
-      "similarity": 0.3893314599990845,
+      "datetime_utc": "2015-04-16T00:01Z",
+      "source_file": "GRR_2015_16_0001.txt",
+      "similarity": 0.459520161151886,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.3916994571685791,
-    "n_severe": 0,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.46419827938079833,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612081131-KGRR-FXUS63-AFDGRR",
-    "afd_time": "2026-12-08T11:31:00Z",
-    "updated": "2026-12-08T13:21:25.863504+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612082301-KGRR-FXUS63-AFDGRR",
+    "afd_time": "2026-12-08T23:01:00Z",
+    "updated": "2026-12-09T00:50:09.871279+00:00"
   }
 }
