@@ -1,91 +1,91 @@
 {
   "office": "PHI",
-  "product_id": "202612082248-KPHI-FXUS61-AFDPHI",
-  "afd_time": "2026-12-08T22:48:00Z",
+  "product_id": "202612091119-KPHI-FXUS61-AFDPHI",
+  "afd_time": "2026-12-09T11:19:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-09T00:50:09.871279+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...A coastal low will affect the area Thursday and\nFriday.\n\nHigh pressure has settled into the region and will remain in \nplace through Wednesday. This will result in a period of dry \nconditions and seasonable temperatures, with highs ranging from \nthe mid 40s to low 50s and lows in ",
+  "updated": "2026-12-09T12:53:23.204723+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...A low passing well offshore may affect the area\nThursday night into Friday.\n\nBroad surface high pressure will remain in place through \ntonight. This will result in a period of dry conditions and \nseasonable temperatures. Highs today will range from the mid \n40s to mid 50s with low",
   "analogs": [
     {
       "datetime_utc": "2012-10-25T20:24Z",
       "source_file": "PHI_2012_25_2024.txt",
-      "similarity": 0.7877731323242188,
+      "similarity": 0.7886080145835876,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-19T02:07Z",
       "source_file": "PHI_2018_19_0207.txt",
-      "similarity": 0.731743574142456,
+      "similarity": 0.7170721888542175,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-12-03T03:03Z",
-      "source_file": "PHI_2014_03_0303.txt",
-      "similarity": 0.6831445693969727,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-12-03T02:22Z",
-      "source_file": "PHI_2014_03_0222.txt",
-      "similarity": 0.6831445693969727,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-12-02T21:05Z",
-      "source_file": "PHI_2014_02_2105.txt",
-      "similarity": 0.6831445693969727,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-12-03T06:00Z",
-      "source_file": "PHI_2014_03_0600.txt",
-      "similarity": 0.6831445693969727,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-10-25T03:42Z",
-      "source_file": "PHI_2017_25_0342.txt",
-      "similarity": 0.6816478967666626,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-05-14T07:20Z",
-      "source_file": "PHI_2010_14_0720.txt",
-      "similarity": 0.6616479158401489,
-      "label": "severe_wind",
+      "datetime_utc": "2017-07-23T07:26Z",
+      "source_file": "PHI_2017_23_0726.txt",
+      "similarity": 0.6262139081954956,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-05-14T07:32Z",
-      "source_file": "PHI_2010_14_0732.txt",
-      "similarity": 0.6616479158401489,
-      "label": "severe_wind",
+      "datetime_utc": "2017-05-25T18:17Z",
+      "source_file": "PHI_2017_25_1817.txt",
+      "similarity": 0.6134533286094666,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-11-25T08:45Z",
-      "source_file": "PHI_2004_25_0845.txt",
-      "similarity": 0.6554659605026245,
+      "datetime_utc": "2017-05-25T16:44Z",
+      "source_file": "PHI_2017_25_1644.txt",
+      "similarity": 0.6134533286094666,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-05-25T14:04Z",
+      "source_file": "PHI_2017_25_1404.txt",
+      "similarity": 0.6134533286094666,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-02-18T08:44Z",
+      "source_file": "PHI_2006_18_0844.txt",
+      "similarity": 0.6089353561401367,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-02-17T20:38Z",
+      "source_file": "PHI_2006_17_2038.txt",
+      "similarity": 0.6089353561401367,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-10-31T07:22Z",
+      "source_file": "PHI_2011_31_0722.txt",
+      "similarity": 0.6086210012435913,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-10-31T12:57Z",
+      "source_file": "PHI_2011_31_1257.txt",
+      "similarity": 0.6086210012435913,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.6912504673004151,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.6407366812229156,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.69 below confidence floor 0.7",
-    "product_id": "202612082248-KPHI-FXUS61-AFDPHI",
-    "afd_time": "2026-12-08T22:48:00Z",
-    "updated": "2026-12-09T00:50:09.871279+00:00"
+    "reason": "top-10 mean similarity 0.64 below confidence floor 0.7",
+    "product_id": "202612091119-KPHI-FXUS61-AFDPHI",
+    "afd_time": "2026-12-09T11:19:00Z",
+    "updated": "2026-12-09T12:53:23.204723+00:00"
   }
 }
