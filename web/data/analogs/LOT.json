@@ -1,91 +1,91 @@
 {
   "office": "LOT",
-  "product_id": "202612092348-KLOT-FXUS63-AFDLOT",
-  "afd_time": "2026-12-09T23:48:00Z",
+  "product_id": "202612101743-KLOT-FXUS63-AFDLOT",
+  "afd_time": "2026-12-10T17:43:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "..\nIssued at 106 PM CST Wed Dec 9 2026\n\nPer GOES-19 water vapor imagery and RAP-mesoanalysis fields, \nsomewhat discombobulated aggregate troughing is in place across \nthe northern United States within which several embedded short- \nwavelength toughs are propagating. A shortwave of interest is \ncurre",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "..\nIssued at 1255 AM CST Thu Dec 10 2026\n\nSoutherly winds prevail this morning; however, widespread\nnorthwest winds are being observed from northern Missouri \nthrough the Twin Cities from an approaching cold front moving \ntoward Chicagoland. The best chances for rain will be along and \nahead of this",
   "analogs": [
     {
-      "datetime_utc": "2006-05-16T08:44Z",
-      "source_file": "LOT_2006_16_0844.txt",
-      "similarity": 0.3305661678314209,
+      "datetime_utc": "2008-10-14T09:30Z",
+      "source_file": "LOT_2008_14_0930.txt",
+      "similarity": 0.39067843556404114,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-05-16T11:42Z",
-      "source_file": "LOT_2006_16_1142.txt",
-      "similarity": 0.3305661678314209,
+      "datetime_utc": "2008-10-14T11:43Z",
+      "source_file": "LOT_2008_14_1143.txt",
+      "similarity": 0.39067843556404114,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-05-16T18:08Z",
-      "source_file": "LOT_2006_16_1808.txt",
-      "similarity": 0.3305661678314209,
+      "datetime_utc": "2008-10-14T17:42Z",
+      "source_file": "LOT_2008_14_1742.txt",
+      "similarity": 0.39067843556404114,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-06-16T20:49Z",
-      "source_file": "LOT_2006_16_2049.txt",
-      "similarity": 0.3252559006214142,
-      "label": "tornado",
+      "datetime_utc": "2008-10-14T15:46Z",
+      "source_file": "LOT_2008_14_1546.txt",
+      "similarity": 0.39067843556404114,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-01-05T09:40Z",
-      "source_file": "LOT_2013_05_0940.txt",
-      "similarity": 0.32392361760139465,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-01-05T09:03Z",
-      "source_file": "LOT_2013_05_0903.txt",
-      "similarity": 0.32392361760139465,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-01-05T06:08Z",
-      "source_file": "LOT_2013_05_0608.txt",
-      "similarity": 0.323390930891037,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-??-11T09:40Z",
-      "source_file": "LOT_2005_11_0940.txt",
-      "similarity": 0.32213789224624634,
+      "datetime_utc": "2004-11-02T18:01Z",
+      "source_file": "LOT_2004_02_1801.txt",
+      "similarity": 0.3854019045829773,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-11-02T09:05Z",
       "source_file": "LOT_2004_02_0905.txt",
-      "similarity": 0.3174518942832947,
+      "similarity": 0.3854019045829773,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-11-02T18:01Z",
-      "source_file": "LOT_2004_02_1801.txt",
-      "similarity": 0.3174518942832947,
+      "datetime_utc": "2004-11-02T11:59Z",
+      "source_file": "LOT_2004_02_1159.txt",
+      "similarity": 0.3854019045829773,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-??-11T09:40Z",
+      "source_file": "LOT_2005_11_0940.txt",
+      "similarity": 0.38529765605926514,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-06-16T20:49Z",
+      "source_file": "LOT_2006_16_2049.txt",
+      "similarity": 0.3792459964752197,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-05-16T08:44Z",
+      "source_file": "LOT_2006_16_0844.txt",
+      "similarity": 0.3632509708404541,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.32452342510223386,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.38467140793800353,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
-    "product_id": "202612092348-KLOT-FXUS63-AFDLOT",
-    "afd_time": "2026-12-09T23:48:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
+    "product_id": "202612101743-KLOT-FXUS63-AFDLOT",
+    "afd_time": "2026-12-10T17:43:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

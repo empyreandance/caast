@@ -1,91 +1,92 @@
 {
   "office": "SGX",
-  "product_id": "202612100347-KSGX-FXUS66-AFDSGX",
-  "afd_time": "2026-12-10T03:47:00Z",
-  "section_type": "discussion",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "..FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...\nSAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO\nCOUNTIES...\n\n...UPDATED AVIATION DISCUSSION...\n\nModerate Santa Ana winds continue today with observed peak gusts \nthis morning 35 to 55 mph local gusts up to 65 mph in the \nwindies",
+  "product_id": "202612101718-KSGX-FXUS66-AFDSGX",
+  "afd_time": "2026-12-10T17:18:00Z",
+  "section_type": "long_term",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "..\nIssued at 215 AM PST Thu Dec 10 2026 \n(Sunday through Wednesday)\n\nNortheast winds will continue for Saturday night into Sunday with\nnortheast winds gusting to 35 to 45 mph along and below the\ncoastal slopes of the mountains. High temperatures for the coast\nand valleys on Sunday will warm slightly",
   "analogs": [
     {
-      "datetime_utc": "2013-02-05T17:30Z",
-      "source_file": "SGX_2013_05_1730.txt",
-      "similarity": 0.6910761594772339,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-12-30T17:48Z",
-      "source_file": "SGX_2004_30_1748.txt",
-      "similarity": 0.6768546104431152,
+      "datetime_utc": "2006-10-21T21:06Z",
+      "source_file": "SGX_2006_21_2106.txt",
+      "similarity": 0.7504675984382629,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2022-07-12T03:26Z",
       "source_file": "SGX_2022_12_0326.txt",
-      "similarity": 0.6756337881088257,
+      "similarity": 0.7496326565742493,
       "label": "severe_wind",
       "is_severe": true
     },
     {
+      "datetime_utc": "2016-05-14T20:20Z",
+      "source_file": "SGX_2016_14_2020.txt",
+      "similarity": 0.7439157366752625,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-01-12T10:28Z",
+      "source_file": "SGX_2013_12_1028.txt",
+      "similarity": 0.7409135103225708,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2019-06-21T04:28Z",
       "source_file": "SGX_2019_21_0428.txt",
-      "similarity": 0.6753817200660706,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-10-22T21:39Z",
-      "source_file": "SGX_2007_22_2139_1.txt",
-      "similarity": 0.6747280955314636,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-10-22T21:25Z",
-      "source_file": "SGX_2007_22_2125.txt",
-      "similarity": 0.6747280955314636,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-08-06T15:34Z",
-      "source_file": "SGX_2010_06_1534.txt",
-      "similarity": 0.6716468334197998,
+      "similarity": 0.7380255460739136,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-02-14T21:41Z",
       "source_file": "SGX_2015_14_2141.txt",
-      "similarity": 0.6703815460205078,
+      "similarity": 0.7370669841766357,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-04-02T11:26Z",
       "source_file": "SGX_2006_02_1126.txt",
-      "similarity": 0.6702698469161987,
+      "similarity": 0.7347660660743713,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-02-04T05:28Z",
-      "source_file": "SGX_2007_04_0528.txt",
-      "similarity": 0.6672624349594116,
+      "datetime_utc": "2014-10-20T15:25Z",
+      "source_file": "SGX_2014_20_1525.txt",
+      "similarity": 0.7330023646354675,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2023-05-13T15:52Z",
+      "source_file": "SGX_2023_13_1552.txt",
+      "similarity": 0.7298030257225037,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-08-06T15:34Z",
+      "source_file": "SGX_2010_06_1534.txt",
+      "similarity": 0.727462649345398,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.6747963130474091,
-    "n_severe": 2,
+    "level": "LOW",
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.7385056138038635,
+    "base_rate": 0.24531994822742054,
+    "signal_value": -0.14531994822742053,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.67 below confidence floor 0.7",
-    "product_id": "202612100347-KSGX-FXUS66-AFDSGX",
-    "afd_time": "2026-12-10T03:47:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "product_id": "202612101718-KSGX-FXUS66-AFDSGX",
+    "afd_time": "2026-12-10T17:18:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

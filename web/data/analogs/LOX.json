@@ -1,91 +1,91 @@
 {
   "office": "LOX",
-  "product_id": "202612092333-KLOX-FXUS66-AFDLOX",
-  "afd_time": "2026-12-09T23:33:00Z",
+  "product_id": "202612101742-KLOX-FXUS66-AFDLOX",
+  "afd_time": "2026-12-10T17:42:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "(SUN-WED)...09/125 PM.\n\nLower pressure will continue through the weekend, temperatures \nwill remain cooler and near normal into early next week. Periods \nof offshore flow are favored to continue at times into early next \nweek, though some amount of afternoon onshore flow is possible.\nSkies will rema",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "(SUN-WED)...10/416 AM.\n\nLower pressure will continue into Sunday, then early next week a \nweak ridge of high pressure centered well over the Pacific will \nstart to influence the region. Weak offshore flow is likely to \nredevelop Sunday morning which will allow for a small increase in \ntemperatures a",
   "analogs": [
     {
-      "datetime_utc": "2016-01-31T22:14Z",
-      "source_file": "LOX_2016_31_2214.txt",
-      "similarity": 0.41645222902297974,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2017-10-01T03:22Z",
+      "source_file": "LOX_2017_01_0322.txt",
+      "similarity": 0.4471290707588196,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-10-01T05:55Z",
+      "source_file": "LOX_2017_01_0555.txt",
+      "similarity": 0.4471290707588196,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-10-31T21:01Z",
+      "source_file": "LOX_2017_31_2101.txt",
+      "similarity": 0.4471290707588196,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2016-02-01T11:22Z",
       "source_file": "LOX_2016_01_1122.txt",
-      "similarity": 0.41645222902297974,
+      "similarity": 0.43821847438812256,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-08-14T16:10Z",
-      "source_file": "LOX_2004_14_1610.txt",
-      "similarity": 0.4142880141735077,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2016-01-31T22:14Z",
+      "source_file": "LOX_2016_31_2214.txt",
+      "similarity": 0.43821847438812256,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
       "datetime_utc": "2004-08-15T04:01Z",
       "source_file": "LOX_2004_15_0401.txt",
-      "similarity": 0.4142880141735077,
+      "similarity": 0.4372360110282898,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-08-14T20:25Z",
       "source_file": "LOX_2004_14_2025.txt",
-      "similarity": 0.4142880141735077,
+      "similarity": 0.4372360110282898,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-19T14:16Z",
-      "source_file": "LOX_2007_19_1416.txt",
-      "similarity": 0.4091174602508545,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2004-08-14T16:10Z",
+      "source_file": "LOX_2004_14_1610.txt",
+      "similarity": 0.4372360110282898,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-19T16:58Z",
-      "source_file": "LOX_2007_19_1658.txt",
-      "similarity": 0.4091174602508545,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2015-05-02T05:53Z",
+      "source_file": "LOX_2015_02_0553.txt",
+      "similarity": 0.436240017414093,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-19T16:10Z",
-      "source_file": "LOX_2007_19_1610.txt",
-      "similarity": 0.4091174602508545,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-19T11:40Z",
-      "source_file": "LOX_2007_19_1140.txt",
-      "similarity": 0.4091174602508545,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-19T11:44Z",
-      "source_file": "LOX_2007_19_1144.txt",
-      "similarity": 0.4091174602508545,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2015-05-02T03:44Z",
+      "source_file": "LOX_2015_02_0344.txt",
+      "similarity": 0.436240017414093,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4121355801820755,
-    "n_severe": 6,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.4402012228965759,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612092333-KLOX-FXUS66-AFDLOX",
-    "afd_time": "2026-12-09T23:33:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612101742-KLOX-FXUS66-AFDLOX",
+    "afd_time": "2026-12-10T17:42:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

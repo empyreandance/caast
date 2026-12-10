@@ -1,92 +1,91 @@
 {
   "office": "TBW",
-  "product_id": "202612100048-KTBW-FXUS62-AFDTBW",
-  "afd_time": "2026-12-10T00:48:00Z",
+  "product_id": "202612101900-KTBW-FXUS62-AFDTBW",
+  "afd_time": "2026-12-10T19:00:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "..\nIssued at 230 PM EST Wed Dec 9 2026\n\nEarly afternoon satellite and U/A analysis depicts a NE-SW \noriented L/w trough axis extending from the Great Lakes across the\nC Plains and into the SW U.S., with downstream zonal flow \noverspreading the state north of a flat ridge axis over the N \nCaribbean/S",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "..\nIssued at 122 PM EST Thu Dec 10 2026\nThe pattern across the region this afternoon features a deepening \ntrough aloft moving across the eastern half of the country with a \nsurface frontal boundary making its way across the Florida \npeninsula. This front brought a band of mostly showers earlier tod",
   "analogs": [
     {
       "datetime_utc": "2009-06-15T12:57Z",
       "source_file": "TBW_2009_15_1257.txt",
-      "similarity": 0.9421477317810059,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-01-29T08:28Z",
-      "source_file": "TBW_2015_29_0828.txt",
-      "similarity": 0.9146661758422852,
+      "similarity": 0.761146068572998,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-07-16T17:00Z",
       "source_file": "TBW_2010_16_1700.txt",
-      "similarity": 0.9053614139556885,
+      "similarity": 0.7201372385025024,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-07-03T18:36Z",
+      "source_file": "TBW_2014_03_1836.txt",
+      "similarity": 0.7086809277534485,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-08-21T07:02Z",
       "source_file": "TBW_2015_21_0702.txt",
-      "similarity": 0.8887395262718201,
+      "similarity": 0.6987522840499878,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-11-27T08:20Z",
       "source_file": "TBW_2015_27_0820.txt",
-      "similarity": 0.8707325458526611,
+      "similarity": 0.693209707736969,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-08-15T19:02Z",
-      "source_file": "TBW_2015_15_1902.txt",
-      "similarity": 0.8669849634170532,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2014-12-15T08:57Z",
       "source_file": "TBW_2014_15_0857.txt",
-      "similarity": 0.8621205687522888,
+      "similarity": 0.6893672943115234,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-07-03T18:36Z",
-      "source_file": "TBW_2014_03_1836.txt",
-      "similarity": 0.8547849059104919,
+      "datetime_utc": "2015-01-29T08:28Z",
+      "source_file": "TBW_2015_29_0828.txt",
+      "similarity": 0.6862564086914062,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-07-12T13:23Z",
-      "source_file": "TBW_2009_12_1323_1.txt",
-      "similarity": 0.8390557765960693,
-      "label": "tornado",
+      "datetime_utc": "2015-08-15T19:02Z",
+      "source_file": "TBW_2015_15_1902.txt",
+      "similarity": 0.6845822334289551,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-12-29T09:55Z",
       "source_file": "TBW_2015_29_0955.txt",
-      "similarity": 0.8379188776016235,
+      "similarity": 0.6801236867904663,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-07-12T13:23Z",
+      "source_file": "TBW_2009_12_1323_1.txt",
+      "similarity": 0.6753939390182495,
+      "label": "tornado",
+      "is_severe": true
     }
   ],
   "signal": {
-    "level": "MODERATE",
+    "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.8782512485980988,
-    "base_rate": 0.6272938636552354,
-    "signal_value": 0.17270613634476462,
+    "mean_similarity": 0.6997649788856506,
     "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612100048-KTBW-FXUS62-AFDTBW",
-    "afd_time": "2026-12-10T00:48:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "reason": "top-10 mean similarity 0.70 below confidence floor 0.7",
+    "product_id": "202612101900-KTBW-FXUS62-AFDTBW",
+    "afd_time": "2026-12-10T19:00:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

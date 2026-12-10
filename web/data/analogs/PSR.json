@@ -1,91 +1,91 @@
 {
   "office": "PSR",
-  "product_id": "202612092332-KPSR-FXUS65-AFDPSR",
-  "afd_time": "2026-12-09T23:32:00Z",
+  "product_id": "202612101719-KPSR-FXUS65-AFDPSR",
+  "afd_time": "2026-12-10T17:19:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "/Saturday through Tuesday/...\nThe large scale weather regime is not expected to change much \nthrough the first half of next week, but a passing trough to our \nnorth will bring noticeably cooler temperatures. In addition to the \ncooler air, the trough should also bring a brief period of thin high \ncl",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "/Saturday through Wednesday/...\nThe pattern is not expected to change much going into next week as\nthe northern jet stream should keep any weather systems mostly to\nour north. There will be one weak shortwave following the Friday \nsystem, but its track will carry it through the Four Corners area \nla",
   "analogs": [
     {
       "datetime_utc": "2017-12-07T15:37Z",
       "source_file": "PSR_2017_07_1537.txt",
-      "similarity": 0.5313042402267456,
+      "similarity": 0.5392658710479736,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-09-30T17:08Z",
+      "source_file": "PSR_2013_30_1708.txt",
+      "similarity": 0.5365586876869202,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-03-10T18:02Z",
       "source_file": "PSR_2006_10_1802.txt",
-      "similarity": 0.5155914425849915,
+      "similarity": 0.5310066938400269,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-03-10T12:18Z",
       "source_file": "PSR_2006_10_1218.txt",
-      "similarity": 0.5155914425849915,
+      "similarity": 0.5310066938400269,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-10-05T18:03Z",
-      "source_file": "PSR_2006_05_1803.txt",
-      "similarity": 0.5130828619003296,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-10-04T21:43Z",
-      "source_file": "PSR_2006_04_2143.txt",
-      "similarity": 0.5130828619003296,
+      "datetime_utc": "2006-10-05T09:47Z",
+      "source_file": "PSR_2006_05_0947.txt",
+      "similarity": 0.527106523513794,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-10-05T09:51Z",
       "source_file": "PSR_2006_05_0951.txt",
-      "similarity": 0.5130828619003296,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-10-05T09:47Z",
-      "source_file": "PSR_2006_05_0947.txt",
-      "similarity": 0.5130828619003296,
+      "similarity": 0.527106523513794,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-10-05T04:10Z",
       "source_file": "PSR_2006_05_0410.txt",
-      "similarity": 0.5130828619003296,
+      "similarity": 0.527106523513794,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-10-05T18:03Z",
+      "source_file": "PSR_2006_05_1803.txt",
+      "similarity": 0.527106523513794,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-10-04T21:43Z",
+      "source_file": "PSR_2006_04_2143.txt",
+      "similarity": 0.527106523513794,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2022-03-23T23:06Z",
       "source_file": "PSR_2022_23_2306.txt",
-      "similarity": 0.5126433372497559,
+      "similarity": 0.5159236192703247,
       "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-12-06T04:25Z",
-      "source_file": "PSR_2009_06_0425.txt",
-      "similarity": 0.5088645219802856,
-      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.5149409294128418,
-    "n_severe": 9,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.5289294183254242,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612092332-KPSR-FXUS65-AFDPSR",
-    "afd_time": "2026-12-09T23:32:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "reason": "top-10 mean similarity 0.53 below confidence floor 0.7",
+    "product_id": "202612101719-KPSR-FXUS65-AFDPSR",
+    "afd_time": "2026-12-10T17:19:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

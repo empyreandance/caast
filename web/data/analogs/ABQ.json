@@ -1,91 +1,91 @@
 {
   "office": "ABQ",
-  "product_id": "202612092327-KABQ-FXUS65-AFDABQ-AAA",
-  "afd_time": "2026-12-09T23:27:00Z",
+  "product_id": "202612101937-KABQ-FXUS65-AFDABQ",
+  "afd_time": "2026-12-10T19:37:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "..\n(Thursday night through next Tuesday)\nIssued at 1023 AM MST Wed Dec 9 2026\n\nThe flow aloft will turn more westerly on Friday, introducing a \nsubtle and dry shortwave into the central Rockies. This will drag\na stronger gradient aloft into NM, leading to breezy conditions,\nmostly over eastern zones",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "..\n(Saturday through Wednesday)\nIssued at 1121 AM MST Thu Dec 10 2026\n\nThe Friday night-Saturday morning winds will gradually abate \nthrough the day. The base of the northwestern states trough will\nhave crossed the state early in the morning, and while the\ngradient aloft will stay strong into the af",
   "analogs": [
+    {
+      "datetime_utc": "2004-06-10T21:01Z",
+      "source_file": "ABQ_2004_10_2101.txt",
+      "similarity": 0.45557212829589844,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-02-20T10:53Z",
+      "source_file": "ABQ_2011_20_1053.txt",
+      "similarity": 0.44549810886383057,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-01-15T10:05Z",
+      "source_file": "ABQ_2005_15_1005.txt",
+      "similarity": 0.43662455677986145,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2004-03-11T21:15Z",
       "source_file": "ABQ_2004_11_2115.txt",
-      "similarity": 0.43686890602111816,
+      "similarity": 0.43422019481658936,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-12-12T10:42Z",
+      "source_file": "ABQ_2004_12_1042.txt",
+      "similarity": 0.43366748094558716,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2024-11-10T09:32Z",
       "source_file": "ABQ_2024_10_0932.txt",
-      "similarity": 0.43038174510002136,
+      "similarity": 0.4324055314064026,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-12-12T10:42Z",
-      "source_file": "ABQ_2004_12_1042.txt",
-      "similarity": 0.42801564931869507,
-      "label": "quiet",
+      "datetime_utc": "2005-12-27T09:50Z",
+      "source_file": "ABQ_2005_27_0950.txt",
+      "similarity": 0.42764580249786377,
+      "label": "winter",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-06-10T21:01Z",
-      "source_file": "ABQ_2004_10_2101.txt",
-      "similarity": 0.423091858625412,
-      "label": "tornado",
-      "is_severe": true
     },
     {
       "datetime_utc": "2008-06-07T09:08Z",
       "source_file": "ABQ_2008_07_0908.txt",
-      "similarity": 0.42226189374923706,
+      "similarity": 0.4271346926689148,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-12-11T10:19Z",
-      "source_file": "ABQ_2004_11_1019.txt",
-      "similarity": 0.4198777675628662,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2025-10-07T07:18Z",
-      "source_file": "ABQ_2025_07_0718.txt",
-      "similarity": 0.4198731482028961,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-12-27T09:31Z",
-      "source_file": "ABQ_2020_27_0931.txt",
-      "similarity": 0.4175688624382019,
+      "datetime_utc": "2009-04-01T09:29Z",
+      "source_file": "ABQ_2009_01_0929.txt",
+      "similarity": 0.42400166392326355,
       "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-11-03T09:41Z",
-      "source_file": "ABQ_2004_03_0941.txt",
-      "similarity": 0.41517511010169983,
-      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-12-15T10:06Z",
       "source_file": "ABQ_2006_15_1006.txt",
-      "similarity": 0.41493135690689087,
+      "similarity": 0.4221920967102051,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.42280462980270384,
-    "n_severe": 3,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.4338962256908417,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612092327-KABQ-FXUS65-AFDABQ-AAA",
-    "afd_time": "2026-12-09T23:27:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612101937-KABQ-FXUS65-AFDABQ",
+    "afd_time": "2026-12-10T19:37:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }

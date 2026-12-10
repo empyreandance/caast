@@ -1,92 +1,92 @@
 {
   "office": "DVN",
-  "product_id": "202612092358-KDVN-FXUS63-AFDDVN",
-  "afd_time": "2026-12-09T23:58:00Z",
+  "product_id": "202612101832-KDVN-FXUS63-AFDDVN",
+  "afd_time": "2026-12-10T18:32:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-10T04:15:59.657049+00:00",
-  "query_preview": "/THURSDAY NIGHT THROUGH WEDNESDAY/...\nIssued at 103 PM CST Wed Dec 9 2026\n\nThursday night through Wednesday\nAssessment...high (>80%) confidence of another system Saturday.\nLow to medium (20-35%) confidence on precipitation type.\n\nWindy conditions will develop Friday night and continue into \nSaturday",
+  "updated": "2026-12-10T19:54:49.543587+00:00",
+  "query_preview": "/SATURDAY THROUGH WEDNESDAY/...\nIssued at 1231 PM CST Thu Dec 10 2026\n\nSaturday through Thursday\nAssessment...high (>80%) confidence on windy conditions Saturday\nand turning cooler next week.\n\nStrong southerly winds will be seen Saturday and perhaps into the \nearly evening as the next system moves a",
   "analogs": [
     {
-      "datetime_utc": "2025-08-08T20:15Z",
-      "source_file": "DVN_2025_08_2015.txt",
-      "similarity": 0.8898335695266724,
+      "datetime_utc": "2008-07-23T07:55Z",
+      "source_file": "DVN_2008_23_0755.txt",
+      "similarity": 0.9372284412384033,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-06-18T19:56Z",
+      "source_file": "DVN_2010_18_1956.txt",
+      "similarity": 0.9357905983924866,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-23T20:10Z",
+      "source_file": "DVN_2010_23_2010.txt",
+      "similarity": 0.9306472539901733,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-03-16T20:16Z",
+      "source_file": "DVN_2011_16_2016.txt",
+      "similarity": 0.9294836521148682,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-08-19T08:30Z",
+      "source_file": "DVN_2009_19_0830.txt",
+      "similarity": 0.9258646965026855,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-08-19T08:31Z",
+      "source_file": "DVN_2009_19_0831.txt",
+      "similarity": 0.9258646965026855,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-04-19T08:15Z",
+      "source_file": "DVN_2012_19_0815.txt",
+      "similarity": 0.9186460971832275,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-04-19T11:32Z",
       "source_file": "DVN_2012_19_1132.txt",
-      "similarity": 0.8775163888931274,
+      "similarity": 0.9186460971832275,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-04-19T08:15Z",
-      "source_file": "DVN_2012_19_0815.txt",
-      "similarity": 0.8775163888931274,
+      "datetime_utc": "2006-04-28T08:50Z",
+      "source_file": "DVN_2006_28_0850.txt",
+      "similarity": 0.9170995950698853,
       "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-10-28T02:31Z",
-      "source_file": "DVN_2005_28_0231.txt",
-      "similarity": 0.8766648769378662,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-07-23T20:10Z",
-      "source_file": "DVN_2010_23_2010.txt",
-      "similarity": 0.8738336563110352,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-12-04T09:13Z",
-      "source_file": "DVN_2011_04_0913.txt",
-      "similarity": 0.8693042397499084,
-      "label": "winter",
-      "is_severe": false
     },
     {
       "datetime_utc": "2012-06-20T23:44Z",
       "source_file": "DVN_2012_20_2344.txt",
-      "similarity": 0.867901086807251,
+      "similarity": 0.9162668585777283,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-06-20T20:25Z",
-      "source_file": "DVN_2012_20_2025.txt",
-      "similarity": 0.867901086807251,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-06-21T04:42Z",
-      "source_file": "DVN_2012_21_0442.txt",
-      "similarity": 0.867901086807251,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-06-18T19:56Z",
-      "source_file": "DVN_2010_18_1956.txt",
-      "similarity": 0.8678392171859741,
-      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.8736211597919464,
+    "level": "HIGH",
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.9255537986755371,
     "base_rate": 0.5891806247170666,
-    "signal_value": 0.21081937528293349,
-    "n_severe": 8,
+    "signal_value": 0.41081937528293344,
+    "n_severe": 10,
     "n_total": 10,
-    "product_id": "202612092358-KDVN-FXUS63-AFDDVN",
-    "afd_time": "2026-12-09T23:58:00Z",
-    "updated": "2026-12-10T04:15:59.657049+00:00"
+    "product_id": "202612101832-KDVN-FXUS63-AFDDVN",
+    "afd_time": "2026-12-10T18:32:00Z",
+    "updated": "2026-12-10T19:54:49.543587+00:00"
   }
 }
