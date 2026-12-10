@@ -1,91 +1,91 @@
 {
   "office": "MSO",
-  "product_id": "202612091210-KMSO-FXUS65-AFDMSO",
-  "afd_time": "2026-12-09T12:10:00Z",
+  "product_id": "202612092129-KMSO-FXUS65-AFDMSO",
+  "afd_time": "2026-12-09T21:29:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-09T12:53:23.204723+00:00",
-  "query_preview": "..\n\nKEY MESSAGES:\n\n-  Precipitation tapering off early this morning..\n\n-  Light precipitation ramps up later today into Thursday with \n   further rising snow levels and gusty winds.\n\n-  Highest impacts arrive Thursday afternoon into Friday as a \n   sharp cold front brings heavy mountain snow, valley",
+  "updated": "2026-12-10T04:15:59.657049+00:00",
+  "query_preview": "..\n\nKEY MESSAGES:\n\n-  Lingering mountain snow and increased winds tonight\n\n-  Significant cold front Thursday night with potential snow bands\n   on Friday.\n\n-  Sunday and late Monday into Tuesday appear to be periods of\n   widespread precipitation. \n\n\nA slug of moisture continues to stream into the ",
   "analogs": [
-    {
-      "datetime_utc": "2006-01-06T04:26Z",
-      "source_file": "MSO_2006_06_0426.txt",
-      "similarity": 0.42891228199005127,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2006-01-05T21:34Z",
       "source_file": "MSO_2006_05_2134.txt",
-      "similarity": 0.42891228199005127,
+      "similarity": 0.4304123818874359,
       "label": "flood",
       "is_severe": false
     },
     {
+      "datetime_utc": "2006-01-06T04:26Z",
+      "source_file": "MSO_2006_06_0426.txt",
+      "similarity": 0.4304123818874359,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2019-12-16T03:58Z",
       "source_file": "MSO_2019_16_0358.txt",
-      "similarity": 0.4278736114501953,
+      "similarity": 0.4276799261569977,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-10-24T23:35Z",
       "source_file": "MSO_2005_24_2335.txt",
-      "similarity": 0.41281792521476746,
+      "similarity": 0.4160158038139343,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-06-28T20:53Z",
       "source_file": "MSO_2004_28_2053_1.txt",
-      "similarity": 0.409360408782959,
+      "similarity": 0.4109446108341217,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2020-01-26T10:39Z",
       "source_file": "MSO_2020_26_1039.txt",
-      "similarity": 0.40564286708831787,
+      "similarity": 0.4032677710056305,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-07-13T00:26Z",
       "source_file": "MSO_2007_13_0026.txt",
-      "similarity": 0.4036704897880554,
+      "similarity": 0.402937650680542,
       "label": "tornado",
       "is_severe": true
     },
     {
+      "datetime_utc": "2018-08-28T09:20Z",
+      "source_file": "MSO_2018_28_0920.txt",
+      "similarity": 0.4018903970718384,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2006-12-21T01:59Z",
       "source_file": "MSO_2006_21_0159.txt",
-      "similarity": 0.4014591574668884,
+      "similarity": 0.4014377295970917,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-09-03T14:42Z",
-      "source_file": "MSO_2011_03_1442.txt",
-      "similarity": 0.39868104457855225,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-08-28T09:20Z",
-      "source_file": "MSO_2018_28_0920.txt",
-      "similarity": 0.3973543047904968,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2021-09-17T09:03Z",
+      "source_file": "MSO_2021_17_0903.txt",
+      "similarity": 0.3981710374355316,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.4114684373140335,
-    "n_severe": 5,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.41231696903705595,
+    "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612091210-KMSO-FXUS65-AFDMSO",
-    "afd_time": "2026-12-09T12:10:00Z",
-    "updated": "2026-12-09T12:53:23.204723+00:00"
+    "product_id": "202612092129-KMSO-FXUS65-AFDMSO",
+    "afd_time": "2026-12-09T21:29:00Z",
+    "updated": "2026-12-10T04:15:59.657049+00:00"
   }
 }

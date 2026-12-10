@@ -1,91 +1,91 @@
 {
   "office": "IWX",
-  "product_id": "202612091115-KIWX-FXUS63-AFDIWX",
-  "afd_time": "2026-12-09T11:15:00Z",
+  "product_id": "202612092352-KIWX-FXUS63-AFDIWX",
+  "afd_time": "2026-12-09T23:52:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-09T12:53:23.204723+00:00",
-  "query_preview": "..\nIssued at 106 AM EST Wed Dec 9 2026\n\nA large area of surface high pressure centered over the mid \nMississippi River valley will keep things dry through at least the \nfirst half of Thursday. Much like last night, increased radiational \ncooling due to mostly clear skies will result in temperatures ",
+  "updated": "2026-12-10T04:15:59.657049+00:00",
+  "query_preview": "..\nIssued at 150 PM EST Wed Dec 9 2026\n\nWeak warm air advection has generated an area of mid-level clouds \nspreading north. Time height cross sections reveal a stout dry later \nbelow 9,000 feet, precluding the risk of any showers. In tandem, \nclouds are also keeping temperatures in the 30s at many l",
   "analogs": [
+    {
+      "datetime_utc": "2006-04-11T11:07Z",
+      "source_file": "IWX_2006_11_1107.txt",
+      "similarity": 0.4022841453552246,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-04-11T08:39Z",
+      "source_file": "IWX_2006_11_0839.txt",
+      "similarity": 0.4022841453552246,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-04-11T17:37Z",
+      "source_file": "IWX_2006_11_1737.txt",
+      "similarity": 0.4022841453552246,
+      "label": "tornado",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2019-02-11T21:01Z",
       "source_file": "IWX_2019_11_2101.txt",
-      "similarity": 0.3733089566230774,
+      "similarity": 0.39938390254974365,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-02-11T23:29Z",
       "source_file": "IWX_2019_11_2329_1.txt",
-      "similarity": 0.3733089566230774,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-02-12T06:40Z",
-      "source_file": "IWX_2019_12_0640.txt",
-      "similarity": 0.3733089566230774,
+      "similarity": 0.39938390254974365,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-02-12T05:00Z",
       "source_file": "IWX_2019_12_0500.txt",
-      "similarity": 0.3733089566230774,
+      "similarity": 0.39938390254974365,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-02-12T02:19Z",
       "source_file": "IWX_2019_12_0219.txt",
-      "similarity": 0.3733089566230774,
+      "similarity": 0.39938390254974365,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-07-12T23:32Z",
-      "source_file": "IWX_2004_12_2332.txt",
-      "similarity": 0.3698234260082245,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-07-12T19:45Z",
-      "source_file": "IWX_2004_12_1945.txt",
-      "similarity": 0.3698234260082245,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-07-13T06:03Z",
-      "source_file": "IWX_2004_13_0603.txt",
-      "similarity": 0.3698234260082245,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-02-05T20:58Z",
-      "source_file": "IWX_2007_05_2058.txt",
-      "similarity": 0.3646338880062103,
+      "datetime_utc": "2019-02-12T06:40Z",
+      "source_file": "IWX_2019_12_0640.txt",
+      "similarity": 0.39938390254974365,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2012-06-11T20:04Z",
-      "source_file": "IWX_2012_11_2004.txt",
-      "similarity": 0.36175230145454407,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2012-06-02T17:43Z",
+      "source_file": "IWX_2012_02_1743.txt",
+      "similarity": 0.39000511169433594,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-06-02T07:47Z",
+      "source_file": "IWX_2012_02_0747_1.txt",
+      "similarity": 0.39000511169433594,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.37024012506008147,
-    "n_severe": 4,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.3983782172203064,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612091115-KIWX-FXUS63-AFDIWX",
-    "afd_time": "2026-12-09T11:15:00Z",
-    "updated": "2026-12-09T12:53:23.204723+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612092352-KIWX-FXUS63-AFDIWX",
+    "afd_time": "2026-12-09T23:52:00Z",
+    "updated": "2026-12-10T04:15:59.657049+00:00"
   }
 }

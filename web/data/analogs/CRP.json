@@ -1,91 +1,91 @@
 {
   "office": "CRP",
-  "product_id": "202612091145-KCRP-FXUS64-AFDCRP",
-  "afd_time": "2026-12-09T11:45:00Z",
+  "product_id": "202612092342-KCRP-FXUS64-AFDCRP",
+  "afd_time": "2026-12-09T23:42:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-09T12:53:23.204723+00:00",
-  "query_preview": "..\nIssued at 1227 AM CST Wed Dec 9 2026\n\nWeak isentropic lift the rest of tonight and into Wednesday morning \nwill lead to some patchy light showers or drizzle as a weak \nreinforcing surface boundary drifts in. The 850-700mb boundary moves \nthrough by mid-day and will end rain chances. We'll keep a ",
+  "updated": "2026-12-10T04:15:59.657049+00:00",
+  "query_preview": "..\nIssued at 126 PM CST Wed Dec 9 2026\n\nThe forecast is remaining on track from previous issuance. Will have \nto monitor guidance for the potential of fog Thursday night into \nFriday morning. Though per the previous model guidance fog potential \nfor this period is looking less likely. This weekend i",
   "analogs": [
     {
-      "datetime_utc": "2015-12-05T09:58Z",
-      "source_file": "CRP_2015_05_0958.txt",
-      "similarity": 0.4047386646270752,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-12-05T17:24Z",
-      "source_file": "CRP_2015_05_1724.txt",
-      "similarity": 0.4047386646270752,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-12-05T14:49Z",
-      "source_file": "CRP_2015_05_1449.txt",
-      "similarity": 0.4047386646270752,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-05-18T20:00Z",
-      "source_file": "CRP_2010_18_2000.txt",
-      "similarity": 0.40351954102516174,
-      "label": "tornado",
+      "datetime_utc": "2008-04-22T09:08Z",
+      "source_file": "CRP_2008_22_0908.txt",
+      "similarity": 0.42723917961120605,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-19T09:21Z",
-      "source_file": "CRP_2023_19_0921.txt",
-      "similarity": 0.40161222219467163,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2008-04-22T14:55Z",
+      "source_file": "CRP_2008_22_1455.txt",
+      "similarity": 0.42723917961120605,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-19T16:59Z",
-      "source_file": "CRP_2023_19_1659.txt",
-      "similarity": 0.40161222219467163,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2006-01-19T21:23Z",
+      "source_file": "CRP_2006_19_2123.txt",
+      "similarity": 0.42115265130996704,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2023-05-19T11:46Z",
-      "source_file": "CRP_2023_19_1146.txt",
-      "similarity": 0.40161222219467163,
+      "datetime_utc": "2014-09-21T00:46Z",
+      "source_file": "CRP_2014_21_0046.txt",
+      "similarity": 0.41997411847114563,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2014-09-21T08:59Z",
       "source_file": "CRP_2014_21_0859.txt",
-      "similarity": 0.40065139532089233,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-09-21T00:46Z",
-      "source_file": "CRP_2014_21_0046.txt",
-      "similarity": 0.40065139532089233,
+      "similarity": 0.41997411847114563,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2014-09-20T20:03Z",
       "source_file": "CRP_2014_20_2003.txt",
-      "similarity": 0.40065139532089233,
+      "similarity": 0.41997411847114563,
       "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-03-15T00:26Z",
+      "source_file": "CRP_2019_15_0026.txt",
+      "similarity": 0.4184423089027405,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-03-14T21:03Z",
+      "source_file": "CRP_2019_14_2103.txt",
+      "similarity": 0.4184423089027405,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-12-05T17:24Z",
+      "source_file": "CRP_2015_05_1724.txt",
+      "similarity": 0.41743770241737366,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-12-05T09:58Z",
+      "source_file": "CRP_2015_05_0958.txt",
+      "similarity": 0.41743770241737366,
+      "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.4024526387453079,
-    "n_severe": 1,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4207313388586044,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612091145-KCRP-FXUS64-AFDCRP",
-    "afd_time": "2026-12-09T11:45:00Z",
-    "updated": "2026-12-09T12:53:23.204723+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612092342-KCRP-FXUS64-AFDCRP",
+    "afd_time": "2026-12-09T23:42:00Z",
+    "updated": "2026-12-10T04:15:59.657049+00:00"
   }
 }
