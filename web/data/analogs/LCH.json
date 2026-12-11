@@ -1,78 +1,78 @@
 {
   "office": "LCH",
-  "product_id": "202612101705-KLCH-FXUS64-AFDLCH",
-  "afd_time": "2026-12-10T17:05:00Z",
+  "product_id": "202612110502-KLCH-FXUS64-AFDLCH",
+  "afd_time": "2026-12-11T05:02:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-10T19:54:49.543587+00:00",
-  "query_preview": "..\n(Tonight through next Wednesday)\nIssued at 1122 PM CST Wed Dec 9 2026\n\nTodays weather was driven by isentropic upglide in the low \nlevels. This led to generally overcast skies along with light \nrain. Surface analysis shows a reinforcing round of cold air \nmoving into our region, which will drop o",
+  "updated": "2026-12-11T10:21:13.727436+00:00",
+  "query_preview": "..\n(Tonight through next Thursday)\nIssued at 1101 PM CST Thu Dec 10 2026\n\nSurface analysis shows light to calm winds across the CWA as high\npressure starts to build overhead. With the light winds and clear\nskies, we can expect efficient radiational cooling with lows \ndropping into or near the 30s ac",
   "analogs": [
-    {
-      "datetime_utc": "2007-09-03T20:48Z",
-      "source_file": "LCH_2007_03_2048.txt",
-      "similarity": 0.43117085099220276,
-      "label": "flood",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2012-06-08T20:12Z",
       "source_file": "LCH_2012_08_2012.txt",
-      "similarity": 0.4286681115627289,
+      "similarity": 0.4871288537979126,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-12-20T21:30Z",
+      "source_file": "LCH_2013_20_2130.txt",
+      "similarity": 0.4817436933517456,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2019-01-02T15:56Z",
       "source_file": "LCH_2019_02_1556_1.txt",
-      "similarity": 0.41793662309646606,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-01-02T09:48Z",
-      "source_file": "LCH_2019_02_0948.txt",
-      "similarity": 0.41793662309646606,
+      "similarity": 0.4765663743019104,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-01-02T11:27Z",
       "source_file": "LCH_2019_02_1127.txt",
-      "similarity": 0.41793662309646606,
+      "similarity": 0.4765663743019104,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-01-02T17:18Z",
       "source_file": "LCH_2019_02_1718_1.txt",
-      "similarity": 0.41793662309646606,
+      "similarity": 0.4765663743019104,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-12-20T21:30Z",
-      "source_file": "LCH_2013_20_2130.txt",
-      "similarity": 0.41019177436828613,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2019-01-02T09:48Z",
+      "source_file": "LCH_2019_02_0948.txt",
+      "similarity": 0.4765663743019104,
+      "label": "flood",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2004-??-13T21:44Z",
-      "source_file": "LCH_2004_13_2144.txt",
-      "similarity": 0.40885406732559204,
-      "label": "quiet",
+      "datetime_utc": "2007-09-03T20:48Z",
+      "source_file": "LCH_2007_03_2048.txt",
+      "similarity": 0.4703602194786072,
+      "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-01-14T02:59Z",
       "source_file": "LCH_2004_14_0259_1.txt",
-      "similarity": 0.40885406732559204,
+      "similarity": 0.4616057872772217,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-10-02T03:20Z",
-      "source_file": "LCH_2007_02_0320.txt",
-      "similarity": 0.40662285685539246,
+      "datetime_utc": "2004-??-13T21:44Z",
+      "source_file": "LCH_2004_13_2144.txt",
+      "similarity": 0.4616057872772217,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-01-14T16:18Z",
+      "source_file": "LCH_2006_14_1618.txt",
+      "similarity": 0.4605509638786316,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.41661082208156586,
+    "mean_similarity": 0.4729260802268982,
     "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612101705-KLCH-FXUS64-AFDLCH",
-    "afd_time": "2026-12-10T17:05:00Z",
-    "updated": "2026-12-10T19:54:49.543587+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612110502-KLCH-FXUS64-AFDLCH",
+    "afd_time": "2026-12-11T05:02:00Z",
+    "updated": "2026-12-11T10:21:13.727436+00:00"
   }
 }

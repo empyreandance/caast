@@ -1,91 +1,91 @@
 {
   "office": "LKN",
-  "product_id": "202612101921-KLKN-FXUS65-AFDLKN",
-  "afd_time": "2026-12-10T19:21:00Z",
+  "product_id": "202612110958-KLKN-FXUS65-AFDLKN",
+  "afd_time": "2026-12-11T09:58:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-10T19:54:49.543587+00:00",
-  "query_preview": "..\n(This afternoon through next Thursday)\n\nWEATHER PATTERN OVERVIEW: Ridging over the Great Basin Thursday\nwill trek eastward as a well amplified ULT makes its way into the\nwestern CONUS. Windier conditions ahead of the encroaching trough \nThursday afternoon and evening will help high temperatures r",
+  "updated": "2026-12-11T10:21:13.727436+00:00",
+  "query_preview": "..\n(Today through next Friday)\n\nWEATHER PATTERN OVERVIEW: Satellite imagery shows increasing cloud\ncover over northern Nevada, associated with the trough that will\nbe sparking some snow showers in the next few hours. New snow will\nmainly be limited to high elevations, with a few inches forecast\nfor ",
   "analogs": [
     {
-      "datetime_utc": "2010-07-24T22:12Z",
-      "source_file": "LKN_2010_24_2212.txt",
-      "similarity": 0.38493481278419495,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-07-05T19:59Z",
-      "source_file": "LKN_2024_05_1959.txt",
-      "similarity": 0.37305182218551636,
-      "label": "quiet",
+      "datetime_utc": "2017-02-23T11:06Z",
+      "source_file": "LKN_2017_23_1106.txt",
+      "similarity": 0.3848179578781128,
+      "label": "winter",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-05-21T09:49Z",
-      "source_file": "LKN_2009_21_0949.txt",
-      "similarity": 0.3722291588783264,
-      "label": "tornado",
-      "is_severe": true
     },
     {
       "datetime_utc": "2017-02-23T18:03Z",
       "source_file": "LKN_2017_23_1803.txt",
-      "similarity": 0.36873266100883484,
+      "similarity": 0.3848179578781128,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-02-23T11:06Z",
-      "source_file": "LKN_2017_23_1106.txt",
-      "similarity": 0.36873266100883484,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-06-29T21:24Z",
-      "source_file": "LKN_2018_29_2124.txt",
-      "similarity": 0.36815544962882996,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-08-28T10:15Z",
-      "source_file": "LKN_2018_28_1015.txt",
-      "similarity": 0.36671292781829834,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-08-28T13:41Z",
-      "source_file": "LKN_2018_28_1341.txt",
-      "similarity": 0.36671292781829834,
+      "datetime_utc": "2025-01-16T20:16Z",
+      "source_file": "LKN_2025_16_2016.txt",
+      "similarity": 0.37138432264328003,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2008-11-13T22:04Z",
       "source_file": "LKN_2008_13_2204.txt",
-      "similarity": 0.3646114766597748,
+      "similarity": 0.36650192737579346,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-10-21T10:35Z",
-      "source_file": "LKN_2015_21_1035.txt",
-      "similarity": 0.3645510673522949,
+      "datetime_utc": "2017-10-07T21:57Z",
+      "source_file": "LKN_2017_07_2157.txt",
+      "similarity": 0.36339524388313293,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-24T22:12Z",
+      "source_file": "LKN_2010_24_2212.txt",
+      "similarity": 0.3618311583995819,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-06-29T21:24Z",
+      "source_file": "LKN_2018_29_2124.txt",
+      "similarity": 0.3599165081977844,
       "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-05-21T09:49Z",
+      "source_file": "LKN_2009_21_0949.txt",
+      "similarity": 0.35744839906692505,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-01-15T23:56Z",
+      "source_file": "LKN_2009_15_2356.txt",
+      "similarity": 0.35375162959098816,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-01-19T22:25Z",
+      "source_file": "LKN_2017_19_2225.txt",
+      "similarity": 0.352992445230484,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.3698424965143204,
-    "n_severe": 2,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.3656857550144196,
+    "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612101921-KLKN-FXUS65-AFDLKN",
-    "afd_time": "2026-12-10T19:21:00Z",
-    "updated": "2026-12-10T19:54:49.543587+00:00"
+    "product_id": "202612110958-KLKN-FXUS65-AFDLKN",
+    "afd_time": "2026-12-11T09:58:00Z",
+    "updated": "2026-12-11T10:21:13.727436+00:00"
   }
 }
