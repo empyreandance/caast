@@ -1,91 +1,91 @@
 {
   "office": "PDT",
-  "product_id": "202612110601-KPDT-FXUS66-AFDPDT",
-  "afd_time": "2026-12-11T06:01:00Z",
+  "product_id": "202612112334-KPDT-FXUS66-AFDPDT",
+  "afd_time": "2026-12-11T23:34:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-11T10:21:13.727436+00:00",
-  "query_preview": "..\nCurrent radar imagery shows precipitation associated with the \nupcoming winter storm is starting to move into the Cascades. \nPrecipitation has switched over from rain to snow at White and \nSantiam Pass, but still is rain or a rain/snow mix at \nSnoqualmie Pass. Snow levels will quickly drop over t",
+  "updated": "2026-12-12T04:18:08.998232+00:00",
+  "query_preview": "..\nCurrent radar imagery is showing that light to moderate snow is\nstill falling in the northern Blue Mountains. Models suggest \nthat this snow will persist throughout the rest of the day. The\nlatest NBM suggests a 60-70% chance of an additional 3 inches \nof snow. In the southern Cascades, scattered",
   "analogs": [
     {
-      "datetime_utc": "2024-05-23T15:58Z",
-      "source_file": "PDT_2024_23_1558.txt",
-      "similarity": 0.46661579608917236,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2005-01-01T10:25Z",
+      "source_file": "PDT_2005_01_1025.txt",
+      "similarity": 0.4347302317619324,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2024-05-23T09:34Z",
       "source_file": "PDT_2024_23_0934.txt",
-      "similarity": 0.46661579608917236,
+      "similarity": 0.41772520542144775,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-05-23T15:58Z",
+      "source_file": "PDT_2024_23_1558.txt",
+      "similarity": 0.41772520542144775,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-05-23T17:25Z",
       "source_file": "PDT_2024_23_1725.txt",
-      "similarity": 0.46661579608917236,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-03-21T16:10Z",
-      "source_file": "PDT_2017_21_1610.txt",
-      "similarity": 0.4559851288795471,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-03-21T21:49Z",
-      "source_file": "PDT_2017_21_2149.txt",
-      "similarity": 0.4559851288795471,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-08-29T21:50Z",
-      "source_file": "PDT_2011_29_2150.txt",
-      "similarity": 0.45255374908447266,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-08-30T03:34Z",
-      "source_file": "PDT_2011_30_0334.txt",
-      "similarity": 0.45255374908447266,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-01T10:25Z",
-      "source_file": "PDT_2005_01_1025.txt",
-      "similarity": 0.4516856074333191,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-08-19T09:29Z",
-      "source_file": "PDT_2006_19_0929.txt",
-      "similarity": 0.4472985863685608,
+      "similarity": 0.41772520542144775,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-08-19T09:30Z",
       "source_file": "PDT_2006_19_0930.txt",
-      "similarity": 0.4472985863685608,
+      "similarity": 0.41212525963783264,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-08-19T09:29Z",
+      "source_file": "PDT_2006_19_0929.txt",
+      "similarity": 0.41212525963783264,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-08-19T16:20Z",
+      "source_file": "PDT_2006_19_1620.txt",
+      "similarity": 0.41212525963783264,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-08-30T03:34Z",
+      "source_file": "PDT_2011_30_0334.txt",
+      "similarity": 0.40932217240333557,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-08-29T21:50Z",
+      "source_file": "PDT_2011_29_2150.txt",
+      "similarity": 0.40932217240333557,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-07-10T09:36Z",
+      "source_file": "PDT_2020_10_0936.txt",
+      "similarity": 0.40587317943573,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.45632079243659973,
-    "n_severe": 7,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.4148799151182175,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612110601-KPDT-FXUS66-AFDPDT",
-    "afd_time": "2026-12-11T06:01:00Z",
-    "updated": "2026-12-11T10:21:13.727436+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612112334-KPDT-FXUS66-AFDPDT",
+    "afd_time": "2026-12-11T23:34:00Z",
+    "updated": "2026-12-12T04:18:08.998232+00:00"
   }
 }

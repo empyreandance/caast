@@ -1,91 +1,91 @@
 {
   "office": "MQT",
-  "product_id": "202612110702-KMQT-FXUS63-AFDMQT",
-  "afd_time": "2026-12-11T07:02:00Z",
+  "product_id": "202612112353-KMQT-FXUS63-AFDMQT",
+  "afd_time": "2026-12-11T23:53:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-11T10:21:13.727436+00:00",
-  "query_preview": "..\nIssued at 202 AM EST Fri Dec 11 2026\n\nEarly this morning GFS 500mb height analysis and GOES water vapor \nimagery showed an upper low over James Bay with upstream ridging \nahead of the next trough over the Pacific Northwest. NEXRAD radar \nimagery showed lake effect snow showers over parts of the e",
+  "updated": "2026-12-12T04:18:08.998232+00:00",
+  "query_preview": "..\nIssued at 306 PM EST Fri Dec 11 2026\n\nThis afternoon, RAP surface analysis shows weak ridging at 1013 mb \ncentered over the area, while satellite imagery shows stalled low \nstratus over the eastern UP with high cirrus streaming southeast \nover the west. Surface winds are gradually switching from ",
   "analogs": [
-    {
-      "datetime_utc": "2004-06-30T19:53Z",
-      "source_file": "MQT_2004_30_1953.txt",
-      "similarity": 0.3685567378997803,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-04-27T23:59Z",
-      "source_file": "MQT_2017_27_2359.txt",
-      "similarity": 0.3641970157623291,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-04-27T19:58Z",
-      "source_file": "MQT_2017_27_1958.txt",
-      "similarity": 0.3641970157623291,
-      "label": "winter",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2011-10-12T05:24Z",
       "source_file": "MQT_2011_12_0524.txt",
-      "similarity": 0.355573832988739,
+      "similarity": 0.32575809955596924,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-10-11T20:14Z",
       "source_file": "MQT_2011_11_2014.txt",
-      "similarity": 0.355573832988739,
+      "similarity": 0.32575809955596924,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-08-16T22:31Z",
-      "source_file": "MQT_2018_16_2231.txt",
-      "similarity": 0.3536757826805115,
-      "label": "severe_hail",
+      "datetime_utc": "2009-08-06T09:17Z",
+      "source_file": "MQT_2009_06_0917.txt",
+      "similarity": 0.30909860134124756,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-08-16T20:21Z",
-      "source_file": "MQT_2018_16_2021.txt",
-      "similarity": 0.3536757826805115,
-      "label": "severe_hail",
+      "datetime_utc": "2009-08-05T20:18Z",
+      "source_file": "MQT_2009_05_2018.txt",
+      "similarity": 0.30909860134124756,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-08-16T19:40Z",
-      "source_file": "MQT_2018_16_1940.txt",
-      "similarity": 0.3536757826805115,
-      "label": "severe_hail",
+      "datetime_utc": "2012-04-15T09:41Z",
+      "source_file": "MQT_2012_15_0941.txt",
+      "similarity": 0.3074396848678589,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-08-17T05:01Z",
-      "source_file": "MQT_2018_17_0501.txt",
-      "similarity": 0.3536757826805115,
-      "label": "severe_hail",
+      "datetime_utc": "2012-04-15T11:28Z",
+      "source_file": "MQT_2012_15_1128.txt",
+      "similarity": 0.3074396848678589,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2017-10-01T09:13Z",
-      "source_file": "MQT_2017_01_0913.txt",
-      "similarity": 0.35358554124832153,
-      "label": "severe_hail",
+      "datetime_utc": "2012-04-15T17:44Z",
+      "source_file": "MQT_2012_15_1744_1.txt",
+      "similarity": 0.3074396848678589,
+      "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-06-30T19:53Z",
+      "source_file": "MQT_2004_30_1953.txt",
+      "similarity": 0.3074004352092743,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-02-12T11:43Z",
+      "source_file": "MQT_2016_12_1143.txt",
+      "similarity": 0.3054845631122589,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-02-12T18:08Z",
+      "source_file": "MQT_2016_12_1808.txt",
+      "similarity": 0.3054845631122589,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.3576387107372284,
+    "mean_similarity": 0.31104020178318026,
     "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
-    "product_id": "202612110702-KMQT-FXUS63-AFDMQT",
-    "afd_time": "2026-12-11T07:02:00Z",
-    "updated": "2026-12-11T10:21:13.727436+00:00"
+    "reason": "top-10 mean similarity 0.31 below confidence floor 0.7",
+    "product_id": "202612112353-KMQT-FXUS63-AFDMQT",
+    "afd_time": "2026-12-11T23:53:00Z",
+    "updated": "2026-12-12T04:18:08.998232+00:00"
   }
 }

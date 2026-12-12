@@ -1,91 +1,91 @@
 {
   "office": "FWD",
-  "product_id": "202612110610-KFWD-FXUS64-AFDFWD",
-  "afd_time": "2026-12-11T06:10:00Z",
+  "product_id": "202612112337-KFWD-FXUS64-AFDFWD",
+  "afd_time": "2026-12-11T23:37:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-11T10:21:13.727436+00:00",
-  "query_preview": "..\n(Sunday through next Thursday)\nIssued at 1120 PM CST Thu Dec 10 2026\n\nIn the wake of the cold front moving through our area Saturday,\nmodels indicate an upper trough will swing through the southern\nPlains on Sunday bringing another round of light rain showers to \nNorth and Central Texas. Once aga",
+  "updated": "2026-12-12T04:18:08.998232+00:00",
+  "query_preview": "..\n(Sunday through next Thursday) \nIssued at 110 PM CST Fri Dec 11 2026\n\n... Sunday into Monday Morning ...\n\nLatest model guidance has shown an increasing potential for\nscattered showers and thunderstorms across the region throughout\nthe day on Sunday. This will primarily be driven by an extended\npe",
   "analogs": [
     {
-      "datetime_utc": "2005-12-08T09:38Z",
-      "source_file": "FWD_2005_08_0938.txt",
-      "similarity": 0.4902082085609436,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2004-10-02T09:40Z",
+      "source_file": "FWD_2004_02_0940.txt",
+      "similarity": 0.4193277359008789,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-10-01T19:48Z",
+      "source_file": "FWD_2004_01_1948.txt",
+      "similarity": 0.4193277359008789,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2007-11-12T08:51Z",
       "source_file": "FWD_2007_12_0851.txt",
-      "similarity": 0.4888874888420105,
+      "similarity": 0.41557076573371887,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-02-14T21:51Z",
-      "source_file": "FWD_2006_14_2151.txt",
-      "similarity": 0.4877631664276123,
-      "label": "winter",
+      "datetime_utc": "2014-09-19T08:41Z",
+      "source_file": "FWD_2014_19_0841.txt",
+      "similarity": 0.41318559646606445,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-02-14T23:17Z",
-      "source_file": "FWD_2006_14_2317.txt",
-      "similarity": 0.4877631664276123,
-      "label": "winter",
+      "datetime_utc": "2007-11-12T10:17Z",
+      "source_file": "FWD_2007_12_1017.txt",
+      "similarity": 0.41049331426620483,
+      "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-02-15T03:37Z",
-      "source_file": "FWD_2006_15_0337.txt",
-      "similarity": 0.4877631664276123,
-      "label": "winter",
+      "datetime_utc": "2007-11-12T21:06Z",
+      "source_file": "FWD_2007_12_2106.txt",
+      "similarity": 0.41049331426620483,
+      "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-09-25T09:37Z",
-      "source_file": "FWD_2005_25_0937.txt",
-      "similarity": 0.48424971103668213,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-09-24T19:51Z",
-      "source_file": "FWD_2005_24_1951.txt",
-      "similarity": 0.48424971103668213,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-01-29T08:59Z",
-      "source_file": "FWD_2005_29_0859.txt",
-      "similarity": 0.4830392897129059,
+      "datetime_utc": "2017-12-20T21:08Z",
+      "source_file": "FWD_2017_20_2108.txt",
+      "similarity": 0.4078788757324219,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-01-29T22:02Z",
       "source_file": "FWD_2005_29_2202.txt",
-      "similarity": 0.4830392897129059,
+      "similarity": 0.4068513810634613,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2025-12-17T00:06Z",
-      "source_file": "FWD_2025_17_0006.txt",
-      "similarity": 0.4822766184806824,
+      "datetime_utc": "2005-01-29T08:59Z",
+      "source_file": "FWD_2005_29_0859.txt",
+      "similarity": 0.4068513810634613,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-24T19:51Z",
+      "source_file": "FWD_2005_24_1951.txt",
+      "similarity": 0.40642064809799194,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4859239816665649,
-    "n_severe": 3,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.41164007484912873,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202612110610-KFWD-FXUS64-AFDFWD",
-    "afd_time": "2026-12-11T06:10:00Z",
-    "updated": "2026-12-11T10:21:13.727436+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612112337-KFWD-FXUS64-AFDFWD",
+    "afd_time": "2026-12-11T23:37:00Z",
+    "updated": "2026-12-12T04:18:08.998232+00:00"
   }
 }

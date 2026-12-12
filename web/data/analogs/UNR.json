@@ -1,92 +1,91 @@
 {
   "office": "UNR",
-  "product_id": "202612110543-KUNR-FXUS63-AFDUNR",
-  "afd_time": "2026-12-11T05:43:00Z",
+  "product_id": "202612120015-KUNR-FXUS63-AFDUNR",
+  "afd_time": "2026-12-12T00:15:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-11T10:21:13.727436+00:00",
-  "query_preview": "..(This Evening Through Thursday)\nIssued at 1244 PM MST Thu Dec 10 2026\n\n19z surface analysis had trough across eastern MT into central \nWY. Water vapour loop had upper ridge building from the Rockies \ninto the northern Plains with some CI/AC spilling into the CWA. \nUpper trough starting to show up ",
+  "updated": "2026-12-12T04:18:08.998232+00:00",
+  "query_preview": "..(This Evening Through Friday)\nIssued at 1240 PM MST Fri Dec 11 2026\n\n19z surface analysis had cold front from western ND into \nnortheastern WY (extending from low over central SK), just past \nKGCC. Gusty westerly winds ahead of it (along with mild \ntemperatures) and gusty northwesterly winds behin",
   "analogs": [
     {
-      "datetime_utc": "2009-07-22T02:44Z",
-      "source_file": "UNR_2009_22_0244.txt",
-      "similarity": 0.8456230163574219,
-      "label": "severe_wind",
+      "datetime_utc": "2009-03-21T16:13Z",
+      "source_file": "UNR_2009_21_1613_1.txt",
+      "similarity": 0.7434368133544922,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2009-11-06T03:46Z",
       "source_file": "UNR_2009_06_0346.txt",
-      "similarity": 0.8327679634094238,
+      "similarity": 0.7318053841590881,
       "label": "winter",
       "is_severe": false
     },
     {
+      "datetime_utc": "2009-07-22T02:44Z",
+      "source_file": "UNR_2009_22_0244.txt",
+      "similarity": 0.7269287109375,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2017-12-08T04:37Z",
       "source_file": "UNR_2017_08_0437.txt",
-      "similarity": 0.8027788400650024,
+      "similarity": 0.6931491494178772,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-12-08T05:17Z",
       "source_file": "UNR_2017_08_0517.txt",
-      "similarity": 0.8027788400650024,
+      "similarity": 0.6931491494178772,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-08-14T01:42Z",
       "source_file": "UNR_2006_14_0142.txt",
-      "similarity": 0.795746922492981,
+      "similarity": 0.6830164194107056,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-03-21T16:13Z",
-      "source_file": "UNR_2009_21_1613_1.txt",
-      "similarity": 0.7789965867996216,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-11-25T16:20Z",
       "source_file": "UNR_2005_25_1620.txt",
-      "similarity": 0.6519839763641357,
+      "similarity": 0.5581157207489014,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-06-13T16:02Z",
       "source_file": "UNR_2006_13_1602.txt",
-      "similarity": 0.6323672533035278,
+      "similarity": 0.5508331656455994,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-12-10T10:25Z",
       "source_file": "UNR_2004_10_1025.txt",
-      "similarity": 0.6000493764877319,
+      "similarity": 0.5423073768615723,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-10-14T09:27Z",
       "source_file": "UNR_2011_14_0927.txt",
-      "similarity": 0.562977135181427,
+      "similarity": 0.5245314836502075,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "LOW",
+    "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.7306069910526276,
-    "base_rate": 0.4636352927317705,
-    "signal_value": -0.06363529273177049,
+    "mean_similarity": 0.6447273373603821,
     "n_severe": 4,
     "n_total": 10,
-    "product_id": "202612110543-KUNR-FXUS63-AFDUNR",
-    "afd_time": "2026-12-11T05:43:00Z",
-    "updated": "2026-12-11T10:21:13.727436+00:00"
+    "reason": "top-10 mean similarity 0.64 below confidence floor 0.7",
+    "product_id": "202612120015-KUNR-FXUS63-AFDUNR",
+    "afd_time": "2026-12-12T00:15:00Z",
+    "updated": "2026-12-12T04:18:08.998232+00:00"
   }
 }
