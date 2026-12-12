@@ -1,91 +1,91 @@
 {
   "office": "DDC",
-  "product_id": "202612120359-KDDC-FXUS63-AFDDDC",
-  "afd_time": "2026-12-12T03:59:00Z",
+  "product_id": "202612121944-KDDC-FXUS63-AFDDDC-CCA",
+  "afd_time": "2026-12-12T19:44:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-12T04:18:08.998232+00:00",
-  "query_preview": "..\nIssued at 1236 PM CST Fri Dec 11 2026\n\nThe midday water vapor loop and objective analysis fields showed a \ndeep, cold mid level trough axis moving across the Pac NW region. A \n500mb jet streak was digging southeast across Nevada with large \nscale lift ahead of this jet streak moving into Montana ",
+  "updated": "2026-12-12T19:53:56.029578+00:00",
+  "query_preview": "..\nIssued at 1115 AM CST Sat Dec 12 2026\n\nGusty northwest winds were occurring across southwest Kansas\nearlier today with wind gusts as high as 40 mph observed in a\nfew locations at times during the early morning hours. These\ngusty winds were occurring behind a cold front which crossed\nsouthwest Kan",
   "analogs": [
     {
-      "datetime_utc": "2006-04-17T06:42Z",
-      "source_file": "DDC_2006_17_0642.txt",
-      "similarity": 0.3893366754055023,
-      "label": "severe_wind",
+      "datetime_utc": "2015-03-25T05:46Z",
+      "source_file": "DDC_2015_25_0546.txt",
+      "similarity": 0.3712678551673889,
+      "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-02-06T08:59Z",
-      "source_file": "DDC_2006_06_0859.txt",
-      "similarity": 0.3854699730873108,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-11-30T08:19Z",
-      "source_file": "DDC_2005_30_0819.txt",
-      "similarity": 0.38484808802604675,
-      "label": "winter",
-      "is_severe": false
     },
     {
       "datetime_utc": "2010-03-23T08:41Z",
       "source_file": "DDC_2010_23_0841.txt",
-      "similarity": 0.3805195987224579,
+      "similarity": 0.3694814443588257,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-08-21T09:00Z",
-      "source_file": "DDC_2013_21_0900.txt",
-      "similarity": 0.3804357647895813,
+      "datetime_utc": "2006-02-06T08:59Z",
+      "source_file": "DDC_2006_06_0859.txt",
+      "similarity": 0.368431031703949,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-08-21T11:48Z",
-      "source_file": "DDC_2013_21_1148.txt",
-      "similarity": 0.3804357647895813,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2014-07-28T20:35Z",
+      "source_file": "DDC_2014_28_2035.txt",
+      "similarity": 0.36803215742111206,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2013-08-21T08:09Z",
-      "source_file": "DDC_2013_21_0809.txt",
-      "similarity": 0.3804357647895813,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2014-07-28T23:08Z",
+      "source_file": "DDC_2014_28_2308.txt",
+      "similarity": 0.36803215742111206,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2013-08-21T11:51Z",
-      "source_file": "DDC_2013_21_1151.txt",
-      "similarity": 0.3804357647895813,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2014-07-29T04:38Z",
+      "source_file": "DDC_2014_29_0438.txt",
+      "similarity": 0.36803215742111206,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2005-12-28T07:51Z",
-      "source_file": "DDC_2005_28_0751.txt",
-      "similarity": 0.37943512201309204,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2014-07-28T20:38Z",
+      "source_file": "DDC_2014_28_2038.txt",
+      "similarity": 0.36803215742111206,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-05-16T07:22Z",
+      "source_file": "DDC_2008_16_0722.txt",
+      "similarity": 0.36768269538879395,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-06-12T20:01Z",
+      "source_file": "DDC_2008_12_2001.txt",
+      "similarity": 0.3671979010105133,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2016-06-01T17:20Z",
       "source_file": "DDC_2016_01_1720.txt",
-      "similarity": 0.3777158260345459,
+      "similarity": 0.3669661283493042,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.3819068342447281,
-    "n_severe": 2,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.3683155685663223,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612120359-KDDC-FXUS63-AFDDDC",
-    "afd_time": "2026-12-12T03:59:00Z",
-    "updated": "2026-12-12T04:18:08.998232+00:00"
+    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
+    "product_id": "202612121944-KDDC-FXUS63-AFDDDC-CCA",
+    "afd_time": "2026-12-12T19:44:00Z",
+    "updated": "2026-12-12T19:53:56.029578+00:00"
   }
 }

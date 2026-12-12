@@ -1,78 +1,78 @@
 {
   "office": "BOI",
-  "product_id": "202612120010-KBOI-FXUS65-AFDBOI",
-  "afd_time": "2026-12-12T00:10:00Z",
+  "product_id": "202612121746-KBOI-FXUS65-AFDBOI",
+  "afd_time": "2026-12-12T17:46:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-12T04:18:08.998232+00:00",
-  "query_preview": "/Monday through Friday/...\nIssued 241 PM MST FRI DEC 11 2026\nNorthwesterly flow aloft will continue Monday as the Pacific high \npressure greatly influences the pattern. Precipitation chances will \ngradually taper off through the day with the ridge axis moving \noverhead. Temperatures will be 5-10 deg",
+  "updated": "2026-12-12T19:53:56.029578+00:00",
+  "query_preview": "/Tuesday through Saturday/...\nIssued 328 AM MST SAT DEC 12 2026\nA fast-moving upper trough will come inland across northern\nzones Tuesday with snow showers, gusty winds, and cooler\ntemperatures. High pressure and milder air will follow \nWednesday and Wednesday night, with another north Pacific \ntrou",
   "analogs": [
     {
       "datetime_utc": "2012-03-04T16:15Z",
       "source_file": "BOI_2012_04_1615.txt",
-      "similarity": 0.30831295251846313,
+      "similarity": 0.4152941107749939,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-03-04T10:44Z",
       "source_file": "BOI_2012_04_1044.txt",
-      "similarity": 0.3041689693927765,
+      "similarity": 0.4071686565876007,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-10-06T21:14Z",
-      "source_file": "BOI_2006_06_2114.txt",
-      "similarity": 0.3024711310863495,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-10-07T03:50Z",
-      "source_file": "BOI_2006_07_0350.txt",
-      "similarity": 0.3024711310863495,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-08-13T20:34Z",
-      "source_file": "BOI_2005_13_2034_1.txt",
-      "similarity": 0.2984933853149414,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-08-14T03:46Z",
-      "source_file": "BOI_2005_14_0346.txt",
-      "similarity": 0.2984933853149414,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2019-04-18T08:41Z",
-      "source_file": "BOI_2019_18_0841.txt",
-      "similarity": 0.2968713641166687,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2019-04-18T15:35Z",
-      "source_file": "BOI_2019_18_1535_1.txt",
-      "similarity": 0.2968713641166687,
-      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2023-09-07T02:57Z",
       "source_file": "BOI_2023_07_0257.txt",
-      "similarity": 0.2954111397266388,
+      "similarity": 0.3968905210494995,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2023-09-06T20:32Z",
       "source_file": "BOI_2023_06_2032.txt",
-      "similarity": 0.2954111397266388,
+      "similarity": 0.3968905210494995,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-10-06T21:14Z",
+      "source_file": "BOI_2006_06_2114.txt",
+      "similarity": 0.3878940939903259,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-10-07T03:50Z",
+      "source_file": "BOI_2006_07_0350.txt",
+      "similarity": 0.3878940939903259,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-04-18T08:41Z",
+      "source_file": "BOI_2019_18_0841.txt",
+      "similarity": 0.3836008310317993,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-04-18T15:35Z",
+      "source_file": "BOI_2019_18_1535_1.txt",
+      "similarity": 0.3836008310317993,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-08-14T03:46Z",
+      "source_file": "BOI_2005_14_0346.txt",
+      "similarity": 0.38310426473617554,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-08-13T20:34Z",
+      "source_file": "BOI_2005_13_2034_1.txt",
+      "similarity": 0.38310426473617554,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.5,
-    "mean_similarity": 0.29989759624004364,
+    "mean_similarity": 0.39254421889781954,
     "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.30 below confidence floor 0.7",
-    "product_id": "202612120010-KBOI-FXUS65-AFDBOI",
-    "afd_time": "2026-12-12T00:10:00Z",
-    "updated": "2026-12-12T04:18:08.998232+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612121746-KBOI-FXUS65-AFDBOI",
+    "afd_time": "2026-12-12T17:46:00Z",
+    "updated": "2026-12-12T19:53:56.029578+00:00"
   }
 }
