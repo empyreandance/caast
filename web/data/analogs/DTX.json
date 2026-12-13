@@ -1,91 +1,91 @@
 {
   "office": "DTX",
-  "product_id": "202612121802-KDTX-FXUS63-AFDDTX",
-  "afd_time": "2026-12-12T18:02:00Z",
+  "product_id": "202612130804-KDTX-FXUS63-AFDDTX",
+  "afd_time": "2026-12-13T08:04:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-12T19:53:56.029578+00:00",
-  "query_preview": "..\n\nWarm and breezy today as an amplified ridge builds across the state. \nInitially flow will be slightly more southeasterly, but the ridge \naxis and associated warm front will lift through this afternoon \nopening the door for additional warm advection and high temperatures \nreaching into the low 50",
+  "updated": "2026-12-13T08:41:09.184567+00:00",
+  "query_preview": "..\n\nEarly morning water vapor analysis shows a dynamic mid level wave \ntied to the southern flank of a parent closed low over eastern \nManitoba ejecting northeast across the northern great lakes. \nAttendant cold front anchored along the eastern expanse of \nmeaningful height falls now propagating acr",
   "analogs": [
     {
-      "datetime_utc": "2018-03-01T20:57Z",
-      "source_file": "DTX_2018_01_2057.txt",
-      "similarity": 0.4497157335281372,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-03-02T05:04Z",
-      "source_file": "DTX_2018_02_0504.txt",
-      "similarity": 0.4497157335281372,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-03-02T01:17Z",
-      "source_file": "DTX_2018_02_0117.txt",
-      "similarity": 0.4497157335281372,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-03-01T22:50Z",
-      "source_file": "DTX_2018_01_2250_2.txt",
-      "similarity": 0.4497157335281372,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2009-04-20T19:29Z",
+      "source_file": "DTX_2009_20_1929.txt",
+      "similarity": 0.4216759502887726,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2009-04-21T04:47Z",
       "source_file": "DTX_2009_21_0447.txt",
-      "similarity": 0.43952828645706177,
+      "similarity": 0.4216759502887726,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2009-04-20T23:04Z",
       "source_file": "DTX_2009_20_2304.txt",
-      "similarity": 0.43952828645706177,
+      "similarity": 0.4216759502887726,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-04-20T19:29Z",
-      "source_file": "DTX_2009_20_1929.txt",
-      "similarity": 0.43952828645706177,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2018-03-02T05:04Z",
+      "source_file": "DTX_2018_02_0504.txt",
+      "similarity": 0.4164178967475891,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2018-05-19T19:03Z",
-      "source_file": "DTX_2018_19_1903.txt",
-      "similarity": 0.4363676905632019,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2018-03-01T22:50Z",
+      "source_file": "DTX_2018_01_2250_2.txt",
+      "similarity": 0.4164178967475891,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2018-05-20T02:10Z",
-      "source_file": "DTX_2018_20_0210.txt",
-      "similarity": 0.4363676905632019,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2018-03-02T01:17Z",
+      "source_file": "DTX_2018_02_0117.txt",
+      "similarity": 0.4164178967475891,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2018-05-20T03:57Z",
-      "source_file": "DTX_2018_20_0357.txt",
-      "similarity": 0.4363676905632019,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2018-03-01T20:57Z",
+      "source_file": "DTX_2018_01_2057.txt",
+      "similarity": 0.4164178967475891,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-10-05T19:55Z",
+      "source_file": "DTX_2005_05_1955.txt",
+      "similarity": 0.4136427044868469,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-10-05T23:13Z",
+      "source_file": "DTX_2005_05_2313.txt",
+      "similarity": 0.4136427044868469,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-10-06T05:04Z",
+      "source_file": "DTX_2005_06_0504.txt",
+      "similarity": 0.4136427044868469,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.442655086517334,
-    "n_severe": 6,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4171627551317215,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612121802-KDTX-FXUS63-AFDDTX",
-    "afd_time": "2026-12-12T18:02:00Z",
-    "updated": "2026-12-12T19:53:56.029578+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612130804-KDTX-FXUS63-AFDDTX",
+    "afd_time": "2026-12-13T08:04:00Z",
+    "updated": "2026-12-13T08:41:09.184567+00:00"
   }
 }
