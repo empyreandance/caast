@@ -1,91 +1,91 @@
 {
   "office": "TSA",
-  "product_id": "202612130604-KTSA-FXUS64-AFDTSA",
-  "afd_time": "2026-12-13T06:04:00Z",
+  "product_id": "202612132344-KTSA-FXUS64-AFDTSA",
+  "afd_time": "2026-12-13T23:44:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-13T08:41:09.184567+00:00",
-  "query_preview": "..\n(Sunday Evening through Saturday)\nIssued at 1159 PM CST Sat Dec 12 2026\n\nWinter weather impacts Sunday night and Monday morning continue to \nbe the primary concern with this forecast. Widespread precipitation \nis likely across E OK and NW AR Sunday evening and Sunday night as \nlift and frontogene",
+  "updated": "2026-12-14T01:02:33.577430+00:00",
+  "query_preview": "..\n(Monday Night through Sunday)\nIssued at 205 PM CST Sun Dec 13 2026\n\nThe parent mid/upper level trof axis departs Monday evening, with\na much drier airmass remaining over the CWA Monday night. A\nsecondary shortwave is forecast to quickly drop through the region\nMonday night/Tuesday morning. Though",
   "analogs": [
-    {
-      "datetime_utc": "2008-12-16T15:40Z",
-      "source_file": "TSA_2008_16_1540.txt",
-      "similarity": 0.5073356628417969,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-12-03T05:47Z",
-      "source_file": "TSA_2011_03_0547.txt",
-      "similarity": 0.5005309581756592,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-12-03T03:06Z",
-      "source_file": "TSA_2011_03_0306.txt",
-      "similarity": 0.5005309581756592,
-      "label": "winter",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2012-07-03T08:28Z",
       "source_file": "TSA_2012_03_0828.txt",
-      "similarity": 0.49693751335144043,
+      "similarity": 0.5115618705749512,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-03T11:37Z",
       "source_file": "TSA_2012_03_1137.txt",
-      "similarity": 0.49693751335144043,
+      "similarity": 0.5115618705749512,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-16T16:01Z",
+      "source_file": "TSA_2010_16_1601.txt",
+      "similarity": 0.5105786919593811,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-12-16T15:40Z",
+      "source_file": "TSA_2008_16_1540.txt",
+      "similarity": 0.5105308890342712,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2014-08-22T11:07Z",
       "source_file": "TSA_2014_22_1107.txt",
-      "similarity": 0.49059346318244934,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-08-22T08:57Z",
-      "source_file": "TSA_2014_22_0857.txt",
-      "similarity": 0.49059346318244934,
+      "similarity": 0.5098843574523926,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-08-22T17:24Z",
       "source_file": "TSA_2014_22_1724.txt",
-      "similarity": 0.49059346318244934,
+      "similarity": 0.5098843574523926,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-08-22T15:36Z",
       "source_file": "TSA_2014_22_1536.txt",
-      "similarity": 0.49059346318244934,
+      "similarity": 0.5098843574523926,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-02-18T20:46Z",
-      "source_file": "TSA_2008_18_2046_1.txt",
-      "similarity": 0.4905279874801636,
-      "label": "severe_hail",
+      "datetime_utc": "2014-08-22T08:57Z",
+      "source_file": "TSA_2014_22_0857.txt",
+      "similarity": 0.5098843574523926,
+      "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-08-29T15:50Z",
+      "source_file": "TSA_2006_29_1550.txt",
+      "similarity": 0.509429395198822,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-08-29T08:43Z",
+      "source_file": "TSA_2006_29_0843.txt",
+      "similarity": 0.509429395198822,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.4955174446105957,
+    "mean_similarity": 0.510262954235077,
     "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612130604-KTSA-FXUS64-AFDTSA",
-    "afd_time": "2026-12-13T06:04:00Z",
-    "updated": "2026-12-13T08:41:09.184567+00:00"
+    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
+    "product_id": "202612132344-KTSA-FXUS64-AFDTSA",
+    "afd_time": "2026-12-13T23:44:00Z",
+    "updated": "2026-12-14T01:02:33.577430+00:00"
   }
 }

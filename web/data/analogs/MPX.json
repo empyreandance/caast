@@ -1,91 +1,92 @@
 {
   "office": "MPX",
-  "product_id": "202612130552-KMPX-FXUS63-AFDMPX",
-  "afd_time": "2026-12-13T05:52:00Z",
+  "product_id": "202612140046-KMPX-FXUS63-AFDMPX",
+  "afd_time": "2026-12-14T00:46:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-13T08:41:09.184567+00:00",
-  "query_preview": "..\nIssued at 116 PM CST Sat Dec 12 2026\n\nA narrow band of moderate to heavy snow is working its way\nacross central Minnesota from the International Border down \nthrough northwestern Iowa. Visibilities have dropped to 1/4 mile\nat times with the heaviest snow and these snowfall rates have \nbeen high e",
+  "updated": "2026-12-14T01:02:33.577430+00:00",
+  "query_preview": "..\nIssued at 236 PM CST Sun Dec 13 2026\n\nCloud cover is pulling away to the northeast this afternoon,  \nrevealing a swath of snow covered ground for a good portion of \nsouthern and central Minnesota. Westerly winds remain elevated \nwith gusts of 25 to 30 MPH, which has led to wind chills still \nin t",
   "analogs": [
-    {
-      "datetime_utc": "2006-04-16T08:35Z",
-      "source_file": "MPX_2006_16_0835.txt",
-      "similarity": 0.6639804840087891,
-      "label": "severe_hail",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2005-11-17T09:29Z",
       "source_file": "MPX_2005_17_0929.txt",
-      "similarity": 0.6489424705505371,
+      "similarity": 0.7574049830436707,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2010-06-25T20:37Z",
-      "source_file": "MPX_2010_25_2037.txt",
-      "similarity": 0.6363643407821655,
-      "label": "tornado",
+      "datetime_utc": "2016-12-12T12:00Z",
+      "source_file": "MPX_2016_12_1200.txt",
+      "similarity": 0.7267991900444031,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-12-12T17:16Z",
+      "source_file": "MPX_2016_12_1716.txt",
+      "similarity": 0.7267991900444031,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-12-12T10:13Z",
+      "source_file": "MPX_2016_12_1013.txt",
+      "similarity": 0.7267991900444031,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-04-16T08:35Z",
+      "source_file": "MPX_2006_16_0835.txt",
+      "similarity": 0.7155706882476807,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-06-11T08:22Z",
-      "source_file": "MPX_2010_11_0822.txt",
-      "similarity": 0.6362199783325195,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2011-03-03T17:22Z",
+      "source_file": "MPX_2011_03_1722.txt",
+      "similarity": 0.7071512937545776,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2010-06-11T17:47Z",
-      "source_file": "MPX_2010_11_1747.txt",
-      "similarity": 0.6362199783325195,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2011-03-03T12:15Z",
+      "source_file": "MPX_2011_03_1215.txt",
+      "similarity": 0.7071512937545776,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2005-06-04T08:37Z",
-      "source_file": "MPX_2005_04_0837.txt",
-      "similarity": 0.6338948011398315,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2011-03-03T09:21Z",
+      "source_file": "MPX_2011_03_0921.txt",
+      "similarity": 0.695088267326355,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2006-09-22T20:10Z",
       "source_file": "MPX_2006_22_2010.txt",
-      "similarity": 0.6186530590057373,
+      "similarity": 0.6827314496040344,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-07-13T20:20Z",
-      "source_file": "MPX_2010_13_2020.txt",
-      "similarity": 0.6136181354522705,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-07-14T00:01Z",
-      "source_file": "MPX_2010_14_0001.txt",
-      "similarity": 0.6136181354522705,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-06-19T11:59Z",
-      "source_file": "MPX_2012_19_1159.txt",
-      "similarity": 0.6083065271377563,
+      "datetime_utc": "2005-08-08T20:29Z",
+      "source_file": "MPX_2005_08_2029.txt",
+      "similarity": 0.6690570712089539,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.6309817910194397,
-    "n_severe": 9,
+    "level": "LOW",
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.7114552617073059,
+    "base_rate": 0.5050053904204528,
+    "signal_value": -0.2050053904204528,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
-    "product_id": "202612130552-KMPX-FXUS63-AFDMPX",
-    "afd_time": "2026-12-13T05:52:00Z",
-    "updated": "2026-12-13T08:41:09.184567+00:00"
+    "product_id": "202612140046-KMPX-FXUS63-AFDMPX",
+    "afd_time": "2026-12-14T00:46:00Z",
+    "updated": "2026-12-14T01:02:33.577430+00:00"
   }
 }

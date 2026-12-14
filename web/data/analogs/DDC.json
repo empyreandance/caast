@@ -1,91 +1,91 @@
 {
   "office": "DDC",
-  "product_id": "202612130403-KDDC-FXUS63-AFDDDC",
-  "afd_time": "2026-12-13T04:03:00Z",
+  "product_id": "202612132315-KDDC-FXUS63-AFDDDC",
+  "afd_time": "2026-12-13T23:15:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-13T08:41:09.184567+00:00",
-  "query_preview": "..\nIssued at 1001 PM CST Sat Dec 12 2026\n\nSatellite water vapor imagery shows a large upper level trof\nextending from the Northern Plains southwestward to the Rockies.\nAhead of this system, some light snow has developed across\nColorado per the WSR-88D network. This system may impact far\nsouthwest Ka",
+  "updated": "2026-12-14T01:02:33.577430+00:00",
+  "query_preview": "..\nIssued at 1244 PM CST Sun Dec 13 2026\n\nMorning clouds and even a few flurries near the Oklahoma border\nwill give way to clearing skies this evening as subsidence\ndevelops on the west side of an upper level trough that will be\ncrossing western Kansas. At the surface a ridge of high pressure\nwill b",
   "analogs": [
-    {
-      "datetime_utc": "2006-04-27T20:07Z",
-      "source_file": "DDC_2006_27_2007.txt",
-      "similarity": 0.3776847720146179,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-03-23T08:41Z",
-      "source_file": "DDC_2010_23_0841.txt",
-      "similarity": 0.3716791272163391,
-      "label": "winter",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2007-06-11T08:18Z",
       "source_file": "DDC_2007_11_0818.txt",
-      "similarity": 0.36963966488838196,
+      "similarity": 0.42565232515335083,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T09:05Z",
+      "source_file": "DDC_2012_19_0905.txt",
+      "similarity": 0.4238889813423157,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T08:07Z",
+      "source_file": "DDC_2012_19_0807.txt",
+      "similarity": 0.4238889813423157,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T11:30Z",
+      "source_file": "DDC_2012_19_1130.txt",
+      "similarity": 0.4238889813423157,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-06-19T05:50Z",
+      "source_file": "DDC_2012_19_0550.txt",
+      "similarity": 0.4238889813423157,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-07-09T08:00Z",
       "source_file": "DDC_2004_09_0800.txt",
-      "similarity": 0.3679332137107849,
+      "similarity": 0.4217131733894348,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2022-08-11T05:02Z",
-      "source_file": "DDC_2022_11_0502.txt",
-      "similarity": 0.3672410845756531,
-      "label": "tornado",
+      "datetime_utc": "2015-03-25T05:46Z",
+      "source_file": "DDC_2015_25_0546.txt",
+      "similarity": 0.4210677146911621,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2022-08-10T23:32Z",
-      "source_file": "DDC_2022_10_2332.txt",
-      "similarity": 0.3672410845756531,
-      "label": "tornado",
+      "datetime_utc": "2010-03-23T08:41Z",
+      "source_file": "DDC_2010_23_0841.txt",
+      "similarity": 0.4181944727897644,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-04-27T20:07Z",
+      "source_file": "DDC_2006_27_2007.txt",
+      "similarity": 0.415942907333374,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2022-08-11T05:13Z",
-      "source_file": "DDC_2022_11_0513.txt",
-      "similarity": 0.3672410845756531,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2022-08-10T20:15Z",
-      "source_file": "DDC_2022_10_2015.txt",
-      "similarity": 0.3672410845756531,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-06-12T20:01Z",
-      "source_file": "DDC_2008_12_2001.txt",
-      "similarity": 0.3654116690158844,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-05-16T07:22Z",
-      "source_file": "DDC_2008_16_0722.txt",
-      "similarity": 0.36461135745048523,
-      "label": "tornado",
+      "datetime_utc": "2016-06-01T17:20Z",
+      "source_file": "DDC_2016_01_1720.txt",
+      "similarity": 0.4141573905944824,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.3685924142599106,
+    "mean_similarity": 0.42122839093208314,
     "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612130403-KDDC-FXUS63-AFDDDC",
-    "afd_time": "2026-12-13T04:03:00Z",
-    "updated": "2026-12-13T08:41:09.184567+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612132315-KDDC-FXUS63-AFDDDC",
+    "afd_time": "2026-12-13T23:15:00Z",
+    "updated": "2026-12-14T01:02:33.577430+00:00"
   }
 }
