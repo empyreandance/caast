@@ -1,91 +1,91 @@
 {
   "office": "PAH",
-  "product_id": "202612132253-KPAH-FXUS63-AFDPAH",
-  "afd_time": "2026-12-13T22:53:00Z",
+  "product_id": "202612141147-KPAH-FXUS63-AFDPAH",
+  "afd_time": "2026-12-14T11:47:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-14T01:02:33.577430+00:00",
-  "query_preview": "..\nIssued at 207 PM CST Sun Dec 13 2026\n\nThe cold front is continuing to move east this afternoon.\nScattered rain showers are continuing to travel along it mainly\nin western KY and southern IN so far. As the surface low near the\nGulf continues to develop tonight and move NE into the Quad \nState more",
+  "updated": "2026-12-14T15:45:49.541868+00:00",
+  "query_preview": "..\nIssued at 206 AM CST Mon Dec 14 2026\n\nThe Winter Weather Advisory is unchanged, but some eastward\nexpansion cannot be ruled out later today, especially over\nsouthern Illinois. The bulk of the forecast guidance has \ntrended cooler which will allow for more snow accumulation along\nthe northwest per",
   "analogs": [
-    {
-      "datetime_utc": "2013-11-11T20:29Z",
-      "source_file": "PAH_2013_11_2029.txt",
-      "similarity": 0.38092100620269775,
-      "label": "tornado",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2006-09-25T20:02Z",
       "source_file": "PAH_2006_25_2002.txt",
-      "similarity": 0.37382692098617554,
+      "similarity": 0.3994530737400055,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-11-11T20:29Z",
+      "source_file": "PAH_2013_11_2029.txt",
+      "similarity": 0.3988690674304962,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-12-06T17:43Z",
       "source_file": "PAH_2014_06_1743.txt",
-      "similarity": 0.37206602096557617,
+      "similarity": 0.3987118601799011,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-01-20T07:02Z",
       "source_file": "PAH_2004_20_0702.txt",
-      "similarity": 0.3700776994228363,
+      "similarity": 0.395670086145401,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-07-30T08:33Z",
-      "source_file": "PAH_2009_30_0833.txt",
-      "similarity": 0.3674989938735962,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-10-24T08:27Z",
-      "source_file": "PAH_2005_24_0827.txt",
-      "similarity": 0.3631144165992737,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-08-09T20:12Z",
-      "source_file": "PAH_2008_09_2012.txt",
-      "similarity": 0.36303091049194336,
-      "label": "severe_hail",
-      "is_severe": true
     },
     {
       "datetime_utc": "2020-10-29T03:03Z",
       "source_file": "PAH_2020_29_0303.txt",
-      "similarity": 0.3608663082122803,
+      "similarity": 0.3826785385608673,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2020-10-28T20:13Z",
       "source_file": "PAH_2020_28_2013.txt",
-      "similarity": 0.3608663082122803,
+      "similarity": 0.3826785385608673,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-11-18T08:47Z",
-      "source_file": "PAH_2005_18_0847.txt",
-      "similarity": 0.3597526550292969,
+      "datetime_utc": "2005-10-24T08:27Z",
+      "source_file": "PAH_2005_24_0827.txt",
+      "similarity": 0.3809385299682617,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-03-13T19:58Z",
+      "source_file": "PAH_2025_13_1958.txt",
+      "similarity": 0.37741559743881226,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2025-03-14T03:57Z",
+      "source_file": "PAH_2025_14_0357.txt",
+      "similarity": 0.37741559743881226,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2025-03-13T23:55Z",
+      "source_file": "PAH_2025_13_2355.txt",
+      "similarity": 0.37741559743881226,
+      "label": "tornado",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.3672021239995956,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.38712464869022367,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612132253-KPAH-FXUS63-AFDPAH",
-    "afd_time": "2026-12-13T22:53:00Z",
-    "updated": "2026-12-14T01:02:33.577430+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612141147-KPAH-FXUS63-AFDPAH",
+    "afd_time": "2026-12-14T11:47:00Z",
+    "updated": "2026-12-14T15:45:49.541868+00:00"
   }
 }

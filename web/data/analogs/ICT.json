@@ -1,91 +1,91 @@
 {
   "office": "ICT",
-  "product_id": "202612132351-KICT-FXUS63-AFDICT",
-  "afd_time": "2026-12-13T23:51:00Z",
+  "product_id": "202612141131-KICT-FXUS63-AFDICT",
+  "afd_time": "2026-12-14T11:31:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-14T01:02:33.577430+00:00",
-  "query_preview": "..\nIssued at 220 PM CST Sun Dec 13 2026\n\nPRECIPITATION:\n\nTHIS EVENING--EARLY MONDAY...A storm system approaching from the \nsouthwest will spread areas of rain and snow east-northeast across \nfar southeast Kansas this evening through early Monday, with higher \nchances further south, southeast, and ea",
+  "updated": "2026-12-14T15:45:49.541868+00:00",
+  "query_preview": "..\nIssued at 300 AM CST Mon Dec 14 2026\n\nAs of 3 AM Monday morning, a midlevel shortwave trough was advancing \nthrough the Red River Valley. Light deformation precipitation \ncontinues from south-central OK through extreme southeast KS. Thus \nfar, surface temperatures have remain too warm for any sno",
   "analogs": [
     {
       "datetime_utc": "2004-03-04T09:11Z",
       "source_file": "ICT_2004_04_0911.txt",
-      "similarity": 0.4669339060783386,
+      "similarity": 0.4705323576927185,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-01-07T20:50Z",
+      "source_file": "ICT_2004_07_2050.txt",
+      "similarity": 0.4702981114387512,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-02-12T20:37Z",
       "source_file": "ICT_2004_12_2037.txt",
-      "similarity": 0.44587045907974243,
+      "similarity": 0.46398594975471497,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-06-05T04:39Z",
-      "source_file": "ICT_2019_05_0439.txt",
-      "similarity": 0.44528934359550476,
+      "datetime_utc": "2013-10-04T20:11Z",
+      "source_file": "ICT_2013_04_2011.txt",
+      "similarity": 0.4553110599517822,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-06-04T20:59Z",
-      "source_file": "ICT_2019_04_2059.txt",
-      "similarity": 0.44528934359550476,
+      "datetime_utc": "2011-10-05T20:00Z",
+      "source_file": "ICT_2011_05_2000.txt",
+      "similarity": 0.4552135467529297,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-08-05T17:57Z",
-      "source_file": "ICT_2023_05_1757.txt",
-      "similarity": 0.4428856372833252,
-      "label": "severe_wind",
+      "datetime_utc": "2005-08-17T20:38Z",
+      "source_file": "ICT_2005_17_2038.txt",
+      "similarity": 0.4541447162628174,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-08-05T07:22Z",
-      "source_file": "ICT_2023_05_0722.txt",
-      "similarity": 0.4428856372833252,
-      "label": "severe_wind",
+      "datetime_utc": "2005-08-18T04:00Z",
+      "source_file": "ICT_2005_18_0400.txt",
+      "similarity": 0.4541447162628174,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2023-08-05T11:47Z",
-      "source_file": "ICT_2023_05_1147.txt",
-      "similarity": 0.4428856372833252,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-01-07T20:50Z",
-      "source_file": "ICT_2004_07_2050.txt",
-      "similarity": 0.44245076179504395,
+      "datetime_utc": "2022-02-05T21:19Z",
+      "source_file": "ICT_2022_05_2119.txt",
+      "similarity": 0.45138752460479736,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-05-10T04:43Z",
-      "source_file": "ICT_2019_10_0443.txt",
-      "similarity": 0.440828800201416,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2022-02-05T23:26Z",
+      "source_file": "ICT_2022_05_2326.txt",
+      "similarity": 0.45138752460479736,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2019-05-09T20:52Z",
-      "source_file": "ICT_2019_09_2052.txt",
-      "similarity": 0.440828800201416,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2022-02-06T05:20Z",
+      "source_file": "ICT_2022_06_0520.txt",
+      "similarity": 0.45138752460479736,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.4456148326396942,
-    "n_severe": 7,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.45777930319309235,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612132351-KICT-FXUS63-AFDICT",
-    "afd_time": "2026-12-13T23:51:00Z",
-    "updated": "2026-12-14T01:02:33.577430+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612141131-KICT-FXUS63-AFDICT",
+    "afd_time": "2026-12-14T11:31:00Z",
+    "updated": "2026-12-14T15:45:49.541868+00:00"
   }
 }
