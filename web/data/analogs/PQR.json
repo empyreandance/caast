@@ -1,91 +1,91 @@
 {
   "office": "PQR",
-  "product_id": "202612141215-KPQR-FXUS66-AFDPQR",
-  "afd_time": "2026-12-14T12:15:00Z",
-  "section_type": "long_term",
-  "updated": "2026-12-14T15:45:49.541868+00:00",
-  "query_preview": "..Friday through next Monday, Dec. 18-21...Chances for\nmore impactful weather increase Friday through the upcoming weekend,\nmainly from accumulating Cascade snow (high confidence), potential\nriver flooding (low confidence), and even the potential for\nlow-elevation snow and travel impacts Dec. 20-21 ",
+  "product_id": "202612151152-KPQR-FXUS66-AFDPQR",
+  "afd_time": "2026-12-15T11:52:00Z",
+  "section_type": "discussion",
+  "updated": "2026-12-15T12:45:33.856167+00:00",
+  "query_preview": "..Now through December 22...Several rounds of\nprecipitation will affect the region through the coming week as a\nseries of Pacific frontal systems move over the area. The time period\nof greatest concern for potential impacts is Dec. 18-22. The primary\nconcerns are the combination of elevated river le",
   "analogs": [
     {
       "datetime_utc": "2011-07-28T15:35Z",
       "source_file": "PQR_2011_28_1535.txt",
-      "similarity": 0.5865774154663086,
+      "similarity": 0.413874089717865,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-04-13T16:03Z",
+      "source_file": "PQR_2019_13_1603.txt",
+      "similarity": 0.4040176272392273,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-04-13T10:20Z",
+      "source_file": "PQR_2019_13_1020.txt",
+      "similarity": 0.4040176272392273,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-04-23T16:03Z",
+      "source_file": "PQR_2008_23_1603.txt",
+      "similarity": 0.4016510844230652,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-10-26T10:15Z",
+      "source_file": "PQR_2008_26_1015.txt",
+      "similarity": 0.3988310992717743,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-05-21T21:46Z",
+      "source_file": "PQR_2007_21_2146.txt",
+      "similarity": 0.3979598879814148,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2010-06-21T21:35Z",
       "source_file": "PQR_2010_21_2135.txt",
-      "similarity": 0.5773628950119019,
+      "similarity": 0.3969787359237671,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2010-06-22T03:33Z",
       "source_file": "PQR_2010_22_0333.txt",
-      "similarity": 0.5773628950119019,
+      "similarity": 0.3969787359237671,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-11-30T17:17Z",
-      "source_file": "PQR_2013_30_1717.txt",
-      "similarity": 0.5769083499908447,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-30T18:31Z",
-      "source_file": "PQR_2013_30_1831.txt",
-      "similarity": 0.5769083499908447,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-30T11:39Z",
-      "source_file": "PQR_2013_30_1139.txt",
-      "similarity": 0.5769083499908447,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-11-30T22:47Z",
-      "source_file": "PQR_2013_30_2247.txt",
-      "similarity": 0.5769083499908447,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-09-20T21:25Z",
-      "source_file": "PQR_2009_20_2125_1.txt",
-      "similarity": 0.5740286111831665,
+      "datetime_utc": "2011-07-21T21:16Z",
+      "source_file": "PQR_2011_21_2116.txt",
+      "similarity": 0.39548301696777344,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-09-20T21:25Z",
-      "source_file": "PQR_2009_20_2125.txt",
-      "similarity": 0.5740286111831665,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-10-26T10:15Z",
-      "source_file": "PQR_2008_26_1015.txt",
-      "similarity": 0.5735379457473755,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2007-11-26T23:12Z",
+      "source_file": "PQR_2007_26_2312.txt",
+      "similarity": 0.38902977108955383,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.57705317735672,
-    "n_severe": 0,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.39988216757774353,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.58 below confidence floor 0.7",
-    "product_id": "202612141215-KPQR-FXUS66-AFDPQR",
-    "afd_time": "2026-12-14T12:15:00Z",
-    "updated": "2026-12-14T15:45:49.541868+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612151152-KPQR-FXUS66-AFDPQR",
+    "afd_time": "2026-12-15T11:52:00Z",
+    "updated": "2026-12-15T12:45:33.856167+00:00"
   }
 }

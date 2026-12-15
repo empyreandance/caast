@@ -1,91 +1,91 @@
 {
   "office": "TWC",
-  "product_id": "202612140940-KTWC-FXUS65-AFDTWC",
-  "afd_time": "2026-12-14T09:40:00Z",
+  "product_id": "202612150905-KTWC-FXUS65-AFDTWC",
+  "afd_time": "2026-12-15T09:05:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-14T15:45:49.541868+00:00",
-  "query_preview": "..Skies are currently clear with chilly temperatures\nacross southeast Arizona. Most of the Tucson metro is right\naround freezing and areas to the south and east are in the 20s.\nIsolated areas in Tucson could reach as low as 28 degrees. Freezing\ntemperatures will stick around until about 8 AM or 9 AM",
+  "updated": "2026-12-15T12:45:33.856167+00:00",
+  "query_preview": "..High pressure is centered off the southern\nCalifornia coast and a trough is moving through Idaho. The ridge\nwill keep the trough to our northeast, passing through Wyoming \nand Colorado later today into Wednesday. The proximity of the \nridge will lead to height increases and warmer temperatures \nco",
   "analogs": [
     {
       "datetime_utc": "2022-05-22T09:37Z",
       "source_file": "TWC_2022_22_0937.txt",
-      "similarity": 0.5221230983734131,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-05-03T04:30Z",
-      "source_file": "TWC_2013_03_0430.txt",
-      "similarity": 0.5118871927261353,
+      "similarity": 0.4712759852409363,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-11-06T16:10Z",
       "source_file": "TWC_2007_06_1610.txt",
-      "similarity": 0.5115004777908325,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-01-07T04:16Z",
-      "source_file": "TWC_2013_07_0416.txt",
-      "similarity": 0.5022517442703247,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-12-08T20:20Z",
-      "source_file": "TWC_2004_08_2020.txt",
-      "similarity": 0.5007609724998474,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-06-11T03:45Z",
-      "source_file": "TWC_2008_11_0345.txt",
-      "similarity": 0.49830788373947144,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-12-27T20:30Z",
-      "source_file": "TWC_2013_27_2030.txt",
-      "similarity": 0.4981852173805237,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-02-17T04:15Z",
-      "source_file": "TWC_2014_17_0415.txt",
-      "similarity": 0.49791067838668823,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-11-30T03:57Z",
-      "source_file": "TWC_2015_30_0357.txt",
-      "similarity": 0.49719592928886414,
+      "similarity": 0.4644090533256531,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2008-06-11T16:25Z",
       "source_file": "TWC_2008_11_1625.txt",
-      "similarity": 0.49489420652389526,
+      "similarity": 0.45854651927948,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-08-08T03:46Z",
+      "source_file": "TWC_2011_08_0346.txt",
+      "similarity": 0.4541788697242737,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-01-31T03:25Z",
+      "source_file": "TWC_2017_31_0325.txt",
+      "similarity": 0.4515191912651062,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-02-12T09:40Z",
+      "source_file": "TWC_2010_12_0940.txt",
+      "similarity": 0.449856162071228,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-05-03T04:30Z",
+      "source_file": "TWC_2013_03_0430.txt",
+      "similarity": 0.44980332255363464,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-12-27T20:30Z",
+      "source_file": "TWC_2013_27_2030.txt",
+      "similarity": 0.4494280219078064,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-01-07T04:16Z",
+      "source_file": "TWC_2013_07_0416.txt",
+      "similarity": 0.44655585289001465,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-09-23T18:09Z",
+      "source_file": "TWC_2022_23_1809.txt",
+      "similarity": 0.4445051848888397,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.5035017400979995,
-    "n_severe": 0,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.4540078163146973,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612140940-KTWC-FXUS65-AFDTWC",
-    "afd_time": "2026-12-14T09:40:00Z",
-    "updated": "2026-12-14T15:45:49.541868+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612150905-KTWC-FXUS65-AFDTWC",
+    "afd_time": "2026-12-15T09:05:00Z",
+    "updated": "2026-12-15T12:45:33.856167+00:00"
   }
 }

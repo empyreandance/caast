@@ -1,91 +1,91 @@
 {
   "office": "PBZ",
-  "product_id": "202612141143-KPBZ-FXUS61-AFDPBZ",
-  "afd_time": "2026-12-14T11:43:00Z",
+  "product_id": "202612151140-KPBZ-FXUS61-AFDPBZ",
+  "afd_time": "2026-12-15T11:40:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-14T15:45:49.541868+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...\nCoverage of rain will continue to overspread and fill in across our \narea as strengthening southwest flow increases low-level convergence \nand pumps in a plume of Gulf source moisture accompanying passing \nlow pressure. This should be a mostly steady shield of light to, at \ntimes",
+  "updated": "2026-12-15T12:45:33.856167+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...\nBehind the passage of the a cold front, strong low-level cold \nadvection will result in a non-diurnal temperature curve on Tuesday \nwith daytime highs likely occurring close to midnight Monday night. \nArrival of much deeper column colder air, steepening of low-level \nlapse rates,",
   "analogs": [
     {
-      "datetime_utc": "2017-08-23T06:38Z",
-      "source_file": "PBZ_2017_23_0638.txt",
-      "similarity": 0.46322816610336304,
+      "datetime_utc": "2009-05-25T06:31Z",
+      "source_file": "PBZ_2009_25_0631.txt",
+      "similarity": 0.46010303497314453,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-06-06T07:21Z",
+      "source_file": "PBZ_2006_06_0721.txt",
+      "similarity": 0.4600880742073059,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-16T11:38Z",
+      "source_file": "PBZ_2008_16_1138.txt",
+      "similarity": 0.4587433934211731,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-16T05:34Z",
+      "source_file": "PBZ_2008_16_0534.txt",
+      "similarity": 0.4587433934211731,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-08-09T05:36Z",
+      "source_file": "PBZ_2008_09_0536.txt",
+      "similarity": 0.45788121223449707,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-08-23T09:08Z",
+      "source_file": "PBZ_2017_23_0908.txt",
+      "similarity": 0.45626920461654663,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-08-23T11:54Z",
       "source_file": "PBZ_2017_23_1154.txt",
-      "similarity": 0.46322816610336304,
+      "similarity": 0.45626920461654663,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-08-23T09:08Z",
-      "source_file": "PBZ_2017_23_0908.txt",
-      "similarity": 0.46322816610336304,
+      "datetime_utc": "2017-08-23T06:38Z",
+      "source_file": "PBZ_2017_23_0638.txt",
+      "similarity": 0.45626920461654663,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-05-25T06:31Z",
-      "source_file": "PBZ_2009_25_0631.txt",
-      "similarity": 0.46231913566589355,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-09-20T18:32Z",
-      "source_file": "PBZ_2005_20_1832.txt",
-      "similarity": 0.4618401825428009,
-      "label": "severe_wind",
+      "datetime_utc": "2007-06-10T05:32Z",
+      "source_file": "PBZ_2007_10_0532.txt",
+      "similarity": 0.452249675989151,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-06-10T17:35Z",
       "source_file": "PBZ_2007_10_1735.txt",
-      "similarity": 0.45853137969970703,
+      "similarity": 0.452249675989151,
       "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-06-10T05:32Z",
-      "source_file": "PBZ_2007_10_0532.txt",
-      "similarity": 0.45853137969970703,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-05-29T18:39Z",
-      "source_file": "PBZ_2014_29_1839.txt",
-      "similarity": 0.4582603871822357,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-05-29T18:01Z",
-      "source_file": "PBZ_2014_29_1801.txt",
-      "similarity": 0.4582603871822357,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-05-29T08:22Z",
-      "source_file": "PBZ_2014_29_0822_1.txt",
-      "similarity": 0.4582603871822357,
-      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.46056877374649047,
+    "mean_similarity": 0.45688660740852355,
     "n_severe": 7,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612141143-KPBZ-FXUS61-AFDPBZ",
-    "afd_time": "2026-12-14T11:43:00Z",
-    "updated": "2026-12-14T15:45:49.541868+00:00"
+    "product_id": "202612151140-KPBZ-FXUS61-AFDPBZ",
+    "afd_time": "2026-12-15T11:40:00Z",
+    "updated": "2026-12-15T12:45:33.856167+00:00"
   }
 }

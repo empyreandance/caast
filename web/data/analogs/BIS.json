@@ -1,91 +1,91 @@
 {
   "office": "BIS",
-  "product_id": "202612141537-KBIS-FXUS63-AFDBIS",
-  "afd_time": "2026-12-14T15:37:00Z",
+  "product_id": "202612151132-KBIS-FXUS63-AFDBIS",
+  "afd_time": "2026-12-15T11:32:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-14T15:45:49.541868+00:00",
-  "query_preview": "..\nIssued at 338 AM CST Mon Dec 14 2026\n\nLow level moisture wrapping around a trough extending from an\nupper level low in Canada is bringing some lower clouds and\nflurries this morning. This trend may continue this morning,\nhowever a surface ridge should erode these clouds and flurry \nchances throug",
+  "updated": "2026-12-15T12:45:33.856167+00:00",
+  "query_preview": "..\nIssued at 200 AM CST Tue Dec 15 2026\n\nCurrently a shortwave ridge sits across Montana and is moving \ninto western North Dakota. Upstream a trough and low pressure \nmoves onshore in Washington state. At the surface calm winds \nare creating lake fog over Lake Sakakawea as it is unfrozen \nstill. Tod",
   "analogs": [
+    {
+      "datetime_utc": "2013-02-23T00:10Z",
+      "source_file": "BIS_2013_23_0010.txt",
+      "similarity": 0.7282102704048157,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2013-03-07T01:06Z",
       "source_file": "BIS_2013_07_0106.txt",
-      "similarity": 0.72267746925354,
+      "similarity": 0.6867907047271729,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-07T17:57Z",
+      "source_file": "BIS_2012_07_1757.txt",
+      "similarity": 0.6571701169013977,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-09-02T18:43Z",
+      "source_file": "BIS_2011_02_1843.txt",
+      "similarity": 0.6526641845703125,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-01-23T15:57Z",
+      "source_file": "BIS_2013_23_1557.txt",
+      "similarity": 0.6431446075439453,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-08-21T17:27Z",
       "source_file": "BIS_2011_21_1727.txt",
-      "similarity": 0.7048038840293884,
+      "similarity": 0.6340097188949585,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-09-02T18:43Z",
-      "source_file": "BIS_2011_02_1843.txt",
-      "similarity": 0.697165310382843,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-10-07T17:57Z",
-      "source_file": "BIS_2012_07_1757.txt",
-      "similarity": 0.6687687039375305,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-02-23T00:10Z",
-      "source_file": "BIS_2013_23_0010.txt",
-      "similarity": 0.6680613160133362,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-06-06T15:32Z",
-      "source_file": "BIS_2011_06_1532.txt",
-      "similarity": 0.5830997228622437,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-02-06T16:27Z",
       "source_file": "BIS_2011_06_1627.txt",
-      "similarity": 0.5724766254425049,
+      "similarity": 0.6066935062408447,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-10-27T19:59Z",
-      "source_file": "BIS_2004_27_1959.txt",
-      "similarity": 0.5422892570495605,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-11-09T07:18Z",
-      "source_file": "BIS_2018_09_0718.txt",
-      "similarity": 0.53028404712677,
+      "datetime_utc": "2012-01-22T17:15Z",
+      "source_file": "BIS_2012_22_1715.txt",
+      "similarity": 0.6013681888580322,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-01-23T15:57Z",
-      "source_file": "BIS_2013_23_1557.txt",
-      "similarity": 0.5249922275543213,
+      "datetime_utc": "2011-12-04T18:11Z",
+      "source_file": "BIS_2011_04_1811.txt",
+      "similarity": 0.5991698503494263,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-12-04T18:05Z",
+      "source_file": "BIS_2011_04_1805.txt",
+      "similarity": 0.5991698503494263,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.6214618563652039,
-    "n_severe": 3,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.6408390998840332,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.62 below confidence floor 0.7",
-    "product_id": "202612141537-KBIS-FXUS63-AFDBIS",
-    "afd_time": "2026-12-14T15:37:00Z",
-    "updated": "2026-12-14T15:45:49.541868+00:00"
+    "reason": "top-10 mean similarity 0.64 below confidence floor 0.7",
+    "product_id": "202612151132-KBIS-FXUS63-AFDBIS",
+    "afd_time": "2026-12-15T11:32:00Z",
+    "updated": "2026-12-15T12:45:33.856167+00:00"
   }
 }
