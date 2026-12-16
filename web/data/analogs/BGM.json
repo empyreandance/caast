@@ -1,91 +1,91 @@
 {
   "office": "BGM",
-  "product_id": "202612160532-KBGM-FXUS61-AFDBGM",
-  "afd_time": "2026-12-16T05:32:00Z",
+  "product_id": "202612161328-KBGM-FXUS61-AFDBGM",
+  "afd_time": "2026-12-16T13:28:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-16T06:39:30.065279+00:00",
-  "query_preview": "..\nKEY MESSAGE 1..\n\nThe cold front is slowly dropping south and east across the region \nthis afternoon, with temperatures in the mid to upper 50s out ahead \nof it, and lower 40s behind it. Winds are light out of the \nsouthwest, veering northwest behind the boundary less than 10 mph. A \nwave of low p",
+  "updated": "2026-12-16T18:02:37.232307+00:00",
+  "query_preview": "..\nKEY MESSAGE 1..\n\nWith a deepening low in New England today, cold air advection \nwill be strengthening this morning into the overnight hours. \nSome light snow may linger into the early afternoon across the \nCatskills as a deformation zone tries to develop on the west \nside of the deepening low. Th",
   "analogs": [
     {
-      "datetime_utc": "2018-05-22T17:47Z",
-      "source_file": "BGM_2018_22_1747.txt",
-      "similarity": 0.44065743684768677,
-      "label": "severe_wind",
+      "datetime_utc": "2025-09-19T17:34Z",
+      "source_file": "BGM_2025_19_1734.txt",
+      "similarity": 0.41772955656051636,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-05-22T06:56Z",
-      "source_file": "BGM_2018_22_0656.txt",
-      "similarity": 0.44065743684768677,
-      "label": "severe_wind",
+      "datetime_utc": "2025-09-19T10:39Z",
+      "source_file": "BGM_2025_19_1039.txt",
+      "similarity": 0.41772955656051636,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2025-09-19T06:40Z",
+      "source_file": "BGM_2025_19_0640.txt",
+      "similarity": 0.41772955656051636,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-22T07:49Z",
       "source_file": "BGM_2018_22_0749.txt",
-      "similarity": 0.44065743684768677,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-05-22T11:08Z",
-      "source_file": "BGM_2018_22_1108.txt",
-      "similarity": 0.44065743684768677,
+      "similarity": 0.41358432173728943,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-22T14:50Z",
       "source_file": "BGM_2018_22_1450.txt",
-      "similarity": 0.44065743684768677,
+      "similarity": 0.41358432173728943,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T08:05Z",
-      "source_file": "BGM_2021_17_0805.txt",
-      "similarity": 0.43724286556243896,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2018-05-22T06:56Z",
+      "source_file": "BGM_2018_22_0656.txt",
+      "similarity": 0.41358432173728943,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T07:47Z",
-      "source_file": "BGM_2021_17_0747.txt",
-      "similarity": 0.43724286556243896,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2018-05-22T17:47Z",
+      "source_file": "BGM_2018_22_1747.txt",
+      "similarity": 0.41358432173728943,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T17:50Z",
-      "source_file": "BGM_2021_17_1750.txt",
-      "similarity": 0.43724286556243896,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2018-05-22T11:08Z",
+      "source_file": "BGM_2018_22_1108.txt",
+      "similarity": 0.41358432173728943,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T16:27Z",
-      "source_file": "BGM_2021_17_1627.txt",
-      "similarity": 0.43724286556243896,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2011-09-25T22:50Z",
+      "source_file": "BGM_2011_25_2250.txt",
+      "similarity": 0.40613189339637756,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2004-02-13T09:11Z",
-      "source_file": "BGM_2004_13_0911.txt",
-      "similarity": 0.4352135956287384,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2011-09-26T01:57Z",
+      "source_file": "BGM_2011_26_0157.txt",
+      "similarity": 0.40613189339637756,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.4387472242116928,
-    "n_severe": 5,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.41333740651607515,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612160532-KBGM-FXUS61-AFDBGM",
-    "afd_time": "2026-12-16T05:32:00Z",
-    "updated": "2026-12-16T06:39:30.065279+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612161328-KBGM-FXUS61-AFDBGM",
+    "afd_time": "2026-12-16T13:28:00Z",
+    "updated": "2026-12-16T18:02:37.232307+00:00"
   }
 }

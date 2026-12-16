@@ -1,91 +1,91 @@
 {
   "office": "MFR",
-  "product_id": "202612160613-KMFR-FXUS66-AFDMFR",
-  "afd_time": "2026-12-16T06:13:00Z",
+  "product_id": "202612161204-KMFR-FXUS66-AFDMFR",
+  "afd_time": "2026-12-16T12:04:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-16T06:39:30.065279+00:00",
-  "query_preview": "..\n\nThe overall pattern this week can be described as active and \nprogressive as disturbances pass through the region. These next \ncouple disturbances are considered low impact, and are not \nexpected to bring widespread hazardous weather. There will be \nlight rainfall and light snowfall across highe",
+  "updated": "2026-12-16T18:02:37.232307+00:00",
+  "query_preview": "..A shortwave ridge passing over the Pacific Northwest \nwill keep conditions quiet to start the day today, but a warm front \ntrailing the ridge will bring some light showers west of and along \nthe Cascades this afternoon and evening. The coast and areas around \nDiamond Lake may get around one-quarte",
   "analogs": [
+    {
+      "datetime_utc": "2005-04-13T21:36Z",
+      "source_file": "MFR_2005_13_2136.txt",
+      "similarity": 0.48485666513442993,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-08-15T03:40Z",
+      "source_file": "MFR_2011_15_0340.txt",
+      "similarity": 0.46897515654563904,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2005-07-29T21:29Z",
       "source_file": "MFR_2005_29_2129.txt",
-      "similarity": 0.4192904233932495,
+      "similarity": 0.4645655155181885,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-07-30T03:51Z",
       "source_file": "MFR_2005_30_0351.txt",
-      "similarity": 0.4192904233932495,
+      "similarity": 0.4645655155181885,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2011-08-15T03:40Z",
-      "source_file": "MFR_2011_15_0340.txt",
-      "similarity": 0.41903650760650635,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-05-16T10:23Z",
-      "source_file": "MFR_2005_16_1023.txt",
-      "similarity": 0.4170532822608948,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-06-19T09:34Z",
-      "source_file": "MFR_2007_19_0934.txt",
-      "similarity": 0.41669338941574097,
+      "datetime_utc": "2004-01-10T04:47Z",
+      "source_file": "MFR_2004_10_0447_1.txt",
+      "similarity": 0.4633508026599884,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-06-19T15:36Z",
       "source_file": "MFR_2007_19_1536_1.txt",
-      "similarity": 0.41669338941574097,
+      "similarity": 0.4633156657218933,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-04-13T21:36Z",
-      "source_file": "MFR_2005_13_2136.txt",
-      "similarity": 0.4113824963569641,
+      "datetime_utc": "2007-06-19T09:34Z",
+      "source_file": "MFR_2007_19_0934.txt",
+      "similarity": 0.4633156657218933,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-03-29T04:11Z",
-      "source_file": "MFR_2004_29_0411.txt",
-      "similarity": 0.41105446219444275,
+      "datetime_utc": "2005-11-13T10:51Z",
+      "source_file": "MFR_2005_13_1051.txt",
+      "similarity": 0.45875078439712524,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2008-08-02T15:59Z",
-      "source_file": "MFR_2008_02_1559.txt",
-      "similarity": 0.4077691435813904,
-      "label": "severe_hail",
-      "is_severe": true
+      "datetime_utc": "2009-08-18T03:50Z",
+      "source_file": "MFR_2009_18_0350.txt",
+      "similarity": 0.4584198594093323,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2007-07-06T16:10Z",
-      "source_file": "MFR_2007_06_1610.txt",
-      "similarity": 0.4063146710395813,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2005-05-16T10:23Z",
+      "source_file": "MFR_2005_16_1023.txt",
+      "similarity": 0.4576839208602905,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.41445781886577604,
-    "n_severe": 5,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4647799551486969,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612160613-KMFR-FXUS66-AFDMFR",
-    "afd_time": "2026-12-16T06:13:00Z",
-    "updated": "2026-12-16T06:39:30.065279+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612161204-KMFR-FXUS66-AFDMFR",
+    "afd_time": "2026-12-16T12:04:00Z",
+    "updated": "2026-12-16T18:02:37.232307+00:00"
   }
 }

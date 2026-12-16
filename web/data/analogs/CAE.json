@@ -1,91 +1,91 @@
 {
   "office": "CAE",
-  "product_id": "202612160618-KCAE-FXUS62-AFDCAE",
-  "afd_time": "2026-12-16T06:18:00Z",
+  "product_id": "202612161740-KCAE-FXUS62-AFDCAE",
+  "afd_time": "2026-12-16T17:40:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-16T06:39:30.065279+00:00",
-  "query_preview": "..\n\nKEY MESSAGE 1. Cooler below normal temperatures expected mid to\nlate week. Low chances for rain through the weekend.\n\nA much colder air mass continues to build into the region in the\nwake of the cold frontal passage on Tuesday. Temperatures will \nbe around 25-30 degrees colder this morning due t",
+  "updated": "2026-12-16T18:02:37.232307+00:00",
+  "query_preview": "..\n\nKEY MESSAGE 1. Cooler below normal temperatures expected mid to\nlate week. Low chances for rain through the weekend.\n\nAfter starting the day nearly 30 degrees colder than yesterday,\nthe cold air appears to be in place for the remainder of the \nweek as surface high pressure settles over the regio",
   "analogs": [
-    {
-      "datetime_utc": "2011-01-08T00:20Z",
-      "source_file": "CAE_2011_08_0020.txt",
-      "similarity": 0.4156636595726013,
-      "label": "winter",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2011-01-07T20:17Z",
       "source_file": "CAE_2011_07_2017.txt",
-      "similarity": 0.4156636595726013,
+      "similarity": 0.5058341026306152,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-01-07T23:21Z",
       "source_file": "CAE_2011_07_2321.txt",
-      "similarity": 0.4156636595726013,
+      "similarity": 0.5058341026306152,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-08-20T18:37Z",
-      "source_file": "CAE_2004_20_1837.txt",
-      "similarity": 0.4065035581588745,
+      "datetime_utc": "2011-01-08T00:20Z",
+      "source_file": "CAE_2011_08_0020.txt",
+      "similarity": 0.5058341026306152,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-07-23T23:53Z",
+      "source_file": "CAE_2011_23_2353.txt",
+      "similarity": 0.4910079538822174,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-07-24T01:58Z",
+      "source_file": "CAE_2011_24_0158.txt",
+      "similarity": 0.4910079538822174,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-07-24T02:43Z",
+      "source_file": "CAE_2011_24_0243.txt",
+      "similarity": 0.4910079538822174,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-12-18T08:45Z",
+      "source_file": "CAE_2004_18_0845.txt",
+      "similarity": 0.4880964159965515,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2025-11-09T11:16Z",
-      "source_file": "CAE_2025_09_1116.txt",
-      "similarity": 0.40641289949417114,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2025-11-09T05:43Z",
-      "source_file": "CAE_2025_09_0543.txt",
-      "similarity": 0.40641289949417114,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2025-11-09T08:04Z",
-      "source_file": "CAE_2025_09_0804.txt",
-      "similarity": 0.40641289949417114,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-12-06T09:20Z",
-      "source_file": "CAE_2018_06_0920.txt",
-      "similarity": 0.4053764343261719,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-04-10T19:02Z",
-      "source_file": "CAE_2020_10_1902.txt",
-      "similarity": 0.4037155210971832,
+      "datetime_utc": "2020-04-11T07:38Z",
+      "source_file": "CAE_2020_11_0738.txt",
+      "similarity": 0.48805615305900574,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2020-04-10T23:54Z",
-      "source_file": "CAE_2020_10_2354.txt",
-      "similarity": 0.4037155210971832,
+      "datetime_utc": "2020-04-10T19:02Z",
+      "source_file": "CAE_2020_10_1902.txt",
+      "similarity": 0.48805615305900574,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-04-11T06:02Z",
+      "source_file": "CAE_2020_11_0602.txt",
+      "similarity": 0.48805615305900574,
       "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.40855407118797304,
-    "n_severe": 2,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.49427910447120665,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612160618-KCAE-FXUS62-AFDCAE",
-    "afd_time": "2026-12-16T06:18:00Z",
-    "updated": "2026-12-16T06:39:30.065279+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612161740-KCAE-FXUS62-AFDCAE",
+    "afd_time": "2026-12-16T17:40:00Z",
+    "updated": "2026-12-16T18:02:37.232307+00:00"
   }
 }

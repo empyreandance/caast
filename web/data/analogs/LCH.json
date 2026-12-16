@@ -1,91 +1,91 @@
 {
   "office": "LCH",
-  "product_id": "202612160532-KLCH-FXUS64-AFDLCH",
-  "afd_time": "2026-12-16T05:32:00Z",
+  "product_id": "202612161742-KLCH-FXUS64-AFDLCH",
+  "afd_time": "2026-12-16T17:42:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-16T06:39:30.065279+00:00",
-  "query_preview": "..\n(Tonight through next Tuesday)\nIssued at 1131 PM CST Tue Dec 15 2026\n\nHigh pressure has settled across the northwest gulf coast. The\nridge stretches across the MS Valley into the the Great Lakes\nRegion. With the ridge overhead locally, winds have gone calm at\nmost sites and temps have fallen to a",
+  "updated": "2026-12-16T18:02:37.232307+00:00",
+  "query_preview": "..\n(This afternoon through next Tuesday)\nIssued at 1124 AM CST Wed Dec 16 2026\n\nSurface analysis shows high pressure just offshore of the CWA \nwith calm winds near the coast and south winds over the Houston \nCWA. During the day, the high will slowly move to the east, \nallowing for onshore flow today",
   "analogs": [
     {
       "datetime_utc": "2012-06-08T20:12Z",
       "source_file": "LCH_2012_08_2012.txt",
-      "similarity": 0.46494653820991516,
+      "similarity": 0.45782727003097534,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-01-02T17:18Z",
-      "source_file": "LCH_2019_02_1718_1.txt",
-      "similarity": 0.4636072516441345,
-      "label": "flood",
+      "datetime_utc": "2006-01-14T16:18Z",
+      "source_file": "LCH_2006_14_1618.txt",
+      "similarity": 0.456271231174469,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-02T11:27Z",
-      "source_file": "LCH_2019_02_1127.txt",
-      "similarity": 0.4636072516441345,
-      "label": "flood",
+      "datetime_utc": "2004-??-13T21:44Z",
+      "source_file": "LCH_2004_13_2144.txt",
+      "similarity": 0.4519243836402893,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-02T15:56Z",
-      "source_file": "LCH_2019_02_1556_1.txt",
-      "similarity": 0.4636072516441345,
-      "label": "flood",
+      "datetime_utc": "2004-01-14T02:59Z",
+      "source_file": "LCH_2004_14_0259_1.txt",
+      "similarity": 0.4519243836402893,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-02T09:48Z",
-      "source_file": "LCH_2019_02_0948.txt",
-      "similarity": 0.4636072516441345,
-      "label": "flood",
+      "datetime_utc": "2007-03-15T12:06Z",
+      "source_file": "LCH_2007_15_1206.txt",
+      "similarity": 0.4502449631690979,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-11-13T03:18Z",
-      "source_file": "LCH_2015_13_0318.txt",
-      "similarity": 0.46350783109664917,
-      "label": "severe_wind",
+      "datetime_utc": "2009-05-01T15:49Z",
+      "source_file": "LCH_2009_01_1549.txt",
+      "similarity": 0.4497240483760834,
+      "label": "tornado",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-09-11T15:13Z",
+      "source_file": "LCH_2006_11_1513.txt",
+      "similarity": 0.44959011673927307,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-09-03T20:48Z",
+      "source_file": "LCH_2007_03_2048.txt",
+      "similarity": 0.44922661781311035,
+      "label": "flood",
+      "is_severe": false
     },
     {
       "datetime_utc": "2015-11-12T21:40Z",
       "source_file": "LCH_2015_12_2140.txt",
-      "similarity": 0.46350783109664917,
+      "similarity": 0.44895315170288086,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-07-09T20:00Z",
-      "source_file": "LCH_2008_09_2000.txt",
-      "similarity": 0.45933979749679565,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-07-10T02:29Z",
-      "source_file": "LCH_2008_10_0229.txt",
-      "similarity": 0.45933979749679565,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-06-17T20:24Z",
-      "source_file": "LCH_2008_17_2024.txt",
-      "similarity": 0.45520222187042236,
+      "datetime_utc": "2015-11-13T03:18Z",
+      "source_file": "LCH_2015_13_0318.txt",
+      "similarity": 0.44895315170288086,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4620273023843765,
-    "n_severe": 6,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.45146393179893496,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612160532-KLCH-FXUS64-AFDLCH",
-    "afd_time": "2026-12-16T05:32:00Z",
-    "updated": "2026-12-16T06:39:30.065279+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612161742-KLCH-FXUS64-AFDLCH",
+    "afd_time": "2026-12-16T17:42:00Z",
+    "updated": "2026-12-16T18:02:37.232307+00:00"
   }
 }

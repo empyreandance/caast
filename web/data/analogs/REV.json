@@ -1,91 +1,91 @@
 {
   "office": "REV",
-  "product_id": "202612152127-KREV-FXUS65-AFDREV",
-  "afd_time": "2026-12-15T21:27:00Z",
+  "product_id": "202612160819-KREV-FXUS65-AFDREV",
+  "afd_time": "2026-12-16T08:19:00Z",
   "section_type": "extended",
-  "updated": "2026-12-16T06:39:30.065279+00:00",
-  "query_preview": "Outlook: VFR conditions continue through Friday with \nlight surface winds. Valley inversions will keep morning haze and \nreduced slantwise visibility in lower valleys. Surface winds will \nturn breezy Saturday ahead of a strong cold front arriving Sunday.\nThe front will bring strong surface winds, LL",
+  "updated": "2026-12-16T18:02:37.232307+00:00",
+  "query_preview": "Outlook: VFR conditions through Saturday with light \nwinds. Morning valley inversions continue to bring haze and \nreduced slantwise visibilities for lower valleys. Winds increase \nSunday into Monday with an increased chance for valley rain and \nmountain snow. \n\n-Giralte",
   "analogs": [
     {
       "datetime_utc": "2016-10-02T10:15Z",
       "source_file": "REV_2016_02_1015.txt",
-      "similarity": 0.24315336346626282,
+      "similarity": 0.27104273438453674,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-08-03T09:57Z",
+      "source_file": "REV_2013_03_0957.txt",
+      "similarity": 0.2385968118906021,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-02-17T11:59Z",
+      "source_file": "REV_2011_17_1159.txt",
+      "similarity": 0.23351529240608215,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-11-05T10:29Z",
+      "source_file": "REV_2014_05_1029.txt",
+      "similarity": 0.23329274356365204,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-11-22T11:15Z",
+      "source_file": "REV_2015_22_1115.txt",
+      "similarity": 0.2238510251045227,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-08-29T10:16Z",
       "source_file": "REV_2004_29_1016.txt",
-      "similarity": 0.21662554144859314,
+      "similarity": 0.2210313379764557,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2014-11-05T10:29Z",
-      "source_file": "REV_2014_05_1029.txt",
-      "similarity": 0.2109294980764389,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-02-17T11:59Z",
-      "source_file": "REV_2011_17_1159.txt",
-      "similarity": 0.2093658149242401,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-09-16T10:29Z",
-      "source_file": "REV_2007_16_1029.txt",
-      "similarity": 0.20606185495853424,
-      "label": "severe_hail",
+      "datetime_utc": "2020-08-16T23:21Z",
+      "source_file": "REV_2020_16_2321.txt",
+      "similarity": 0.20481902360916138,
+      "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-11-22T11:15Z",
-      "source_file": "REV_2015_22_1115.txt",
-      "similarity": 0.18674775958061218,
-      "label": "winter",
-      "is_severe": false
     },
     {
       "datetime_utc": "2014-03-16T20:45Z",
       "source_file": "REV_2014_16_2045.txt",
-      "similarity": 0.1845400482416153,
+      "similarity": 0.20391735434532166,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-09-11T10:11Z",
-      "source_file": "REV_2015_11_1011.txt",
-      "similarity": 0.18367551267147064,
+      "datetime_utc": "2007-01-30T11:27Z",
+      "source_file": "REV_2007_30_1127.txt",
+      "similarity": 0.20299866795539856,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-??-15T21:31Z",
-      "source_file": "REV_2009_15_2131.txt",
-      "similarity": 0.1832609921693802,
+      "datetime_utc": "2016-08-28T09:39Z",
+      "source_file": "REV_2016_28_0939.txt",
+      "similarity": 0.2020285725593567,
       "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-01-23T23:09Z",
-      "source_file": "REV_2013_23_2309.txt",
-      "similarity": 0.18251758813858032,
-      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.20068779736757278,
-    "n_severe": 1,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.22350935637950897,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.20 below confidence floor 0.7",
-    "product_id": "202612152127-KREV-FXUS65-AFDREV",
-    "afd_time": "2026-12-15T21:27:00Z",
-    "updated": "2026-12-16T06:39:30.065279+00:00"
+    "reason": "top-10 mean similarity 0.22 below confidence floor 0.7",
+    "product_id": "202612160819-KREV-FXUS65-AFDREV",
+    "afd_time": "2026-12-16T08:19:00Z",
+    "updated": "2026-12-16T18:02:37.232307+00:00"
   }
 }
