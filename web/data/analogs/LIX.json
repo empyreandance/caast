@@ -1,91 +1,92 @@
 {
   "office": "LIX",
-  "product_id": "202612142328-KLIX-FXUS64-AFDLIX-AAA",
-  "afd_time": "2026-12-14T23:28:00Z",
+  "product_id": "202612160540-KLIX-FXUS64-AFDLIX",
+  "afd_time": "2026-12-16T05:40:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-15T12:45:33.856167+00:00",
-  "query_preview": "..\n(Friday through Sunday night)\nIssued at 1208 PM CST Mon Dec 14 2026\n\nSurface high pressure will remain in control Friday with another \ncold start to the day as temperatures fall into the 30s and 40s. The \nsurface high will gradually shift eastward heading into the weekend, \nallowing for some modi",
+  "updated": "2026-12-16T06:39:30.065279+00:00",
+  "query_preview": "..\n(Sunday through Tuesday night) \nIssued at 1140 PM CST Tue Dec 15 2026\n\nGoing into the long term, surface high pressure will continue to\nspread east away from our region, which will set up a warmer and\nmore moist southerly flow over the region. This will start a\nwarming trend across the CWFA going",
   "analogs": [
-    {
-      "datetime_utc": "2011-02-05T02:40Z",
-      "source_file": "LIX_2011_05_0240.txt",
-      "similarity": 0.7600987553596497,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2016-07-23T21:04Z",
       "source_file": "LIX_2016_23_2104_1.txt",
-      "similarity": 0.752189040184021,
+      "similarity": 0.8722083568572998,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-07-24T01:09Z",
       "source_file": "LIX_2016_24_0109.txt",
-      "similarity": 0.752189040184021,
+      "similarity": 0.8722083568572998,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-02-05T02:40Z",
+      "source_file": "LIX_2011_05_0240.txt",
+      "similarity": 0.8580626845359802,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-10-16T09:27Z",
       "source_file": "LIX_2006_16_0927.txt",
-      "similarity": 0.7322379350662231,
+      "similarity": 0.846616804599762,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-06-16T08:14Z",
+      "source_file": "LIX_2004_16_0814.txt",
+      "similarity": 0.7576935291290283,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-09-19T20:07Z",
       "source_file": "LIX_2012_19_2007.txt",
-      "similarity": 0.6621277928352356,
+      "similarity": 0.7523660659790039,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-06-16T08:14Z",
-      "source_file": "LIX_2004_16_0814.txt",
-      "similarity": 0.6520639657974243,
-      "label": "severe_wind",
-      "is_severe": true
     },
     {
       "datetime_utc": "2005-02-20T16:44Z",
       "source_file": "LIX_2005_20_1644.txt",
-      "similarity": 0.6441128849983215,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-09-08T11:15Z",
-      "source_file": "LIX_2022_08_1115.txt",
-      "similarity": 0.6428437232971191,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-09-08T09:47Z",
-      "source_file": "LIX_2022_08_0947.txt",
-      "similarity": 0.6428437232971191,
+      "similarity": 0.7482614517211914,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2021-05-26T08:51Z",
       "source_file": "LIX_2021_26_0851.txt",
-      "similarity": 0.6415594816207886,
+      "similarity": 0.7387776374816895,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2021-05-26T16:04Z",
+      "source_file": "LIX_2021_26_1604.txt",
+      "similarity": 0.7387776374816895,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2021-05-26T17:16Z",
+      "source_file": "LIX_2021_26_1716.txt",
+      "similarity": 0.7387776374816895,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
+    "level": "QUIET",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.6882266342639923,
+    "mean_similarity": 0.7923750162124634,
+    "base_rate": 0.6297014764522039,
+    "signal_value": -0.22970147645220385,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.69 below confidence floor 0.7",
-    "product_id": "202612142328-KLIX-FXUS64-AFDLIX-AAA",
-    "afd_time": "2026-12-14T23:28:00Z",
-    "updated": "2026-12-15T12:45:33.856167+00:00"
+    "product_id": "202612160540-KLIX-FXUS64-AFDLIX",
+    "afd_time": "2026-12-16T05:40:00Z",
+    "updated": "2026-12-16T06:39:30.065279+00:00"
   }
 }

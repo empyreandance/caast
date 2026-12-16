@@ -1,91 +1,91 @@
 {
   "office": "GGW",
-  "product_id": "202612150431-KGGW-FXUS65-AFDGGW",
-  "afd_time": "2026-12-15T04:31:00Z",
+  "product_id": "202612160627-KGGW-FXUS65-AFDGGW",
+  "afd_time": "2026-12-16T06:27:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-15T12:45:33.856167+00:00",
-  "query_preview": "..\nThe above normal temps will continue for the remainder of the \nweek with a disturbance moving in late Tuesday/Tuesday night.\n\nThis disturbance will spread high clouds in from the west this\nmorning and bring a cold front through late this afternoon/early \nevening with mainly snow or snow showers t",
+  "updated": "2026-12-16T06:39:30.065279+00:00",
+  "query_preview": "..\nThe trough/ridge cycle that is in place continues into Thursday. \nThe departing trough this morning leaves cooler air in place \nfor northeast Montana, albeit more sunshine and less wind. \nTemperatures look to be about 10 degrees above normal.\n\nThe next system approaches from the west Wednesday ni",
   "analogs": [
     {
-      "datetime_utc": "2025-11-26T21:19Z",
-      "source_file": "GGW_2025_26_2119.txt",
-      "similarity": 0.3857182264328003,
-      "label": "winter",
+      "datetime_utc": "2006-07-03T20:49Z",
+      "source_file": "GGW_2006_03_2049.txt",
+      "similarity": 0.4254089593887329,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-07-04T02:58Z",
       "source_file": "GGW_2006_04_0258.txt",
-      "similarity": 0.3814229369163513,
+      "similarity": 0.4254089593887329,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-07-03T20:49Z",
-      "source_file": "GGW_2006_03_2049.txt",
-      "similarity": 0.3814229369163513,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-08-10T08:38Z",
-      "source_file": "GGW_2006_10_0838.txt",
-      "similarity": 0.3813773989677429,
+      "datetime_utc": "2006-07-27T20:39Z",
+      "source_file": "GGW_2006_27_2039.txt",
+      "similarity": 0.4141630530357361,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-08-10T15:30Z",
-      "source_file": "GGW_2006_10_1530.txt",
-      "similarity": 0.3813773989677429,
+      "datetime_utc": "2006-06-09T20:34Z",
+      "source_file": "GGW_2006_09_2034_1.txt",
+      "similarity": 0.4068741202354431,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-06-10T02:47Z",
+      "source_file": "GGW_2006_10_0247.txt",
+      "similarity": 0.4068741202354431,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-03-09T09:29Z",
+      "source_file": "GGW_2007_09_0929.txt",
+      "similarity": 0.40367206931114197,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-03-09T16:18Z",
+      "source_file": "GGW_2007_09_1618.txt",
+      "similarity": 0.40367206931114197,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-05-13T08:33Z",
+      "source_file": "GGW_2006_13_0833.txt",
+      "similarity": 0.40003639459609985,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-05-13T15:51Z",
+      "source_file": "GGW_2006_13_1551.txt",
+      "similarity": 0.40003639459609985,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-17T10:17Z",
       "source_file": "GGW_2010_17_1017.txt",
-      "similarity": 0.3735244572162628,
+      "similarity": 0.39872878789901733,
       "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-06-17T16:21Z",
-      "source_file": "GGW_2010_17_1621_1.txt",
-      "similarity": 0.3735244572162628,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-05-25T23:02Z",
-      "source_file": "GGW_2009_25_2302.txt",
-      "similarity": 0.3711856007575989,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-05-26T03:31Z",
-      "source_file": "GGW_2009_26_0331.txt",
-      "similarity": 0.3711856007575989,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-05-25T20:56Z",
-      "source_file": "GGW_2009_25_2056.txt",
-      "similarity": 0.3711856007575989,
-      "label": "quiet",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.3771924614906311,
-    "n_severe": 4,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.40848749279975893,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612150431-KGGW-FXUS65-AFDGGW",
-    "afd_time": "2026-12-15T04:31:00Z",
-    "updated": "2026-12-15T12:45:33.856167+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612160627-KGGW-FXUS65-AFDGGW",
+    "afd_time": "2026-12-16T06:27:00Z",
+    "updated": "2026-12-16T06:39:30.065279+00:00"
   }
 }
