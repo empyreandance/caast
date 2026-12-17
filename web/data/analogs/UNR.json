@@ -1,91 +1,91 @@
 {
   "office": "UNR",
-  "product_id": "202612171714-KUNR-FXUS63-AFDUNR",
-  "afd_time": "2026-12-17T17:14:00Z",
+  "product_id": "202612172031-KUNR-FXUS63-AFDUNR",
+  "afd_time": "2026-12-17T20:31:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-17T18:33:40.880280+00:00",
-  "query_preview": "..(This Afternoon Through Tuesday)\nIssued at 1234 PM MST Wed Dec 16 2026\n\nThe latest round of snow and wind are exiting the area early this\nafternoon. Snow amounts were greatest in the Black Hills where\nsnow reports ranged from around a half inch to a little over five\ninches. Online estimates are ar",
+  "updated": "2026-12-17T22:54:04.648400+00:00",
+  "query_preview": "..(This Evening Through Thursday)\nIssued at 103 PM MST Thu Dec 17 2026\n\nCurrent Water Vapor and upper air models show shortwave over\nsouthern MT into WY this afternoon. 20Z surface analysis has a\ntrough over northeast WY, with high pressure behind it on the \nID/WY border. Temperatures currently sit ",
   "analogs": [
     {
       "datetime_utc": "2009-11-06T03:46Z",
       "source_file": "UNR_2009_06_0346.txt",
-      "similarity": 0.7203699946403503,
+      "similarity": 0.586870551109314,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-12-08T04:37Z",
       "source_file": "UNR_2017_08_0437.txt",
-      "similarity": 0.7103510499000549,
+      "similarity": 0.5648798942565918,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-12-08T05:17Z",
       "source_file": "UNR_2017_08_0517.txt",
-      "similarity": 0.7103510499000549,
+      "similarity": 0.5648798942565918,
       "label": "winter",
       "is_severe": false
     },
     {
+      "datetime_utc": "2009-03-21T16:13Z",
+      "source_file": "UNR_2009_21_1613_1.txt",
+      "similarity": 0.5531738996505737,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2009-07-22T02:44Z",
       "source_file": "UNR_2009_22_0244.txt",
-      "similarity": 0.6785417199134827,
+      "similarity": 0.5245027542114258,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-03-21T16:13Z",
-      "source_file": "UNR_2009_21_1613_1.txt",
-      "similarity": 0.6657160520553589,
+      "datetime_utc": "2008-12-13T03:20Z",
+      "source_file": "UNR_2008_13_0320.txt",
+      "similarity": 0.5001726150512695,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-12-10T10:25Z",
+      "source_file": "UNR_2004_10_1025.txt",
+      "similarity": 0.499146044254303,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-06-13T16:02Z",
+      "source_file": "UNR_2006_13_1602.txt",
+      "similarity": 0.49805837869644165,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-08-14T01:42Z",
       "source_file": "UNR_2006_14_0142.txt",
-      "similarity": 0.6528021097183228,
+      "similarity": 0.4811992645263672,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-06-13T16:02Z",
-      "source_file": "UNR_2006_13_1602.txt",
-      "similarity": 0.594343900680542,
-      "label": "tornado",
+      "datetime_utc": "2004-08-16T09:03Z",
+      "source_file": "UNR_2004_16_0903.txt",
+      "similarity": 0.46704113483428955,
+      "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-12-10T10:25Z",
-      "source_file": "UNR_2004_10_1025.txt",
-      "similarity": 0.5888394117355347,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-11-25T16:20Z",
-      "source_file": "UNR_2005_25_1620.txt",
-      "similarity": 0.5661450624465942,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-12-13T03:20Z",
-      "source_file": "UNR_2008_13_0320.txt",
-      "similarity": 0.5554311275482178,
-      "label": "winter",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.6442891478538513,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.5239924430847168,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.64 below confidence floor 0.7",
-    "product_id": "202612171714-KUNR-FXUS63-AFDUNR",
-    "afd_time": "2026-12-17T17:14:00Z",
-    "updated": "2026-12-17T18:33:40.880280+00:00"
+    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
+    "product_id": "202612172031-KUNR-FXUS63-AFDUNR",
+    "afd_time": "2026-12-17T20:31:00Z",
+    "updated": "2026-12-17T22:54:04.648400+00:00"
   }
 }

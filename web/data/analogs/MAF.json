@@ -1,91 +1,91 @@
 {
   "office": "MAF",
-  "product_id": "202612171711-KMAF-FXUS64-AFDMAF",
-  "afd_time": "2026-12-17T17:11:00Z",
+  "product_id": "202612172008-KMAF-FXUS64-AFDMAF",
+  "afd_time": "2026-12-17T20:08:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-17T18:33:40.880280+00:00",
-  "query_preview": "..\n(Friday night through Wednesday)\nIssued at 110 AM CST Thu Dec 17 2026\n\nA warming trend marks the first part of the long term through Monday \nwith highs each afternoon moving up a few degrees and ending up in \nthe upper 60s to low 70s. Normal highs are just below 60F heading \ninto late December. T",
+  "updated": "2026-12-17T22:54:04.648400+00:00",
+  "query_preview": "..\n(Saturday through Wednesday)\nIssued at 208 PM CST Thu Dec 17 2026\n\nOn the heels of a departing shortwave trough, subtle ridging builds \nover our area. Temperatures rebound to the upper 50s to mid 60s \nSaturday afternoon, then mostly 60s Sunday afternoon. Sunday's \nwarmer temperatures shall also b",
   "analogs": [
-    {
-      "datetime_utc": "2005-02-06T19:04Z",
-      "source_file": "MAF_2005_06_1904.txt",
-      "similarity": 0.5295894145965576,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-11-11T15:56Z",
-      "source_file": "MAF_2010_11_1556.txt",
-      "similarity": 0.5274351835250854,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2025-06-25T10:29Z",
       "source_file": "MAF_2025_25_1029.txt",
-      "similarity": 0.5220983028411865,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2025-06-25T06:50Z",
-      "source_file": "MAF_2025_25_0650.txt",
-      "similarity": 0.5220983028411865,
+      "similarity": 0.44228804111480713,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2025-06-25T17:31Z",
       "source_file": "MAF_2025_25_1731.txt",
-      "similarity": 0.5220983028411865,
+      "similarity": 0.44228804111480713,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-09-12T16:52Z",
-      "source_file": "MAF_2018_12_1652.txt",
-      "similarity": 0.5218525528907776,
+      "datetime_utc": "2025-06-25T06:50Z",
+      "source_file": "MAF_2025_25_0650.txt",
+      "similarity": 0.44228804111480713,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-09-12T19:35Z",
+      "source_file": "MAF_2009_12_1935.txt",
+      "similarity": 0.44069063663482666,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2013-07-19T02:50Z",
       "source_file": "MAF_2013_19_0250.txt",
-      "similarity": 0.5205914378166199,
+      "similarity": 0.4391171336174011,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2012-07-04T05:15Z",
-      "source_file": "MAF_2012_04_0515_1.txt",
-      "similarity": 0.5192744731903076,
+      "datetime_utc": "2011-06-04T17:29Z",
+      "source_file": "MAF_2011_04_1729.txt",
+      "similarity": 0.43888479471206665,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-06-18T08:18Z",
-      "source_file": "MAF_2004_18_0818.txt",
-      "similarity": 0.517416775226593,
-      "label": "severe_hail",
+      "datetime_utc": "2011-06-04T09:01Z",
+      "source_file": "MAF_2011_04_0901.txt",
+      "similarity": 0.43888479471206665,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2017-01-28T09:17Z",
-      "source_file": "MAF_2017_28_0917.txt",
-      "similarity": 0.517265260219574,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2009-06-04T02:46Z",
+      "source_file": "MAF_2009_04_0246.txt",
+      "similarity": 0.4386233687400818,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-03T19:16Z",
+      "source_file": "MAF_2009_03_1916.txt",
+      "similarity": 0.4386233687400818,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-03T23:16Z",
+      "source_file": "MAF_2009_03_2316.txt",
+      "similarity": 0.4386233687400818,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.5219720005989075,
-    "n_severe": 5,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.44003115892410277,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
-    "product_id": "202612171711-KMAF-FXUS64-AFDMAF",
-    "afd_time": "2026-12-17T17:11:00Z",
-    "updated": "2026-12-17T18:33:40.880280+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612172008-KMAF-FXUS64-AFDMAF",
+    "afd_time": "2026-12-17T20:08:00Z",
+    "updated": "2026-12-17T22:54:04.648400+00:00"
   }
 }

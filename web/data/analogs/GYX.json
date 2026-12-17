@@ -1,92 +1,91 @@
 {
   "office": "GYX",
-  "product_id": "202612171119-KGYX-FXUS61-AFDGYX",
-  "afd_time": "2026-12-17T11:19:00Z",
+  "product_id": "202612171909-KGYX-FXUS61-AFDGYX",
+  "afd_time": "2026-12-17T19:09:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-17T13:17:35.835815+00:00",
-  "query_preview": "..\nKEY MESSAGE 1 DESCRIPTION...\n\nThe forecast area will remain in between northern and southern\nstream energy for about the next week. This means any\nprecipitation events will be light and temperatures will be near\nto slightly above normal for the next 6 days or so. \n\nToday, the storm system that pr",
+  "updated": "2026-12-17T22:54:04.648400+00:00",
+  "query_preview": "..\nKEY MESSAGE 1 DESCRIPTION...\n\nUpper-level ridging and dry air overhead will keep sunny skies the \nrest of the today, and winds will also become steadily lighter as\nthe pressure gradient weakens. This evening into the first part\nof tonight will start out clear, but a 500mb wave will shift \nthe rid",
   "analogs": [
     {
       "datetime_utc": "2007-04-11T13:41Z",
       "source_file": "GYX_2007_11_1341.txt",
-      "similarity": 0.822406530380249,
+      "similarity": 0.824233889579773,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2021-03-26T10:37Z",
       "source_file": "GYX_2021_26_1037.txt",
-      "similarity": 0.75626140832901,
+      "similarity": 0.7566279768943787,
       "label": "severe_wind",
       "is_severe": true
     },
     {
+      "datetime_utc": "2015-02-14T00:25Z",
+      "source_file": "GYX_2015_14_0025.txt",
+      "similarity": 0.6547250151634216,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-02-14T03:33Z",
+      "source_file": "GYX_2015_14_0333.txt",
+      "similarity": 0.6547250151634216,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-03-25T06:56Z",
+      "source_file": "GYX_2004_25_0656.txt",
+      "similarity": 0.6371318101882935,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-11-19T01:25Z",
+      "source_file": "GYX_2018_19_0125.txt",
+      "similarity": 0.6231461763381958,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2009-04-12T01:34Z",
       "source_file": "GYX_2009_12_0134.txt",
-      "similarity": 0.7508827447891235,
+      "similarity": 0.6144477128982544,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2009-04-11T18:41Z",
       "source_file": "GYX_2009_11_1841.txt",
-      "similarity": 0.7508827447891235,
+      "similarity": 0.6144477128982544,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-05-08T06:56Z",
-      "source_file": "GYX_2004_08_0656.txt",
-      "similarity": 0.728124737739563,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-05-08T13:21Z",
-      "source_file": "GYX_2004_08_1321_1.txt",
-      "similarity": 0.728124737739563,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-01-07T02:55Z",
-      "source_file": "GYX_2007_07_0255.txt",
-      "similarity": 0.7277017831802368,
+      "datetime_utc": "2005-03-17T15:08Z",
+      "source_file": "GYX_2005_17_1508.txt",
+      "similarity": 0.6106303930282593,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-01-06T21:05Z",
-      "source_file": "GYX_2007_06_2105.txt",
-      "similarity": 0.7277017831802368,
-      "label": "quiet",
+      "datetime_utc": "2007-04-13T09:26Z",
+      "source_file": "GYX_2007_13_0926.txt",
+      "similarity": 0.5925048589706421,
+      "label": "flood",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-06-07T19:28Z",
-      "source_file": "GYX_2004_07_1928.txt",
-      "similarity": 0.7098953723907471,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-08T00:21Z",
-      "source_file": "GYX_2004_08_0021.txt",
-      "similarity": 0.7098953723907471,
-      "label": "severe_wind",
-      "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.74118772149086,
-    "base_rate": 0.3880771607663106,
-    "signal_value": 0.1119228392336894,
-    "n_severe": 5,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.6582620561122894,
+    "n_severe": 1,
     "n_total": 10,
-    "product_id": "202612171119-KGYX-FXUS61-AFDGYX",
-    "afd_time": "2026-12-17T11:19:00Z",
-    "updated": "2026-12-17T13:17:35.835815+00:00"
+    "reason": "top-10 mean similarity 0.66 below confidence floor 0.7",
+    "product_id": "202612171909-KGYX-FXUS61-AFDGYX",
+    "afd_time": "2026-12-17T19:09:00Z",
+    "updated": "2026-12-17T22:54:04.648400+00:00"
   }
 }
