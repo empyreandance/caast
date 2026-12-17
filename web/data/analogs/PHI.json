@@ -1,92 +1,91 @@
 {
   "office": "PHI",
-  "product_id": "202612161714-KPHI-FXUS61-AFDPHI",
-  "afd_time": "2026-12-16T17:14:00Z",
+  "product_id": "202612162352-KPHI-FXUS61-AFDPHI",
+  "afd_time": "2026-12-16T23:52:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-16T18:02:37.232307+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...Gusty winds expected today. Temperatures \nreturning to more seasonable levels through the rest of the week\nand into the weekend.\n\nThe strong cold front is pushing offshore early this morning, \nand thus the threat for locally heavy rainfall and severe storms\nhas ended.\n\nA very deep",
+  "updated": "2026-12-17T00:13:40.103531+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...Gusty winds are expected through this evening. \nTemperatures return to more seasonable levels through the rest of \nthe week and into the weekend.\n\nA very deep trough is pivoting across the region into the \nevening before exiting tonight. There is also strong cold air \nadvection in",
   "analogs": [
     {
       "datetime_utc": "2012-10-25T20:24Z",
       "source_file": "PHI_2012_25_2024.txt",
-      "similarity": 0.8444482088088989,
+      "similarity": 0.8146872520446777,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-19T02:07Z",
       "source_file": "PHI_2018_19_0207.txt",
-      "similarity": 0.7731761932373047,
+      "similarity": 0.7669723629951477,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-07-23T07:26Z",
       "source_file": "PHI_2017_23_0726.txt",
-      "similarity": 0.7036924362182617,
+      "similarity": 0.6846890449523926,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-05-25T18:17Z",
       "source_file": "PHI_2017_25_1817.txt",
-      "similarity": 0.6827703714370728,
+      "similarity": 0.6773071885108948,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-05-25T16:44Z",
       "source_file": "PHI_2017_25_1644.txt",
-      "similarity": 0.6827703714370728,
+      "similarity": 0.6773071885108948,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-05-25T14:04Z",
       "source_file": "PHI_2017_25_1404.txt",
-      "similarity": 0.6827703714370728,
+      "similarity": 0.6773071885108948,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-02-17T20:38Z",
       "source_file": "PHI_2006_17_2038.txt",
-      "similarity": 0.672976016998291,
+      "similarity": 0.6756422519683838,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-02-18T08:44Z",
       "source_file": "PHI_2006_18_0844.txt",
-      "similarity": 0.672976016998291,
+      "similarity": 0.6756422519683838,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-10-31T17:28Z",
       "source_file": "PHI_2011_31_1728.txt",
-      "similarity": 0.6484044790267944,
+      "similarity": 0.6675847768783569,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-31T12:57Z",
-      "source_file": "PHI_2011_31_1257.txt",
-      "similarity": 0.646382212638855,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2009-05-11T00:12Z",
+      "source_file": "PHI_2009_11_0012.txt",
+      "similarity": 0.666018009185791,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.7010366678237915,
-    "base_rate": 0.5448406070728342,
-    "signal_value": 0.05515939292716576,
-    "n_severe": 6,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.6983157515525817,
+    "n_severe": 7,
     "n_total": 10,
-    "product_id": "202612161714-KPHI-FXUS61-AFDPHI",
-    "afd_time": "2026-12-16T17:14:00Z",
-    "updated": "2026-12-16T18:02:37.232307+00:00"
+    "reason": "top-10 mean similarity 0.70 below confidence floor 0.7",
+    "product_id": "202612162352-KPHI-FXUS61-AFDPHI",
+    "afd_time": "2026-12-16T23:52:00Z",
+    "updated": "2026-12-17T00:13:40.103531+00:00"
   }
 }
