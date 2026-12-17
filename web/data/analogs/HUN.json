@@ -1,91 +1,91 @@
 {
   "office": "HUN",
-  "product_id": "202612162251-KHUN-FXUS64-AFDHUN",
-  "afd_time": "2026-12-16T22:51:00Z",
+  "product_id": "202612170547-KHUN-FXUS64-AFDHUN",
+  "afd_time": "2026-12-17T05:47:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-17T00:13:40.103531+00:00",
-  "query_preview": "..\n(Saturday through Tuesday)\nIssued at 1005 PM CST Tue Dec 15 2026\n\nThe weekend looks dry for the TN Valley as low pressure aloft \ntracks toward the Carolina Coast on Saturday and sfc high pressure\nbecomes dominant over much of the Southeast. Northwest winds will\nkeep temps on the cooler side with ",
+  "updated": "2026-12-17T06:02:31.627053+00:00",
+  "query_preview": "..\n(Saturday night through Wednesday)\nIssued at 948 PM CST Wed Dec 16 2026\n\n5h flow will transition quickly from a near zonal pattern Sunday\nto one with a amplified and broad upper trough over the western \nCONUS and a ridge off the east Coast. This will induce large scale\nsouth-southwest flow off th",
   "analogs": [
-    {
-      "datetime_utc": "2010-08-24T18:57Z",
-      "source_file": "HUN_2010_24_1857.txt",
-      "similarity": 0.3637215197086334,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-08-11T08:51Z",
-      "source_file": "HUN_2009_11_0851.txt",
-      "similarity": 0.35332268476486206,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-05-10T18:14Z",
-      "source_file": "HUN_2005_10_1814.txt",
-      "similarity": 0.35111352801322937,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2007-06-12T08:32Z",
       "source_file": "HUN_2007_12_0832.txt",
-      "similarity": 0.3493952751159668,
+      "similarity": 0.32615846395492554,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-06-12T14:13Z",
       "source_file": "HUN_2007_12_1413.txt",
-      "similarity": 0.3493952751159668,
+      "similarity": 0.32615846395492554,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-02-12T21:18Z",
-      "source_file": "HUN_2004_12_2118.txt",
-      "similarity": 0.3479650914669037,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-07-24T16:10Z",
-      "source_file": "HUN_2008_24_1610.txt",
-      "similarity": 0.3477246165275574,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-09-01T02:40Z",
-      "source_file": "HUN_2011_01_0240.txt",
-      "similarity": 0.3463091254234314,
+      "datetime_utc": "2008-12-07T09:17Z",
+      "source_file": "HUN_2008_07_0917.txt",
+      "similarity": 0.3199501633644104,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-11-24T20:11Z",
-      "source_file": "HUN_2005_24_2011.txt",
-      "similarity": 0.34285539388656616,
+      "datetime_utc": "2008-12-07T20:54Z",
+      "source_file": "HUN_2008_07_2054.txt",
+      "similarity": 0.3199501633644104,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-04-26T19:32Z",
       "source_file": "HUN_2007_26_1932.txt",
-      "similarity": 0.34039396047592163,
+      "similarity": 0.3197038769721985,
       "label": "severe_hail",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-03-29T08:43Z",
+      "source_file": "HUN_2005_29_0843.txt",
+      "similarity": 0.3194027543067932,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-03-29T13:31Z",
+      "source_file": "HUN_2005_29_1331.txt",
+      "similarity": 0.3194027543067932,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-03-13T02:06Z",
+      "source_file": "HUN_2008_13_0206.txt",
+      "similarity": 0.3162081241607666,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-12T19:20Z",
+      "source_file": "HUN_2008_12_1920.txt",
+      "similarity": 0.3162081241607666,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-09-03T07:07Z",
+      "source_file": "HUN_2010_03_0707.txt",
+      "similarity": 0.31342530250549316,
+      "label": "flood",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.3492196470499039,
-    "n_severe": 8,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.3196568191051483,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
-    "product_id": "202612162251-KHUN-FXUS64-AFDHUN",
-    "afd_time": "2026-12-16T22:51:00Z",
-    "updated": "2026-12-17T00:13:40.103531+00:00"
+    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
+    "product_id": "202612170547-KHUN-FXUS64-AFDHUN",
+    "afd_time": "2026-12-17T05:47:00Z",
+    "updated": "2026-12-17T06:02:31.627053+00:00"
   }
 }
