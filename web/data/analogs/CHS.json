@@ -1,92 +1,91 @@
 {
   "office": "CHS",
-  "product_id": "202612162326-KCHS-FXUS62-AFDCHS",
-  "afd_time": "2026-12-16T23:26:00Z",
+  "product_id": "202612171127-KCHS-FXUS62-AFDCHS",
+  "afd_time": "2026-12-17T11:27:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-17T00:13:40.103531+00:00",
-  "query_preview": "..\nKEY MESSAGE 1: A dry cold front will push through the area \nThursday with low pressure poised to develop well offshore of \nthe Southeast U.S. coast over the weekend.\n\nTonight: High pressure will gradually shift east across the\nSoutheast U.S. tonight before shifting offshore Thursday. The\nboundary",
+  "updated": "2026-12-17T13:17:35.835815+00:00",
+  "query_preview": "..\nKEY MESSAGE 1: A dry cold front will push through the area \nThursday with low pressure poised to develop well offshore of \nthe Southeast U.S. coast over the weekend.\n\nshortwave ridging has built over the area this morning in\nadvance of a rather quick hitting but strong upper shortwave. \nThe main ",
   "analogs": [
     {
       "datetime_utc": "2013-05-20T08:13Z",
       "source_file": "CHS_2013_20_0813.txt",
-      "similarity": 0.7781774997711182,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2025-02-12T05:52Z",
-      "source_file": "CHS_2025_12_0552.txt",
-      "similarity": 0.7463127374649048,
+      "similarity": 0.8087588548660278,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2025-02-12T08:35Z",
       "source_file": "CHS_2025_12_0835.txt",
-      "similarity": 0.7450270652770996,
+      "similarity": 0.7703005075454712,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2020-08-02T21:14Z",
-      "source_file": "CHS_2020_02_2114.txt",
-      "similarity": 0.7387450337409973,
-      "label": "tornado",
+      "datetime_utc": "2025-02-12T05:52Z",
+      "source_file": "CHS_2025_12_0552.txt",
+      "similarity": 0.7633872032165527,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-07-21T18:50Z",
       "source_file": "CHS_2006_21_1850.txt",
-      "similarity": 0.6995924711227417,
+      "similarity": 0.6658627986907959,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-10-25T15:12Z",
       "source_file": "CHS_2010_25_1512.txt",
-      "similarity": 0.6874462962150574,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-01-04T07:37Z",
-      "source_file": "CHS_2006_04_0737.txt",
-      "similarity": 0.679274320602417,
+      "similarity": 0.6359549760818481,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-06-19T06:31Z",
       "source_file": "CHS_2006_19_0631.txt",
-      "similarity": 0.6785609126091003,
+      "similarity": 0.6295024752616882,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-04-22T07:10Z",
-      "source_file": "CHS_2006_22_0710.txt",
-      "similarity": 0.6765117645263672,
+      "datetime_utc": "2020-08-02T21:14Z",
+      "source_file": "CHS_2020_02_2114.txt",
+      "similarity": 0.6076157689094543,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-07-28T19:47Z",
       "source_file": "CHS_2006_28_1947.txt",
-      "similarity": 0.665722668170929,
+      "similarity": 0.587978184223175,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-06-12T17:29Z",
+      "source_file": "CHS_2007_12_1729.txt",
+      "similarity": 0.5737647414207458,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-06-12T15:01Z",
+      "source_file": "CHS_2007_12_1501.txt",
+      "similarity": 0.5697235465049744,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.7095370769500733,
-    "base_rate": 0.6591567279490003,
-    "signal_value": 0.14084327205099978,
-    "n_severe": 8,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.6612849056720733,
+    "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612162326-KCHS-FXUS62-AFDCHS",
-    "afd_time": "2026-12-16T23:26:00Z",
-    "updated": "2026-12-17T00:13:40.103531+00:00"
+    "reason": "top-10 mean similarity 0.66 below confidence floor 0.7",
+    "product_id": "202612171127-KCHS-FXUS62-AFDCHS",
+    "afd_time": "2026-12-17T11:27:00Z",
+    "updated": "2026-12-17T13:17:35.835815+00:00"
   }
 }

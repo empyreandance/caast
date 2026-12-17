@@ -1,92 +1,91 @@
 {
   "office": "PHI",
-  "product_id": "202612170544-KPHI-FXUS61-AFDPHI",
-  "afd_time": "2026-12-17T05:44:00Z",
+  "product_id": "202612171128-KPHI-FXUS61-AFDPHI",
+  "afd_time": "2026-12-17T11:28:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-17T06:02:31.627053+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...Temperatures return to more seasonable levels \nthrough the rest of the week and into the weekend.\n\nA very deep trough is pivoting our of the region tonight. There\nis also strong cold air advection in place in the wake of the \ncold front that had previously moved through.\n\nGusty we",
+  "updated": "2026-12-17T13:17:35.835815+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...Seasonable temperatures will persist through \nthe rest of the week and into the weekend, along with mostly dry\nweather.\n\nPhiladelphia Int'l Airport has finally experienced its first \nfreeze of the season this morning. See the Climate Section below\nfor more details. Even the Atlant",
   "analogs": [
     {
       "datetime_utc": "2012-10-25T20:24Z",
       "source_file": "PHI_2012_25_2024.txt",
-      "similarity": 0.8921254873275757,
+      "similarity": 0.818462610244751,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-19T02:07Z",
       "source_file": "PHI_2018_19_0207.txt",
-      "similarity": 0.854958713054657,
+      "similarity": 0.7583976984024048,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-07-23T07:26Z",
+      "source_file": "PHI_2017_23_0726.txt",
+      "similarity": 0.6716423034667969,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-05-25T14:04Z",
       "source_file": "PHI_2017_25_1404.txt",
-      "similarity": 0.8021572828292847,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-05-25T18:17Z",
-      "source_file": "PHI_2017_25_1817.txt",
-      "similarity": 0.8021572828292847,
+      "similarity": 0.6573198437690735,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-05-25T16:44Z",
       "source_file": "PHI_2017_25_1644.txt",
-      "similarity": 0.8021572828292847,
+      "similarity": 0.6573198437690735,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2017-07-23T07:26Z",
-      "source_file": "PHI_2017_23_0726.txt",
-      "similarity": 0.7983310222625732,
+      "datetime_utc": "2017-05-25T18:17Z",
+      "source_file": "PHI_2017_25_1817.txt",
+      "similarity": 0.6573198437690735,
       "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-02-17T20:38Z",
-      "source_file": "PHI_2006_17_2038.txt",
-      "similarity": 0.7959250807762146,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2006-02-18T08:44Z",
       "source_file": "PHI_2006_18_0844.txt",
-      "similarity": 0.7959250807762146,
+      "similarity": 0.6555672883987427,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-01-12T09:32Z",
-      "source_file": "PHI_2007_12_0932.txt",
-      "similarity": 0.7829140424728394,
-      "label": "winter",
+      "datetime_utc": "2006-02-17T20:38Z",
+      "source_file": "PHI_2006_17_2038.txt",
+      "similarity": 0.6555672883987427,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-01-11T21:24Z",
-      "source_file": "PHI_2007_11_2124.txt",
-      "similarity": 0.7829140424728394,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2010-05-14T07:20Z",
+      "source_file": "PHI_2010_14_0720.txt",
+      "similarity": 0.6476327180862427,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-05-14T07:32Z",
+      "source_file": "PHI_2010_14_0732.txt",
+      "similarity": 0.6476327180862427,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.8109565317630768,
-    "base_rate": 0.5448406070728342,
-    "signal_value": 0.05515939292716576,
-    "n_severe": 6,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.6826862156391144,
+    "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612170544-KPHI-FXUS61-AFDPHI",
-    "afd_time": "2026-12-17T05:44:00Z",
-    "updated": "2026-12-17T06:02:31.627053+00:00"
+    "reason": "top-10 mean similarity 0.68 below confidence floor 0.7",
+    "product_id": "202612171128-KPHI-FXUS61-AFDPHI",
+    "afd_time": "2026-12-17T11:28:00Z",
+    "updated": "2026-12-17T13:17:35.835815+00:00"
   }
 }
