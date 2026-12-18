@@ -1,91 +1,91 @@
 {
   "office": "PUB",
-  "product_id": "202612172327-KPUB-FXUS65-AFDPUB",
-  "afd_time": "2026-12-17T23:27:00Z",
+  "product_id": "202612180709-KPUB-FXUS65-AFDPUB",
+  "afd_time": "2026-12-18T07:09:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-18T02:25:40.157851+00:00",
-  "query_preview": "/FRIDAY NIGHT THROUGH THURSDAY/...\nIssued at 1232 PM MST Thu Dec 17 2026\n\nModels remain in decent agreement through the extended period, \nwith an active period early to mid next week due to wind, snow \nand very cold temperatures.\n\nSaturday through Sunday...flat zonal high pressure remains in \nplace ",
+  "updated": "2026-12-18T09:44:39.866164+00:00",
+  "query_preview": "/SATURDAY THROUGH THURSDAY/...\nIssued at 1204 AM MST Fri Dec 18 2026\n\nThis weekend, the weather will be quite nice as a mid level ridge \nbuilds over the region. with zonal flow over the area, max temps \nwill rise into the mid 60s over most of the region both days.\n\nMonday, impacts will begin to affe",
   "analogs": [
     {
-      "datetime_utc": "2006-04-20T20:42Z",
-      "source_file": "PUB_2006_20_2042.txt",
-      "similarity": 0.20871658623218536,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2021-09-07T16:56Z",
-      "source_file": "PUB_2021_07_1656.txt",
-      "similarity": 0.1995890736579895,
+      "datetime_utc": "2007-06-03T19:56Z",
+      "source_file": "PUB_2007_03_1956.txt",
+      "similarity": 0.2841944396495819,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2021-09-07T10:08Z",
-      "source_file": "PUB_2021_07_1008.txt",
-      "similarity": 0.1995890736579895,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-10-10T20:33Z",
-      "source_file": "PUB_2005_10_2033.txt",
-      "similarity": 0.19707834720611572,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-10-10T21:00Z",
-      "source_file": "PUB_2005_10_2100.txt",
-      "similarity": 0.19707834720611572,
-      "label": "winter",
-      "is_severe": false
     },
     {
       "datetime_utc": "2024-07-22T23:33Z",
       "source_file": "PUB_2024_22_2333.txt",
-      "similarity": 0.19499260187149048,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-07-22T21:08Z",
-      "source_file": "PUB_2024_22_2108.txt",
-      "similarity": 0.19499260187149048,
+      "similarity": 0.27935194969177246,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-07-23T04:59Z",
       "source_file": "PUB_2024_23_0459.txt",
-      "similarity": 0.19499260187149048,
+      "similarity": 0.27935194969177246,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-06-03T19:56Z",
-      "source_file": "PUB_2007_03_1956.txt",
-      "similarity": 0.19150854647159576,
+      "datetime_utc": "2024-07-22T21:08Z",
+      "source_file": "PUB_2024_22_2108.txt",
+      "similarity": 0.27935194969177246,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-06-04T20:45Z",
+      "source_file": "PUB_2007_04_2045.txt",
+      "similarity": 0.27719515562057495,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-04-20T20:42Z",
+      "source_file": "PUB_2006_20_2042.txt",
+      "similarity": 0.2709982097148895,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-09-25T09:07Z",
+      "source_file": "PUB_2006_25_0907.txt",
+      "similarity": 0.2661455273628235,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2009-08-10T20:46Z",
       "source_file": "PUB_2009_10_2046.txt",
-      "similarity": 0.18908458948135376,
+      "similarity": 0.26487302780151367,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-08-10T20:26Z",
+      "source_file": "PUB_2009_10_2026.txt",
+      "similarity": 0.2646532356739044,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-04T21:34Z",
+      "source_file": "PUB_2009_04_2134.txt",
+      "similarity": 0.264057457447052,
+      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.19676223695278167,
-    "n_severe": 8,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.2730172902345657,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.20 below confidence floor 0.7",
-    "product_id": "202612172327-KPUB-FXUS65-AFDPUB",
-    "afd_time": "2026-12-17T23:27:00Z",
-    "updated": "2026-12-18T02:25:40.157851+00:00"
+    "reason": "top-10 mean similarity 0.27 below confidence floor 0.7",
+    "product_id": "202612180709-KPUB-FXUS65-AFDPUB",
+    "afd_time": "2026-12-18T07:09:00Z",
+    "updated": "2026-12-18T09:44:39.866164+00:00"
   }
 }
