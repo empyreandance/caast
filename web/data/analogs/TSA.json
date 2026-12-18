@@ -1,91 +1,91 @@
 {
   "office": "TSA",
-  "product_id": "202612181109-KTSA-FXUS64-AFDTSA",
-  "afd_time": "2026-12-18T11:09:00Z",
+  "product_id": "202612181821-KTSA-FXUS64-AFDTSA",
+  "afd_time": "2026-12-18T18:21:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-18T16:19:58.739053+00:00",
-  "query_preview": "..\n(Friday Night through Thursday)\nIssued at 1038 PM CST Thu Dec 17 2026\n\nA warming trend will take place this weekend into early next week\nas breezy south winds develop. Afternoon high temperatures will\nreach the upper 50s and 60s each day, and the increasing winds\nwill raise fire weather concerns ",
+  "updated": "2026-12-18T21:13:22.207073+00:00",
+  "query_preview": "..\n(Tomorrow through Friday)\nIssued at 1220 PM CST Fri Dec 18 2026\n\nA warming trend starts on Saturday and will continue into the\nfirst half of next week. Winds will also be on the rise as well as\nlee side low pressure strengthens on the High Plains ahead of the\nnext storm system. Winds likely peak ",
   "analogs": [
     {
       "datetime_utc": "2008-12-16T15:40Z",
       "source_file": "TSA_2008_16_1540.txt",
-      "similarity": 0.47891223430633545,
+      "similarity": 0.4449811279773712,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2014-08-22T08:57Z",
-      "source_file": "TSA_2014_22_0857.txt",
-      "similarity": 0.46633070707321167,
+      "datetime_utc": "2007-08-27T20:14Z",
+      "source_file": "TSA_2007_27_2014.txt",
+      "similarity": 0.4397013187408447,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-08-28T02:22Z",
+      "source_file": "TSA_2007_28_0222.txt",
+      "similarity": 0.4397013187408447,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-10-23T20:40Z",
+      "source_file": "TSA_2014_23_2040.txt",
+      "similarity": 0.43633386492729187,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-05-14T11:38Z",
+      "source_file": "TSA_2012_14_1138_1.txt",
+      "similarity": 0.43343931436538696,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-08-22T11:07Z",
-      "source_file": "TSA_2014_22_1107.txt",
-      "similarity": 0.46633070707321167,
+      "datetime_utc": "2012-05-14T08:48Z",
+      "source_file": "TSA_2012_14_0848.txt",
+      "similarity": 0.43343931436538696,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-08-22T15:36Z",
-      "source_file": "TSA_2014_22_1536.txt",
-      "similarity": 0.46633070707321167,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-08-22T17:24Z",
-      "source_file": "TSA_2014_22_1724.txt",
-      "similarity": 0.46633070707321167,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-07-03T11:37Z",
-      "source_file": "TSA_2012_03_1137.txt",
-      "similarity": 0.46486884355545044,
+      "datetime_utc": "2010-07-16T16:01Z",
+      "source_file": "TSA_2010_16_1601.txt",
+      "similarity": 0.43322405219078064,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-03T08:28Z",
       "source_file": "TSA_2012_03_0828.txt",
-      "similarity": 0.46486884355545044,
+      "similarity": 0.4295156002044678,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-02-18T20:46Z",
-      "source_file": "TSA_2008_18_2046_1.txt",
-      "similarity": 0.461734414100647,
-      "label": "severe_hail",
+      "datetime_utc": "2012-07-03T11:37Z",
+      "source_file": "TSA_2012_03_1137.txt",
+      "similarity": 0.4295156002044678,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2011-08-04T17:26Z",
-      "source_file": "TSA_2011_04_1726.txt",
-      "similarity": 0.4610612988471985,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-08-04T08:35Z",
-      "source_file": "TSA_2011_04_0835.txt",
-      "similarity": 0.4610612988471985,
-      "label": "tornado",
+      "datetime_utc": "2007-07-12T20:25Z",
+      "source_file": "TSA_2007_12_2025.txt",
+      "similarity": 0.42828965187072754,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.4657829761505127,
-    "n_severe": 9,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.434814116358757,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202612181109-KTSA-FXUS64-AFDTSA",
-    "afd_time": "2026-12-18T11:09:00Z",
-    "updated": "2026-12-18T16:19:58.739053+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612181821-KTSA-FXUS64-AFDTSA",
+    "afd_time": "2026-12-18T18:21:00Z",
+    "updated": "2026-12-18T21:13:22.207073+00:00"
   }
 }
