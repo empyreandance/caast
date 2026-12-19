@@ -1,91 +1,91 @@
 {
   "office": "ICT",
-  "product_id": "202612191728-KICT-FXUS63-AFDICT",
-  "afd_time": "2026-12-19T17:28:00Z",
+  "product_id": "202612192049-KICT-FXUS63-AFDICT",
+  "afd_time": "2026-12-19T20:49:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T18:31:16.328344+00:00",
-  "query_preview": "..\nIssued at 336 AM CST Sat Dec 19 2026\n\nEarly this morning, upper air analysis shows northwesterly upper \nflow dominating the central plains as broad upper ridging builds in \nacross the western CONUS. At the surface, light surface winds are \ngradually becoming more southerly/southwesterly as the su",
+  "updated": "2026-12-19T22:16:44.514272+00:00",
+  "query_preview": "..\nIssued at 248 PM CST Sat Dec 19 2026\n\nAs of 1pm Saturday afternoon, a surface high pressure resides over \nthe Lower Mississippi River Valley with a surface low pressure in \nnortheast New Mexico/Texas Panhandle. This has lead to a northwest \nto southeast orientated pressure gradient across the Cen",
   "analogs": [
     {
       "datetime_utc": "2004-03-04T09:11Z",
       "source_file": "ICT_2004_04_0911.txt",
-      "similarity": 0.4476846158504486,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-07-21T19:11Z",
-      "source_file": "ICT_2017_21_1911.txt",
-      "similarity": 0.4291577935218811,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-07-21T23:26Z",
-      "source_file": "ICT_2017_21_2326.txt",
-      "similarity": 0.4291577935218811,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-07-22T03:23Z",
-      "source_file": "ICT_2017_22_0323.txt",
-      "similarity": 0.4291577935218811,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-08-11T20:11Z",
-      "source_file": "ICT_2005_11_2011.txt",
-      "similarity": 0.4277413785457611,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-08-12T01:49Z",
-      "source_file": "ICT_2005_12_0149.txt",
-      "similarity": 0.4277413785457611,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-02-12T20:37Z",
-      "source_file": "ICT_2004_12_2037.txt",
-      "similarity": 0.4242143929004669,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-10-09T18:31Z",
-      "source_file": "ICT_2005_09_1831.txt",
-      "similarity": 0.4195629358291626,
+      "similarity": 0.48184365034103394,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-08-29T21:14Z",
       "source_file": "ICT_2019_29_2114.txt",
-      "similarity": 0.41936343908309937,
+      "similarity": 0.4559133052825928,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2019-08-30T05:39Z",
       "source_file": "ICT_2019_30_0539.txt",
-      "similarity": 0.41936343908309937,
+      "similarity": 0.4559133052825928,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-08-29T23:33Z",
+      "source_file": "ICT_2019_29_2333.txt",
+      "similarity": 0.4559133052825928,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-08-05T07:22Z",
+      "source_file": "ICT_2023_05_0722.txt",
+      "similarity": 0.4557408392429352,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-08-05T17:57Z",
+      "source_file": "ICT_2023_05_1757.txt",
+      "similarity": 0.4557408392429352,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-08-05T11:47Z",
+      "source_file": "ICT_2023_05_1147.txt",
+      "similarity": 0.4557408392429352,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-08-12T01:49Z",
+      "source_file": "ICT_2005_12_0149.txt",
+      "similarity": 0.45561686158180237,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-08-11T20:11Z",
+      "source_file": "ICT_2005_11_2011.txt",
+      "similarity": 0.45561686158180237,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-06-05T04:39Z",
+      "source_file": "ICT_2019_05_0439.txt",
+      "similarity": 0.454096257686615,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4273144960403442,
-    "n_severe": 6,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.4582136064767838,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612191728-KICT-FXUS63-AFDICT",
-    "afd_time": "2026-12-19T17:28:00Z",
-    "updated": "2026-12-19T18:31:16.328344+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612192049-KICT-FXUS63-AFDICT",
+    "afd_time": "2026-12-19T20:49:00Z",
+    "updated": "2026-12-19T22:16:44.514272+00:00"
   }
 }
