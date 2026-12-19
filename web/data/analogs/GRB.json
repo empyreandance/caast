@@ -1,78 +1,78 @@
 {
   "office": "GRB",
-  "product_id": "202612182335-KGRB-FXUS63-AFDGRB",
-  "afd_time": "2026-12-18T23:35:00Z",
+  "product_id": "202612190549-KGRB-FXUS63-AFDGRB",
+  "afd_time": "2026-12-19T05:49:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T00:36:54.840828+00:00",
-  "query_preview": "..\nIssued at 1213 PM CST Fri Dec 18 2026\n\nWeekend Snow Potential: Zonal flow across the northern CONUS this\nweekend will bring a couple fast moving clippers across the \nregion leading to chances for mainly light snow. Fast nature of\nthe systems will limit overall snowfall to less than an inch.\nChanc",
+  "updated": "2026-12-19T06:21:22.911537+00:00",
+  "query_preview": "..\nIssued at 1148 PM CST Fri Dec 18 2026\n\nWeekend Snow Potential: Zonal flow across the northern CONUS this\nweekend will bring a couple fast moving clippers across the \nregion leading to chances for mainly light snow. The fast nature \nof the systems will limit overall snowfall to less than an inch. ",
   "analogs": [
-    {
-      "datetime_utc": "2017-04-16T23:22Z",
-      "source_file": "GRB_2017_16_2322.txt",
-      "similarity": 0.4797617793083191,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2017-04-16T19:41Z",
       "source_file": "GRB_2017_16_1941.txt",
-      "similarity": 0.4797617793083191,
+      "similarity": 0.46994537115097046,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-04-17T04:24Z",
       "source_file": "GRB_2017_17_0424.txt",
-      "similarity": 0.4797617793083191,
+      "similarity": 0.46994537115097046,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-03-05T18:30Z",
-      "source_file": "GRB_2004_05_1830.txt",
-      "similarity": 0.4561825394630432,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-08-08T20:33Z",
-      "source_file": "GRB_2004_08_2033.txt",
-      "similarity": 0.4561302065849304,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-06-13T04:00Z",
-      "source_file": "GRB_2020_13_0400.txt",
-      "similarity": 0.45573821663856506,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-06-12T23:30Z",
-      "source_file": "GRB_2020_12_2330.txt",
-      "similarity": 0.45573821663856506,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-06-12T19:33Z",
-      "source_file": "GRB_2020_12_1933.txt",
-      "similarity": 0.45573821663856506,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-06-12T19:38Z",
-      "source_file": "GRB_2020_12_1938.txt",
-      "similarity": 0.45573821663856506,
+      "datetime_utc": "2017-04-16T23:22Z",
+      "source_file": "GRB_2017_16_2322.txt",
+      "similarity": 0.46994537115097046,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-04-24T19:26Z",
       "source_file": "GRB_2004_24_1926.txt",
-      "similarity": 0.4516846835613251,
+      "similarity": 0.4508613348007202,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-06-13T04:00Z",
+      "source_file": "GRB_2020_13_0400.txt",
+      "similarity": 0.44896259903907776,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-06-12T23:30Z",
+      "source_file": "GRB_2020_12_2330.txt",
+      "similarity": 0.44896259903907776,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-06-12T19:38Z",
+      "source_file": "GRB_2020_12_1938.txt",
+      "similarity": 0.44896259903907776,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-06-12T19:33Z",
+      "source_file": "GRB_2020_12_1933.txt",
+      "similarity": 0.44896259903907776,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-08-08T20:33Z",
+      "source_file": "GRB_2004_08_2033.txt",
+      "similarity": 0.4482126533985138,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-??-21T07:56Z",
+      "source_file": "GRB_2007_21_0756.txt",
+      "similarity": 0.4450977146625519,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.46262356340885163,
+    "mean_similarity": 0.45498582124710085,
     "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612182335-KGRB-FXUS63-AFDGRB",
-    "afd_time": "2026-12-18T23:35:00Z",
-    "updated": "2026-12-19T00:36:54.840828+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612190549-KGRB-FXUS63-AFDGRB",
+    "afd_time": "2026-12-19T05:49:00Z",
+    "updated": "2026-12-19T06:21:22.911537+00:00"
   }
 }

@@ -1,91 +1,92 @@
 {
   "office": "LWX",
-  "product_id": "202612181956-KLWX-FXUS61-AFDLWX",
-  "afd_time": "2026-12-18T19:56:00Z",
+  "product_id": "202612190226-KLWX-FXUS61-AFDLWX",
+  "afd_time": "2026-12-19T02:26:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-18T21:13:22.207073+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...Allegheny Mountain snow showers taper off this\nevening while seasonable weather follows through the weekend.\n\nUpper level troughing extends from the Great Lakes to New\nEngland this afternoon. Moisture rotating around the base of \nthe trough is banked up against the western slopes ",
+  "updated": "2026-12-19T06:21:22.911537+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...Aside from a few snow showers or flurries\novernight, seasonable weather will follow through the weekend.\n\nA cut-off low pressure system to the northwest of Nashville, TN\nwill approach overnight and move overhead during the day\nSaturday. Dry weather is expected due to lack of moist",
   "analogs": [
-    {
-      "datetime_utc": "2014-01-16T09:00Z",
-      "source_file": "LWX_2014_16_0900_1.txt",
-      "similarity": 0.7196615934371948,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-01-16T15:03Z",
-      "source_file": "LWX_2014_16_1503.txt",
-      "similarity": 0.7196615934371948,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-04-16T01:47Z",
-      "source_file": "LWX_2007_16_0147.txt",
-      "similarity": 0.7112407684326172,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2005-09-28T19:05Z",
       "source_file": "LWX_2005_28_1905.txt",
-      "similarity": 0.701432466506958,
+      "similarity": 0.7968573570251465,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-06-17T18:20Z",
       "source_file": "LWX_2008_17_1820.txt",
-      "similarity": 0.6793186068534851,
+      "similarity": 0.7861497402191162,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-04-16T01:47Z",
+      "source_file": "LWX_2007_16_0147.txt",
+      "similarity": 0.7835109233856201,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-07-03T19:11Z",
+      "source_file": "LWX_2018_03_1911.txt",
+      "similarity": 0.7534726858139038,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-07-04T02:04Z",
       "source_file": "LWX_2018_04_0204.txt",
-      "similarity": 0.6717431545257568,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-07-03T19:11Z",
-      "source_file": "LWX_2018_03_1911.txt",
-      "similarity": 0.6717431545257568,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-04-17T15:40Z",
-      "source_file": "LWX_2006_17_1540.txt",
-      "similarity": 0.6172047853469849,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-04-17T07:26Z",
-      "source_file": "LWX_2006_17_0726.txt",
-      "similarity": 0.6172047853469849,
+      "similarity": 0.7534726858139038,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2013-10-23T08:04Z",
       "source_file": "LWX_2013_23_0804.txt",
-      "similarity": 0.6008273959159851,
+      "similarity": 0.7518573999404907,
       "label": "winter",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-01-16T09:00Z",
+      "source_file": "LWX_2014_16_0900_1.txt",
+      "similarity": 0.7492057085037231,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-01-16T15:03Z",
+      "source_file": "LWX_2014_16_1503.txt",
+      "similarity": 0.7492057085037231,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-04-17T15:40Z",
+      "source_file": "LWX_2006_17_1540.txt",
+      "similarity": 0.6809580326080322,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-04-17T07:26Z",
+      "source_file": "LWX_2006_17_0726.txt",
+      "similarity": 0.6809580326080322,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
+    "level": "LOW",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.6710038304328918,
+    "mean_similarity": 0.7485648274421692,
+    "base_rate": 0.5958263093646458,
+    "signal_value": 0.004173690635354221,
     "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.67 below confidence floor 0.7",
-    "product_id": "202612181956-KLWX-FXUS61-AFDLWX",
-    "afd_time": "2026-12-18T19:56:00Z",
-    "updated": "2026-12-18T21:13:22.207073+00:00"
+    "product_id": "202612190226-KLWX-FXUS61-AFDLWX",
+    "afd_time": "2026-12-19T02:26:00Z",
+    "updated": "2026-12-19T06:21:22.911537+00:00"
   }
 }

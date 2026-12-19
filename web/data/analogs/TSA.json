@@ -1,91 +1,91 @@
 {
   "office": "TSA",
-  "product_id": "202612182316-KTSA-FXUS64-AFDTSA",
-  "afd_time": "2026-12-18T23:16:00Z",
+  "product_id": "202612190505-KTSA-FXUS64-AFDTSA",
+  "afd_time": "2026-12-19T05:05:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-19T00:36:54.840828+00:00",
-  "query_preview": "..\n(Tomorrow through Friday)\nIssued at 1220 PM CST Fri Dec 18 2026\n\nA warming trend starts on Saturday and will continue into the\nfirst half of next week. Winds will also be on the rise as well as\nlee side low pressure strengthens on the High Plains ahead of the\nnext storm system. Winds likely peak ",
+  "updated": "2026-12-19T06:21:22.911537+00:00",
+  "query_preview": "..\n(Monday through Friday) \nIssued at 1105 PM CST Fri Dec 18 2026\n\nSunday into Monday a shortwave is progged to move eastward over\nTexas into Louisiana. Once this system gets east/southeast of the\nregion Sunday night, while at the same time the surface low out\nwest continues to develop, breezy south",
   "analogs": [
     {
       "datetime_utc": "2008-12-16T15:40Z",
       "source_file": "TSA_2008_16_1540.txt",
-      "similarity": 0.4449811577796936,
+      "similarity": 0.503079891204834,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-08-28T02:22Z",
-      "source_file": "TSA_2007_28_0222.txt",
-      "similarity": 0.4397014379501343,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-08-27T20:14Z",
-      "source_file": "TSA_2007_27_2014.txt",
-      "similarity": 0.4397014379501343,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-10-23T20:40Z",
-      "source_file": "TSA_2014_23_2040.txt",
-      "similarity": 0.43633395433425903,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-05-14T11:38Z",
-      "source_file": "TSA_2012_14_1138_1.txt",
-      "similarity": 0.43343934416770935,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-05-14T08:48Z",
-      "source_file": "TSA_2012_14_0848.txt",
-      "similarity": 0.43343934416770935,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-07-16T16:01Z",
-      "source_file": "TSA_2010_16_1601.txt",
-      "similarity": 0.433224081993103,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2012-07-03T08:28Z",
       "source_file": "TSA_2012_03_0828.txt",
-      "similarity": 0.42951565980911255,
+      "similarity": 0.49378201365470886,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-03T11:37Z",
       "source_file": "TSA_2012_03_1137.txt",
-      "similarity": 0.42951565980911255,
+      "similarity": 0.49378201365470886,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-07-12T20:25Z",
-      "source_file": "TSA_2007_12_2025.txt",
-      "similarity": 0.4282897114753723,
+      "datetime_utc": "2010-07-16T16:01Z",
+      "source_file": "TSA_2010_16_1601.txt",
+      "similarity": 0.4910685420036316,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-05-14T11:38Z",
+      "source_file": "TSA_2012_14_1138_1.txt",
+      "similarity": 0.48961639404296875,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-05-14T08:48Z",
+      "source_file": "TSA_2012_14_0848.txt",
+      "similarity": 0.48961639404296875,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-08-22T08:57Z",
+      "source_file": "TSA_2014_22_0857.txt",
+      "similarity": 0.48798924684524536,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-08-22T11:07Z",
+      "source_file": "TSA_2014_22_1107.txt",
+      "similarity": 0.48798924684524536,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-08-22T15:36Z",
+      "source_file": "TSA_2014_22_1536.txt",
+      "similarity": 0.48798924684524536,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-08-22T17:24Z",
+      "source_file": "TSA_2014_22_1724.txt",
+      "similarity": 0.48798924684524536,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.43481417894363406,
-    "n_severe": 6,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.49129022359848024,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612182316-KTSA-FXUS64-AFDTSA",
-    "afd_time": "2026-12-18T23:16:00Z",
-    "updated": "2026-12-19T00:36:54.840828+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612190505-KTSA-FXUS64-AFDTSA",
+    "afd_time": "2026-12-19T05:05:00Z",
+    "updated": "2026-12-19T06:21:22.911537+00:00"
   }
 }

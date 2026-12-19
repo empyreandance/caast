@@ -1,91 +1,91 @@
 {
   "office": "EPZ",
-  "product_id": "202612182300-KEPZ-FXUS64-AFDEPZ",
-  "afd_time": "2026-12-18T23:00:00Z",
+  "product_id": "202612190519-KEPZ-FXUS64-AFDEPZ",
+  "afd_time": "2026-12-19T05:19:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T00:36:54.840828+00:00",
-  "query_preview": "..\nIssued at 1100 AM MST Fri Dec 18 2026\n\nQuiet weather in the short term with dry conditions and sunny \nskies. A weak, stalling cold front out of the Southern High Plains\nhas reached the Rio Grande Valley this morning. Negligible \nchanges to temperatures today, though a bit cooler across Far West\nT",
+  "updated": "2026-12-19T06:21:22.911537+00:00",
+  "query_preview": "..\nIssued at 830 PM MST Fri Dec 18 2026\n\nPleasant weather this weekend with a ridging pattern overhead that\nwill keep El Paso and the surrounding areas dry. Temperatures will\nreach the lower 60s by Sunday as winds remain generally variable\nfor both Saturday and Sunday, belying the drastic change hea",
   "analogs": [
-    {
-      "datetime_utc": "2004-12-17T10:17Z",
-      "source_file": "EPZ_2004_17_1017.txt",
-      "similarity": 0.4644261598587036,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2007-05-13T21:28Z",
       "source_file": "EPZ_2007_13_2128.txt",
-      "similarity": 0.46412667632102966,
+      "similarity": 0.5140026807785034,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-09-24T10:43Z",
-      "source_file": "EPZ_2012_24_1043.txt",
-      "similarity": 0.42998772859573364,
+      "datetime_utc": "2004-12-17T10:17Z",
+      "source_file": "EPZ_2004_17_1017.txt",
+      "similarity": 0.4991537630558014,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2021-08-13T05:41Z",
-      "source_file": "EPZ_2021_13_0541_1.txt",
-      "similarity": 0.42832279205322266,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2023-01-01T00:12Z",
+      "source_file": "EPZ_2023_01_0012.txt",
+      "similarity": 0.4865509271621704,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2021-08-12T23:47Z",
-      "source_file": "EPZ_2021_12_2347.txt",
-      "similarity": 0.42832279205322266,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2023-01-31T22:18Z",
+      "source_file": "EPZ_2023_31_2218.txt",
+      "similarity": 0.4865509271621704,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2021-08-12T19:46Z",
-      "source_file": "EPZ_2021_12_1946.txt",
-      "similarity": 0.42832279205322266,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2023-01-01T05:54Z",
+      "source_file": "EPZ_2023_01_0554.txt",
+      "similarity": 0.4865509271621704,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-11-13T21:22Z",
+      "source_file": "EPZ_2005_13_2122.txt",
+      "similarity": 0.4797176122665405,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2011-12-29T20:31Z",
       "source_file": "EPZ_2011_29_2031.txt",
-      "similarity": 0.4280877709388733,
+      "similarity": 0.47971677780151367,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-07-15T21:18Z",
-      "source_file": "EPZ_2020_15_2118.txt",
-      "similarity": 0.4238796830177307,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-07-15T23:25Z",
-      "source_file": "EPZ_2020_15_2325.txt",
-      "similarity": 0.4238796830177307,
-      "label": "flood",
+      "datetime_utc": "2012-09-24T10:43Z",
+      "source_file": "EPZ_2012_24_1043.txt",
+      "similarity": 0.4786282777786255,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-01-02T20:54Z",
       "source_file": "EPZ_2006_02_2054.txt",
-      "similarity": 0.4235326051712036,
+      "similarity": 0.4771512746810913,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-01-22T10:38Z",
+      "source_file": "EPZ_2006_22_1038.txt",
+      "similarity": 0.4747542440891266,
+      "label": "severe_hail",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.43428886830806734,
-    "n_severe": 4,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.4862777411937714,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612182300-KEPZ-FXUS64-AFDEPZ",
-    "afd_time": "2026-12-18T23:00:00Z",
-    "updated": "2026-12-19T00:36:54.840828+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612190519-KEPZ-FXUS64-AFDEPZ",
+    "afd_time": "2026-12-19T05:19:00Z",
+    "updated": "2026-12-19T06:21:22.911537+00:00"
   }
 }
