@@ -1,91 +1,91 @@
 {
   "office": "EAX",
-  "product_id": "202612190437-KEAX-FXUS63-AFDEAX",
-  "afd_time": "2026-12-19T04:37:00Z",
+  "product_id": "202612191046-KEAX-FXUS63-AFDEAX",
+  "afd_time": "2026-12-19T10:46:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T06:21:22.911537+00:00",
-  "query_preview": "..\nIssued at 213 PM CST Fri Dec 18 2026\n\nCurrent H5 analysis shows an upper low spinning over the\nnorthern Ozarks of Missouri this afternoon, with attendant\ntroughing digging into the lower Mississippi Valley. The cloud\ndeck associated with the upper low is starting to push eastward,\nwith skies clea",
+  "updated": "2026-12-19T13:19:46.834121+00:00",
+  "query_preview": "..\nIssued at 244 AM CST Sat Dec 19 2026\n\nWater vapor imagery this morning shows a few mid to high level \nclouds moving through as quasi-zonal northwest flow aloft settles \ninto the upper Midwest. At the surface, high pressure over the \nsoutheast CONUS will keep us dry and unseasonably warm today, wi",
   "analogs": [
     {
-      "datetime_utc": "2014-03-30T09:03Z",
-      "source_file": "EAX_2014_30_0903.txt",
-      "similarity": 0.4360009729862213,
-      "label": "tornado",
+      "datetime_utc": "2016-03-29T10:59Z",
+      "source_file": "EAX_2016_29_1059.txt",
+      "similarity": 0.44183170795440674,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-03-29T09:00Z",
+      "source_file": "EAX_2016_29_0900_2.txt",
+      "similarity": 0.44183170795440674,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-03-29T18:05Z",
+      "source_file": "EAX_2016_29_1805.txt",
+      "similarity": 0.44183170795440674,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-03-30T17:40Z",
       "source_file": "EAX_2014_30_1740_1.txt",
-      "similarity": 0.4360009729862213,
+      "similarity": 0.4380713999271393,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-03-30T10:54Z",
       "source_file": "EAX_2014_30_1054.txt",
-      "similarity": 0.4360009729862213,
+      "similarity": 0.4380713999271393,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2022-08-05T11:08Z",
-      "source_file": "EAX_2022_05_1108.txt",
-      "similarity": 0.42981773614883423,
-      "label": "severe_wind",
+      "datetime_utc": "2014-03-30T09:03Z",
+      "source_file": "EAX_2014_30_0903.txt",
+      "similarity": 0.4380713999271393,
+      "label": "tornado",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-12-04T23:27Z",
+      "source_file": "EAX_2023_04_2327.txt",
+      "similarity": 0.43666818737983704,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2023-12-04T21:59Z",
+      "source_file": "EAX_2023_04_2159.txt",
+      "similarity": 0.43666818737983704,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2023-12-05T05:50Z",
+      "source_file": "EAX_2023_05_0550.txt",
+      "similarity": 0.43666818737983704,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2022-08-05T17:25Z",
       "source_file": "EAX_2022_05_1725.txt",
-      "similarity": 0.42981773614883423,
+      "similarity": 0.4352318048477173,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2022-08-05T08:04Z",
-      "source_file": "EAX_2022_05_0804.txt",
-      "similarity": 0.42981773614883423,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-08-03T17:37Z",
-      "source_file": "EAX_2014_03_1737.txt",
-      "similarity": 0.4286515712738037,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-08-03T20:44Z",
-      "source_file": "EAX_2014_03_2044.txt",
-      "similarity": 0.4286515712738037,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2016-02-09T23:23Z",
-      "source_file": "EAX_2016_09_2323_1.txt",
-      "similarity": 0.4275933802127838,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-02-10T05:45Z",
-      "source_file": "EAX_2016_10_0545.txt",
-      "similarity": 0.4275933802127838,
-      "label": "winter",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.43099460303783416,
-    "n_severe": 8,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4384945690631866,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612190437-KEAX-FXUS63-AFDEAX",
-    "afd_time": "2026-12-19T04:37:00Z",
-    "updated": "2026-12-19T06:21:22.911537+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612191046-KEAX-FXUS63-AFDEAX",
+    "afd_time": "2026-12-19T10:46:00Z",
+    "updated": "2026-12-19T13:19:46.834121+00:00"
   }
 }

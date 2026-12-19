@@ -1,91 +1,92 @@
 {
   "office": "APX",
-  "product_id": "202612190452-KAPX-FXUS63-AFDAPX",
-  "afd_time": "2026-12-19T04:52:00Z",
+  "product_id": "202612191108-KAPX-FXUS63-AFDAPX",
+  "afd_time": "2026-12-19T11:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T06:21:22.911537+00:00",
-  "query_preview": "..\nIssued at 1228 PM EST Fri Dec 18 2026\n\nCurrent radar and geocolor satellite depict lake effect snow \nshowers continuing over Lk Superior, Lk MI, and Lk Huron today. \nA 1010mb surface trough centered over eastern Ontario is \ncontinuing to enforce NNW/NW flow over northern lower and \neastern upper ",
+  "updated": "2026-12-19T13:19:46.834121+00:00",
+  "query_preview": "..\nIssued at 229 AM EST Sat Dec 19 2026\n\nPattern Synopsis: Split flow 500mb pattern remains placed over North \nAmerica this morning with northern stream flow stretched across the \nnorthern half of the U.S. Embedded height disturbances pivoting \nacross the Great Lakes Region will continue rounds of a",
   "analogs": [
     {
-      "datetime_utc": "2008-12-22T15:33Z",
-      "source_file": "APX_2008_22_1533.txt",
-      "similarity": 0.5721904039382935,
-      "label": "flood",
+      "datetime_utc": "2005-04-26T15:00Z",
+      "source_file": "APX_2005_26_1500.txt",
+      "similarity": 0.7502272129058838,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2008-12-22T17:26Z",
-      "source_file": "APX_2008_22_1726.txt",
-      "similarity": 0.5721904039382935,
-      "label": "flood",
+      "datetime_utc": "2005-04-26T09:51Z",
+      "source_file": "APX_2005_26_0951.txt",
+      "similarity": 0.7502272129058838,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2008-12-22T11:25Z",
-      "source_file": "APX_2008_22_1125.txt",
-      "similarity": 0.5721904039382935,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-12-22T09:06Z",
-      "source_file": "APX_2008_22_0906.txt",
-      "similarity": 0.5721904039382935,
-      "label": "flood",
+      "datetime_utc": "2005-04-26T07:46Z",
+      "source_file": "APX_2005_26_0746.txt",
+      "similarity": 0.7501020431518555,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2008-08-21T17:22Z",
       "source_file": "APX_2008_21_1722.txt",
-      "similarity": 0.5643385648727417,
+      "similarity": 0.7466069459915161,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-08-21T11:25Z",
       "source_file": "APX_2008_21_1125.txt",
-      "similarity": 0.5643385648727417,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-08-21T08:01Z",
-      "source_file": "APX_2008_21_0801.txt",
-      "similarity": 0.5643385648727417,
+      "similarity": 0.7466069459915161,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-08-21T14:24Z",
       "source_file": "APX_2008_21_1424.txt",
-      "similarity": 0.5643385648727417,
+      "similarity": 0.7466069459915161,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2011-12-19T20:59Z",
-      "source_file": "APX_2011_19_2059.txt",
-      "similarity": 0.5638765096664429,
-      "label": "winter",
+      "datetime_utc": "2008-08-21T08:01Z",
+      "source_file": "APX_2008_21_0801.txt",
+      "similarity": 0.7466069459915161,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-08-23T08:33Z",
+      "source_file": "APX_2007_23_0833.txt",
+      "similarity": 0.7457613945007324,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-12-22T15:33Z",
+      "source_file": "APX_2008_22_1533.txt",
+      "similarity": 0.740008533000946,
+      "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-12-19T23:08Z",
-      "source_file": "APX_2011_19_2308.txt",
-      "similarity": 0.5638765096664429,
-      "label": "winter",
+      "datetime_utc": "2008-12-22T09:06Z",
+      "source_file": "APX_2008_22_0906.txt",
+      "similarity": 0.740008533000946,
+      "label": "flood",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.5673868894577027,
-    "n_severe": 4,
+    "level": "LOW",
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.7462762713432312,
+    "base_rate": 0.40786493413601954,
+    "signal_value": 0.09213506586398046,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.57 below confidence floor 0.7",
-    "product_id": "202612190452-KAPX-FXUS63-AFDAPX",
-    "afd_time": "2026-12-19T04:52:00Z",
-    "updated": "2026-12-19T06:21:22.911537+00:00"
+    "product_id": "202612191108-KAPX-FXUS63-AFDAPX",
+    "afd_time": "2026-12-19T11:08:00Z",
+    "updated": "2026-12-19T13:19:46.834121+00:00"
   }
 }
