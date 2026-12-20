@@ -1,91 +1,91 @@
 {
   "office": "MFR",
-  "product_id": "202612200615-KMFR-FXUS66-AFDMFR",
-  "afd_time": "2026-12-20T06:15:00Z",
+  "product_id": "202612201808-KMFR-FXUS66-AFDMFR",
+  "afd_time": "2026-12-20T18:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T06:29:40.408177+00:00",
-  "query_preview": "..A quasi-stationary front and associated moist\nplume (AR) has set up near and to our north this morning. Ripples\nof low pressure will continue to propagate along the AR and \nmaintain a high probability of rain through tonight along the \ncoast and for areas near and north of the Rogue-Umpqua Divide,",
+  "updated": "2026-12-20T18:32:33.688942+00:00",
+  "query_preview": "..Satellite imagery is showing a rapidly deepening\nstorm offshore around 41N and 131W early this morning with 09Z \nsurface analysis indicating the pressure down to around or just \nbelow 1000mb. This low pressure system will continue to move ENE \ninside 130W and continue to deepen prior to moving ons",
   "analogs": [
     {
       "datetime_utc": "2005-04-13T21:36Z",
       "source_file": "MFR_2005_13_2136.txt",
-      "similarity": 0.4630427956581116,
+      "similarity": 0.4473619759082794,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-08-15T03:40Z",
       "source_file": "MFR_2011_15_0340.txt",
-      "similarity": 0.45860081911087036,
+      "similarity": 0.4397563338279724,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-07-30T03:51Z",
+      "source_file": "MFR_2005_30_0351.txt",
+      "similarity": 0.4397478699684143,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-07-29T21:29Z",
+      "source_file": "MFR_2005_29_2129.txt",
+      "similarity": 0.4397478699684143,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-06-19T15:36Z",
       "source_file": "MFR_2007_19_1536_1.txt",
-      "similarity": 0.4584197998046875,
+      "similarity": 0.43387269973754883,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-06-19T09:34Z",
       "source_file": "MFR_2007_19_0934.txt",
-      "similarity": 0.4584197998046875,
+      "similarity": 0.43387269973754883,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-11-13T10:51Z",
-      "source_file": "MFR_2005_13_1051.txt",
-      "similarity": 0.458250492811203,
+      "datetime_utc": "2005-05-16T10:23Z",
+      "source_file": "MFR_2005_16_1023.txt",
+      "similarity": 0.42990314960479736,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-07-29T21:29Z",
-      "source_file": "MFR_2005_29_2129.txt",
-      "similarity": 0.45110201835632324,
-      "label": "severe_hail",
+      "datetime_utc": "2006-08-01T04:07Z",
+      "source_file": "MFR_2006_01_0407.txt",
+      "similarity": 0.42870211601257324,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-07-30T03:51Z",
-      "source_file": "MFR_2005_30_0351.txt",
-      "similarity": 0.45110201835632324,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-01-10T04:47Z",
-      "source_file": "MFR_2004_10_0447_1.txt",
-      "similarity": 0.45095953345298767,
+      "datetime_utc": "2009-10-27T03:53Z",
+      "source_file": "MFR_2009_27_0353.txt",
+      "similarity": 0.42581892013549805,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2009-10-27T03:53Z",
       "source_file": "MFR_2009_27_0353_1.txt",
-      "similarity": 0.4454728662967682,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-10-27T03:53Z",
-      "source_file": "MFR_2009_27_0353.txt",
-      "similarity": 0.4454728662967682,
+      "similarity": 0.42581892013549805,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.45408430099487307,
-    "n_severe": 3,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.43446025550365447,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200615-KMFR-FXUS66-AFDMFR",
-    "afd_time": "2026-12-20T06:15:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612201808-KMFR-FXUS66-AFDMFR",
+    "afd_time": "2026-12-20T18:08:00Z",
+    "updated": "2026-12-20T18:32:33.688942+00:00"
   }
 }

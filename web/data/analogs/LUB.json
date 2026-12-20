@@ -1,91 +1,91 @@
 {
   "office": "LUB",
-  "product_id": "202612201106-KLUB-FXUS64-AFDLUB",
-  "afd_time": "2026-12-20T11:06:00Z",
+  "product_id": "202612201803-KLUB-FXUS64-AFDLUB",
+  "afd_time": "2026-12-20T18:03:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-20T13:29:09.769166+00:00",
-  "query_preview": "..\n(Monday through Saturday)\nIssued at 1000 PM CST Sat Dec 19 2026\n\nWinds of change start off the work week and by Tuesday these winds \nwill likely turn our skies a shade of brown. This is all courtesy of \na Pacific low and its parent longwave trough overspreading the \nwestern CONUS on Monday, befor",
+  "updated": "2026-12-20T18:32:33.688942+00:00",
+  "query_preview": "..\n(Monday night through next Saturday)\nIssued at 1159 AM CST Sun Dec 20 2026\n\nOn Tuesday, models remain in good agreement that an expansive \nlongwave mid/upper level trough will transit eastward over the \nRockies complete with a closed low over southern SK and an embedded \nshortwave disturbance ove",
   "analogs": [
     {
-      "datetime_utc": "2024-04-23T23:22Z",
-      "source_file": "LUB_2024_23_2322_1.txt",
-      "similarity": 0.46301665902137756,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-12-10T20:42Z",
-      "source_file": "LUB_2018_10_2042.txt",
-      "similarity": 0.4601079225540161,
+      "datetime_utc": "2008-06-23T20:39Z",
+      "source_file": "LUB_2008_23_2039.txt",
+      "similarity": 0.479794442653656,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-07-30T07:59Z",
-      "source_file": "LUB_2004_30_0759.txt",
-      "similarity": 0.45884692668914795,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-04-15T11:23Z",
-      "source_file": "LUB_2010_15_1123.txt",
-      "similarity": 0.4557192921638489,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-04-15T09:17Z",
-      "source_file": "LUB_2010_15_0917_1.txt",
-      "similarity": 0.4557192921638489,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-04-05T21:00Z",
-      "source_file": "LUB_2007_05_2100_1.txt",
-      "similarity": 0.4542067050933838,
-      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2020-09-10T05:49Z",
       "source_file": "LUB_2020_10_0549.txt",
-      "similarity": 0.45379745960235596,
+      "similarity": 0.4759349822998047,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2020-09-10T00:18Z",
       "source_file": "LUB_2020_10_0018.txt",
-      "similarity": 0.45379745960235596,
+      "similarity": 0.4759349822998047,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2020-09-09T19:43Z",
       "source_file": "LUB_2020_09_1943.txt",
-      "similarity": 0.45379745960235596,
+      "similarity": 0.4759349822998047,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-03-04T09:03Z",
-      "source_file": "LUB_2016_04_0903.txt",
-      "similarity": 0.4526985287666321,
+      "datetime_utc": "2007-04-05T21:00Z",
+      "source_file": "LUB_2007_05_2100_1.txt",
+      "similarity": 0.4743499755859375,
       "label": "severe_hail",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-12-10T20:42Z",
+      "source_file": "LUB_2018_10_2042.txt",
+      "similarity": 0.4734116196632385,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-07-19T09:20Z",
+      "source_file": "LUB_2016_19_0920.txt",
+      "similarity": 0.4728865921497345,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-07-19T11:03Z",
+      "source_file": "LUB_2016_19_1103.txt",
+      "similarity": 0.4728865921497345,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-07-19T17:44Z",
+      "source_file": "LUB_2016_19_1744.txt",
+      "similarity": 0.4728865921497345,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-07-30T07:59Z",
+      "source_file": "LUB_2004_30_0759.txt",
+      "similarity": 0.47246602177619934,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4561707705259323,
-    "n_severe": 6,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4746486783027649,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612201106-KLUB-FXUS64-AFDLUB",
-    "afd_time": "2026-12-20T11:06:00Z",
-    "updated": "2026-12-20T13:29:09.769166+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612201803-KLUB-FXUS64-AFDLUB",
+    "afd_time": "2026-12-20T18:03:00Z",
+    "updated": "2026-12-20T18:32:33.688942+00:00"
   }
 }
