@@ -14,38 +14,38 @@
   "APX": {
     "level": "LOW",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.7111627697944641,
+    "mean_similarity": 0.7306415200233459,
     "base_rate": 0.40786493413601954,
     "signal_value": 0.19213506586398044,
     "n_severe": 6,
     "n_total": 10,
-    "product_id": "202612200448-KAPX-FXUS63-AFDAPX",
-    "afd_time": "2026-12-20T04:48:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201053-KAPX-FXUS63-AFDAPX",
+    "afd_time": "2026-12-20T10:53:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BIS": {
-    "level": "QUIET",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.7626461207866668,
+    "level": "LOW",
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.7748489916324616,
     "base_rate": 0.4123534834716186,
-    "signal_value": -0.3123534834716186,
-    "n_severe": 1,
+    "signal_value": -0.11235348347161861,
+    "n_severe": 3,
     "n_total": 10,
-    "product_id": "202612200322-KBIS-FXUS63-AFDBIS",
-    "afd_time": "2026-12-20T03:22:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201159-KBIS-FXUS63-AFDBIS",
+    "afd_time": "2026-12-20T11:59:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CHS": {
-    "level": "LOW",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.9883257985115051,
+    "level": "HIGH",
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.9880997538566589,
     "base_rate": 0.6591567279490003,
-    "signal_value": -0.05915672794900029,
-    "n_severe": 6,
+    "signal_value": 0.34084327205099973,
+    "n_severe": 10,
     "n_total": 10,
-    "product_id": "202612200000-KCHS-FXUS62-AFDCHS",
-    "afd_time": "2026-12-20T00:00:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "product_id": "202612201118-KCHS-FXUS62-AFDCHS",
+    "afd_time": "2026-12-20T11:18:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CTP": {
     "level": "LOW",
@@ -61,15 +61,15 @@
   },
   "CYS": {
     "level": "LOW",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.8787835121154786,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.8652287364006043,
     "base_rate": 0.5068515384080318,
-    "signal_value": -0.10685153840803174,
-    "n_severe": 4,
+    "signal_value": -0.20685153840803178,
+    "n_severe": 3,
     "n_total": 10,
-    "product_id": "202612200520-KCYS-FXUS65-AFDCYS",
-    "afd_time": "2026-12-20T05:20:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201145-KCYS-FXUS65-AFDCYS",
+    "afd_time": "2026-12-20T11:45:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "DVN": {
     "level": "LOW",
@@ -79,43 +79,44 @@
     "signal_value": 0.21081937528293349,
     "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612200608-KDVN-FXUS63-AFDDVN",
-    "afd_time": "2026-12-20T06:08:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201136-KDVN-FXUS63-AFDDVN",
+    "afd_time": "2026-12-20T11:36:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "FFC": {
     "level": "MODERATE",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.8312456488609314,
+    "mean_similarity": 0.9220378041267395,
     "base_rate": 0.7014557769274751,
     "signal_value": 0.19854422307252495,
     "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612200533-KFFC-FXUS62-AFDFFC",
-    "afd_time": "2026-12-20T05:33:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201129-KFFC-FXUS62-AFDFFC",
+    "afd_time": "2026-12-20T11:29:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GSP": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 1.0,
-    "mean_similarity": 0.6257381558418273,
-    "n_severe": 10,
+    "level": "LOW",
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.7499380230903625,
+    "base_rate": 0.6472505215709565,
+    "signal_value": 0.2527494784290435,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
-    "product_id": "202612200601-KGSP-FXUS62-AFDGSP",
-    "afd_time": "2026-12-20T06:01:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201054-KGSP-FXUS62-AFDGSP",
+    "afd_time": "2026-12-20T10:54:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GYX": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.1,
-    "mean_similarity": 0.590114563703537,
+    "mean_similarity": 0.6314853429794312,
     "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.59 below confidence floor 0.7",
-    "product_id": "202612192348-KGYX-FXUS61-AFDGYX",
-    "afd_time": "2026-12-19T23:48:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
+    "product_id": "202612201137-KGYX-FXUS61-AFDGYX",
+    "afd_time": "2026-12-20T11:37:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "HFO": {
     "level": "INSUFFICIENT_MATCH",
@@ -136,9 +137,9 @@
     "signal_value": -0.2639344262295082,
     "n_severe": 3,
     "n_total": 10,
-    "product_id": "202612200539-KHGX-FXUS64-AFDHGX",
-    "afd_time": "2026-12-20T05:39:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201108-KHGX-FXUS64-AFDHGX",
+    "afd_time": "2026-12-20T11:08:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "ILM": {
     "level": "LOW",
@@ -153,16 +154,16 @@
     "updated": "2026-12-20T06:29:40.408177+00:00"
   },
   "JAN": {
-    "level": "LOW",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.8992795884609223,
+    "level": "MODERATE",
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.9463973760604858,
     "base_rate": 0.7026448991231197,
-    "signal_value": 0.09735510087688037,
-    "n_severe": 8,
+    "signal_value": 0.19735510087688035,
+    "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612200524-KJAN-FXUS64-AFDJAN",
-    "afd_time": "2026-12-20T05:24:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201116-KJAN-FXUS64-AFDJAN",
+    "afd_time": "2026-12-20T11:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "JAX": {
     "level": "LOW",
@@ -184,9 +185,9 @@
     "signal_value": -0.22970147645220385,
     "n_severe": 4,
     "n_total": 10,
-    "product_id": "202612200533-KLIX-FXUS64-AFDLIX",
-    "afd_time": "2026-12-20T05:33:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201022-KLIX-FXUS64-AFDLIX-AAA",
+    "afd_time": "2026-12-20T10:22:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LWX": {
     "level": "MODERATE",
@@ -208,9 +209,9 @@
     "signal_value": 0.2793138808613779,
     "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612200604-KMHX-FXUS62-AFDMHX",
-    "afd_time": "2026-12-20T06:04:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201114-KMHX-FXUS62-AFDMHX",
+    "afd_time": "2026-12-20T11:14:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MKX": {
     "level": "QUIET",
@@ -227,14 +228,14 @@
   "MPX": {
     "level": "LOW",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.8038084745407105,
+    "mean_similarity": 0.7522472441196442,
     "base_rate": 0.5050053904204528,
     "signal_value": 0.39499460957954724,
     "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612200537-KMPX-FXUS63-AFDMPX",
-    "afd_time": "2026-12-20T05:37:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201116-KMPX-FXUS63-AFDMPX",
+    "afd_time": "2026-12-20T11:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "OHX": {
     "level": "LOW",
@@ -244,55 +245,56 @@
     "signal_value": -0.032602928171366785,
     "n_severe": 6,
     "n_total": 10,
-    "product_id": "202612200446-KOHX-FXUS64-AFDOHX",
-    "afd_time": "2026-12-20T04:46:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201039-KOHX-FXUS64-AFDOHX",
+    "afd_time": "2026-12-20T10:39:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PHI": {
-    "level": "INSUFFICIENT_MATCH",
+    "level": "LOW",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.6278915107250214,
+    "mean_similarity": 0.7051611542701721,
+    "base_rate": 0.5448406070728342,
+    "signal_value": 0.15515939292716574,
     "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
-    "product_id": "202612200509-KPHI-FXUS61-AFDPHI",
-    "afd_time": "2026-12-20T05:09:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612200716-KPHI-FXUS61-AFDPHI",
+    "afd_time": "2026-12-20T07:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "RAH": {
     "level": "QUIET",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.8082230091094971,
+    "mean_similarity": 0.833526486158371,
     "base_rate": 0.6150294094163362,
     "signal_value": -0.4150294094163362,
     "n_severe": 2,
     "n_total": 10,
-    "product_id": "202612192203-KRAH-FXUS62-AFDRAH",
-    "afd_time": "2026-12-19T22:03:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "product_id": "202612201151-KRAH-FXUS62-AFDRAH",
+    "afd_time": "2026-12-20T11:51:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "SGX": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.6911657750606537,
-    "n_severe": 3,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.6370009839534759,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.69 below confidence floor 0.7",
-    "product_id": "202612200006-KSGX-FXUS66-AFDSGX",
-    "afd_time": "2026-12-20T00:06:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.64 below confidence floor 0.7",
+    "product_id": "202612201033-KSGX-FXUS66-AFDSGX",
+    "afd_time": "2026-12-20T10:33:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "TAE": {
     "level": "LOW",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.9116376638412476,
+    "mean_similarity": 0.9113575577735901,
     "base_rate": 0.6643054388281907,
     "signal_value": 0.13569456117180934,
     "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612191726-KTAE-FXUS62-AFDTAE",
-    "afd_time": "2026-12-19T17:26:00Z",
-    "updated": "2026-12-19T18:31:16.328344+00:00"
+    "product_id": "202612201047-KTAE-FXUS62-AFDTAE",
+    "afd_time": "2026-12-20T10:47:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "TBW": {
     "level": "MODERATE",
@@ -302,9 +304,9 @@
     "signal_value": 0.17270613634476462,
     "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612200549-KTBW-FXUS62-AFDTBW",
-    "afd_time": "2026-12-20T05:49:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201223-KTBW-FXUS62-AFDTBW",
+    "afd_time": "2026-12-20T12:23:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "UNR": {
     "level": "LOW",
@@ -321,24 +323,24 @@
   "BOX": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.0,
-    "mean_similarity": 0.37564290761947633,
+    "mean_similarity": 0.3884721487760544,
     "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612200528-KBOX-FXUS61-AFDBOX",
-    "afd_time": "2026-12-20T05:28:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612201057-KBOX-FXUS61-AFDBOX",
+    "afd_time": "2026-12-20T10:57:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LBF": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.5009558409452438,
-    "n_severe": 5,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.5210303425788879,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612200520-KLBF-FXUS63-AFDLBF",
-    "afd_time": "2026-12-20T05:20:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
+    "product_id": "202612201126-KLBF-FXUS63-AFDLBF",
+    "afd_time": "2026-12-20T11:26:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GJT": {
     "level": "INSUFFICIENT_MATCH",
@@ -347,20 +349,20 @@
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612200609-KGJT-FXUS65-AFDGJT",
-    "afd_time": "2026-12-20T06:09:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201126-KGJT-FXUS65-AFDGJT",
+    "afd_time": "2026-12-20T11:26:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "JKL": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.45392151474952697,
-    "n_severe": 6,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.4008523911237717,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200550-KJKL-FXUS63-AFDJKL-AAA",
-    "afd_time": "2026-12-20T05:50:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612201140-KJKL-FXUS63-AFDJKL-AAA",
+    "afd_time": "2026-12-20T11:40:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LSX": {
     "level": "INSUFFICIENT_MATCH",
@@ -380,64 +382,64 @@
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200436-KAMA-FXUS64-AFDAMA",
-    "afd_time": "2026-12-20T04:36:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201116-KAMA-FXUS64-AFDAMA",
+    "afd_time": "2026-12-20T11:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BGM": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.4141007661819458,
-    "n_severe": 7,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.4174517273902893,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612200552-KBGM-FXUS61-AFDBGM",
-    "afd_time": "2026-12-20T05:52:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612201147-KBGM-FXUS61-AFDBGM",
+    "afd_time": "2026-12-20T11:47:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LOT": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.7,
-    "mean_similarity": 0.3054028034210205,
+    "mean_similarity": 0.39822493493556976,
     "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.31 below confidence floor 0.7",
-    "product_id": "202612200451-KLOT-FXUS63-AFDLOT",
-    "afd_time": "2026-12-20T04:51:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612201141-KLOT-FXUS63-AFDLOT",
+    "afd_time": "2026-12-20T11:41:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "ABQ": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.3992371499538422,
-    "n_severe": 2,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4022096335887909,
+    "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200518-KABQ-FXUS65-AFDABQ-AAB",
-    "afd_time": "2026-12-20T05:18:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201146-KABQ-FXUS65-AFDABQ-AAA",
+    "afd_time": "2026-12-20T11:46:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "ABR": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.3952329009771347,
+    "mean_similarity": 0.3996360272169113,
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200534-KABR-FXUS63-AFDABR-AAC",
-    "afd_time": "2026-12-20T05:34:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201124-KABR-FXUS63-AFDABR-AAA",
+    "afd_time": "2026-12-20T11:24:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "AJK": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.1,
-    "mean_similarity": 0.4419488251209259,
+    "mean_similarity": 0.4585734635591507,
     "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612200046-PAJK-FXAK67-AFDAJK",
-    "afd_time": "2026-12-20T00:46:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612200707-PAJK-FXAK67-AFDAJK",
+    "afd_time": "2026-12-20T07:07:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "AKQ": {
     "level": "INSUFFICIENT_MATCH",
@@ -457,9 +459,9 @@
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612200551-KALY-FXUS61-AFDALY",
-    "afd_time": "2026-12-20T05:51:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201120-KALY-FXUS61-AFDALY",
+    "afd_time": "2026-12-20T11:20:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "ARX": {
     "level": "INSUFFICIENT_MATCH",
@@ -468,9 +470,9 @@
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200606-KARX-FXUS63-AFDARX",
-    "afd_time": "2026-12-20T06:06:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201124-KARX-FXUS63-AFDARX",
+    "afd_time": "2026-12-20T11:24:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BMX": {
     "level": "INSUFFICIENT_MATCH",
@@ -479,31 +481,31 @@
     "n_severe": 5,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612200524-KBMX-FXUS64-AFDBMX",
-    "afd_time": "2026-12-20T05:24:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201120-KBMX-FXUS64-AFDBMX",
+    "afd_time": "2026-12-20T11:20:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BOI": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.35019138753414153,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.3379035830497742,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
-    "product_id": "202612200557-KBOI-FXUS65-AFDBOI",
-    "afd_time": "2026-12-20T05:57:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.34 below confidence floor 0.7",
+    "product_id": "202612201200-KBOI-FXUS65-AFDBOI",
+    "afd_time": "2026-12-20T12:00:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BOU": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.423807168006897,
-    "n_severe": 5,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.44590219259262087,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612200516-KBOU-FXUS65-AFDBOU",
-    "afd_time": "2026-12-20T05:16:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612201117-KBOU-FXUS65-AFDBOU",
+    "afd_time": "2026-12-20T11:17:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BRO": {
     "level": "INSUFFICIENT_MATCH",
@@ -512,20 +514,20 @@
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612200441-KBRO-FXUS64-AFDBRO",
-    "afd_time": "2026-12-20T04:41:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201143-KBRO-FXUS64-AFDBRO-AAA",
+    "afd_time": "2026-12-20T11:43:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BTV": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.38428286612033846,
-    "n_severe": 0,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.35622669756412506,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612192329-KBTV-FXUS61-AFDBTV",
-    "afd_time": "2026-12-19T23:29:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
+    "product_id": "202612201112-KBTV-FXUS61-AFDBTV",
+    "afd_time": "2026-12-20T11:12:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BUF": {
     "level": "INSUFFICIENT_MATCH",
@@ -534,53 +536,53 @@
     "n_severe": 5,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200621-KBUF-FXUS61-AFDBUF",
-    "afd_time": "2026-12-20T06:21:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201032-KBUF-FXUS61-AFDBUF",
+    "afd_time": "2026-12-20T10:32:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "BYZ": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.4022126466035843,
+    "mean_similarity": 0.37412973046302794,
     "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200141-KBYZ-FXUS65-AFDBYZ",
-    "afd_time": "2026-12-20T01:41:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
+    "product_id": "202612201122-KBYZ-FXUS65-AFDBYZ",
+    "afd_time": "2026-12-20T11:22:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CAE": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.40588438808918,
-    "n_severe": 6,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4619106501340866,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612192354-KCAE-FXUS62-AFDCAE",
-    "afd_time": "2026-12-19T23:54:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612201155-KCAE-FXUS62-AFDCAE",
+    "afd_time": "2026-12-20T11:55:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CAR": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.0,
-    "mean_similarity": 0.511699092388153,
+    "mean_similarity": 0.48247115314006805,
     "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612192304-KCAR-FXUS61-AFDCAR",
-    "afd_time": "2026-12-19T23:04:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
+    "product_id": "202612201245-KCAR-FXUS61-AFDCAR",
+    "afd_time": "2026-12-20T12:45:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CLE": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4604532867670059,
-    "n_severe": 6,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.45415622889995577,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200448-KCLE-FXUS61-AFDCLE",
-    "afd_time": "2026-12-20T04:48:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612201247-KCLE-FXUS61-AFDCLE",
+    "afd_time": "2026-12-20T12:47:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "CRP": {
     "level": "INSUFFICIENT_MATCH",
@@ -600,9 +602,9 @@
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612200428-KDDC-FXUS63-AFDDDC",
-    "afd_time": "2026-12-20T04:28:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201025-KDDC-FXUS63-AFDDDC",
+    "afd_time": "2026-12-20T10:25:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "DLH": {
     "level": "INSUFFICIENT_MATCH",
@@ -611,9 +613,9 @@
     "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612200430-KDLH-FXUS63-AFDDLH",
-    "afd_time": "2026-12-20T04:30:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201148-KDLH-FXUS63-AFDDLH",
+    "afd_time": "2026-12-20T11:48:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "DMX": {
     "level": "INSUFFICIENT_MATCH",
@@ -622,31 +624,31 @@
     "n_severe": 10,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612200548-KDMX-FXUS63-AFDDMX",
-    "afd_time": "2026-12-20T05:48:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201132-KDMX-FXUS63-AFDDMX",
+    "afd_time": "2026-12-20T11:32:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "DTX": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.47947496473789214,
+    "mean_similarity": 0.4169122874736786,
     "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612200351-KDTX-FXUS63-AFDDTX",
-    "afd_time": "2026-12-20T03:51:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612200943-KDTX-FXUS63-AFDDTX",
+    "afd_time": "2026-12-20T09:43:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "EAX": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.4582575082778931,
-    "n_severe": 6,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.46957955658435824,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200454-KEAX-FXUS63-AFDEAX",
-    "afd_time": "2026-12-20T04:54:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612201042-KEAX-FXUS63-AFDEAX",
+    "afd_time": "2026-12-20T10:42:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "EPZ": {
     "level": "INSUFFICIENT_MATCH",
@@ -672,25 +674,25 @@
   },
   "FGF": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.53336860537529,
-    "n_severe": 0,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.4709650963544846,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.53 below confidence floor 0.7",
-    "product_id": "202612200525-KFGF-FXUS63-AFDFGF",
-    "afd_time": "2026-12-20T05:25:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612201124-KFGF-FXUS63-AFDFGF",
+    "afd_time": "2026-12-20T11:24:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "FGZ": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.41839580833911894,
-    "n_severe": 8,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.42464739084243774,
+    "n_severe": 9,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612200500-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-12-20T05:00:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201110-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-12-20T11:10:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "FSD": {
     "level": "INSUFFICIENT_MATCH",
@@ -699,31 +701,31 @@
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200449-KFSD-FXUS63-AFDFSD",
-    "afd_time": "2026-12-20T04:49:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201031-KFSD-FXUS63-AFDFSD-CCA",
+    "afd_time": "2026-12-20T10:31:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "FWD": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.441752165555954,
-    "n_severe": 3,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.437663796544075,
+    "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612192325-KFWD-FXUS64-AFDFWD",
-    "afd_time": "2026-12-19T23:25:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "product_id": "202612201122-KFWD-FXUS64-AFDFWD",
+    "afd_time": "2026-12-20T11:22:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GGW": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.4009946554899216,
+    "mean_similarity": 0.4009946197271347,
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612191906-KGGW-FXUS65-AFDGGW",
-    "afd_time": "2026-12-19T19:06:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "product_id": "202612200710-KGGW-FXUS65-AFDGGW",
+    "afd_time": "2026-12-20T07:10:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GID": {
     "level": "INSUFFICIENT_MATCH",
@@ -732,9 +734,9 @@
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200528-KGID-FXUS63-AFDGID",
-    "afd_time": "2026-12-20T05:28:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201311-KGID-FXUS63-AFDGID-CCA",
+    "afd_time": "2026-12-20T13:11:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GLD": {
     "level": "INSUFFICIENT_MATCH",
@@ -754,31 +756,31 @@
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612200556-KGRB-FXUS63-AFDGRB",
-    "afd_time": "2026-12-20T05:56:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201206-KGRB-FXUS63-AFDGRB",
+    "afd_time": "2026-12-20T12:06:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GRR": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4406471371650696,
-    "n_severe": 3,
+    "severe_fraction": 0.0,
+    "mean_similarity": 0.45236065685749055,
+    "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612200254-KGRR-FXUS63-AFDGRR",
-    "afd_time": "2026-12-20T02:54:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612201156-KGRR-FXUS63-AFDGRR",
+    "afd_time": "2026-12-20T11:56:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "GUM": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.0,
-    "mean_similarity": 0.4227113127708435,
+    "mean_similarity": 0.4210721284151077,
     "n_severe": 0,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612191945-PGUM-FXPQ50-AFDGUM",
-    "afd_time": "2026-12-19T19:45:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "product_id": "202612200825-PGUM-FXPQ50-AFDGUM",
+    "afd_time": "2026-12-20T08:25:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "HNX": {
     "level": "INSUFFICIENT_MATCH",
@@ -816,13 +818,13 @@
   "ILN": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.46129700243473054,
+    "mean_similarity": 0.44587270021438596,
     "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200047-KILN-FXUS61-AFDILN",
-    "afd_time": "2026-12-20T00:47:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612201115-KILN-FXUS61-AFDILN",
+    "afd_time": "2026-12-20T11:15:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "ILX": {
     "level": "INSUFFICIENT_MATCH",
@@ -837,14 +839,14 @@
   },
   "IND": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.43315898776054385,
-    "n_severe": 4,
+    "severe_fraction": 0.0,
+    "mean_similarity": 0.4545187532901764,
+    "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200614-KIND-FXUS63-AFDIND",
-    "afd_time": "2026-12-20T06:14:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612201134-KIND-FXUS63-AFDIND",
+    "afd_time": "2026-12-20T11:34:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "IWX": {
     "level": "INSUFFICIENT_MATCH",
@@ -859,14 +861,14 @@
   },
   "KEY": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.38210212886333467,
-    "n_severe": 1,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.3656938403844833,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612192341-KKEY-FXUS62-AFDKEY",
-    "afd_time": "2026-12-19T23:41:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
+    "product_id": "202612200926-KKEY-FXUS62-AFDKEY",
+    "afd_time": "2026-12-20T09:26:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LCH": {
     "level": "INSUFFICIENT_MATCH",
@@ -875,9 +877,9 @@
     "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200557-KLCH-FXUS64-AFDLCH",
-    "afd_time": "2026-12-20T05:57:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201115-KLCH-FXUS64-AFDLCH",
+    "afd_time": "2026-12-20T11:15:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LKN": {
     "level": "INSUFFICIENT_MATCH",
@@ -892,25 +894,25 @@
   },
   "LMK": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.38819279074668883,
-    "n_severe": 5,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.41623382866382597,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612200516-KLMK-FXUS63-AFDLMK",
-    "afd_time": "2026-12-20T05:16:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612201113-KLMK-FXUS63-AFDLMK",
+    "afd_time": "2026-12-20T11:13:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LOX": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.4798597365617752,
+    "mean_similarity": 0.48946055173873904,
     "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612200512-KLOX-FXUS66-AFDLOX",
-    "afd_time": "2026-12-20T05:12:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
+    "product_id": "202612201046-KLOX-FXUS66-AFDLOX",
+    "afd_time": "2026-12-20T10:46:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LUB": {
     "level": "INSUFFICIENT_MATCH",
@@ -919,9 +921,9 @@
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612200400-KLUB-FXUS64-AFDLUB",
-    "afd_time": "2026-12-20T04:00:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201106-KLUB-FXUS64-AFDLUB",
+    "afd_time": "2026-12-20T11:06:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "LZK": {
     "level": "INSUFFICIENT_MATCH",
@@ -936,14 +938,14 @@
   },
   "MAF": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.535172963142395,
-    "n_severe": 5,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.5129960536956787,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.54 below confidence floor 0.7",
-    "product_id": "202612200433-KMAF-FXUS64-AFDMAF",
-    "afd_time": "2026-12-20T04:33:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
+    "product_id": "202612201120-KMAF-FXUS64-AFDMAF",
+    "afd_time": "2026-12-20T11:20:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MEG": {
     "level": "INSUFFICIENT_MATCH",
@@ -952,9 +954,9 @@
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612200450-KMEG-FXUS64-AFDMEG",
-    "afd_time": "2026-12-20T04:50:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201125-KMEG-FXUS64-AFDMEG",
+    "afd_time": "2026-12-20T11:25:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MFL": {
     "level": "INSUFFICIENT_MATCH",
@@ -963,9 +965,9 @@
     "n_severe": 0,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200519-KMFL-FXUS62-AFDMFL",
-    "afd_time": "2026-12-20T05:19:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201216-KMFL-FXUS62-AFDMFL",
+    "afd_time": "2026-12-20T12:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MFR": {
     "level": "INSUFFICIENT_MATCH",
@@ -980,14 +982,14 @@
   },
   "MLB": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.36939597725868223,
-    "n_severe": 4,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.35115566551685334,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612200600-KMLB-FXUS62-AFDMLB",
-    "afd_time": "2026-12-20T06:00:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
+    "product_id": "202612201145-KMLB-FXUS62-AFDMLB",
+    "afd_time": "2026-12-20T11:45:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MOB": {
     "level": "INSUFFICIENT_MATCH",
@@ -1018,9 +1020,9 @@
     "n_severe": 10,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
-    "product_id": "202612200554-KMRX-FXUS64-AFDMRX",
-    "afd_time": "2026-12-20T05:54:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201123-KMRX-FXUS64-AFDMRX",
+    "afd_time": "2026-12-20T11:23:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "MSO": {
     "level": "INSUFFICIENT_MATCH",
@@ -1035,14 +1037,14 @@
   },
   "MTR": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.46780539453029635,
-    "n_severe": 0,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.4673204094171524,
+    "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
-    "product_id": "202612200613-KMTR-FXUS66-AFDMTR",
-    "afd_time": "2026-12-20T06:13:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201118-KMTR-FXUS66-AFDMTR",
+    "afd_time": "2026-12-20T11:18:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "OAX": {
     "level": "INSUFFICIENT_MATCH",
@@ -1051,42 +1053,42 @@
     "n_severe": 5,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200548-KOAX-FXUS63-AFDOAX",
-    "afd_time": "2026-12-20T05:48:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201141-KOAX-FXUS63-AFDOAX",
+    "afd_time": "2026-12-20T11:41:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "OTX": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.41977391541004183,
-    "n_severe": 3,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.2914374113082886,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612192353-KOTX-FXUS66-AFDOTX",
-    "afd_time": "2026-12-19T23:53:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.29 below confidence floor 0.7",
+    "product_id": "202612201159-KOTX-FXUS66-AFDOTX",
+    "afd_time": "2026-12-20T11:59:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "OUN": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.4435758888721466,
-    "n_severe": 9,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.43387432098388673,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612200417-KOUN-FXUS64-AFDOUN",
-    "afd_time": "2026-12-20T04:17:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612201114-KOUN-FXUS64-AFDOUN",
+    "afd_time": "2026-12-20T11:14:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PAH": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.4533333659172058,
-    "n_severe": 8,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.4116875648498535,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200448-KPAH-FXUS63-AFDPAH",
-    "afd_time": "2026-12-20T04:48:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612201141-KPAH-FXUS63-AFDPAH",
+    "afd_time": "2026-12-20T11:41:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PBZ": {
     "level": "INSUFFICIENT_MATCH",
@@ -1095,9 +1097,9 @@
     "n_severe": 5,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612200555-KPBZ-FXUS61-AFDPBZ",
-    "afd_time": "2026-12-20T05:55:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201208-KPBZ-FXUS61-AFDPBZ",
+    "afd_time": "2026-12-20T12:08:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PDT": {
     "level": "INSUFFICIENT_MATCH",
@@ -1123,80 +1125,80 @@
   },
   "PQR": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.0,
-    "mean_similarity": 0.4507055401802063,
-    "n_severe": 0,
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.4457975834608078,
+    "n_severe": 1,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612200554-KPQR-FXUS66-AFDPQR-AAC",
-    "afd_time": "2026-12-20T05:54:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201225-KPQR-FXUS66-AFDPQR",
+    "afd_time": "2026-12-20T12:25:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PSR": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.40405130982398985,
-    "n_severe": 3,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.5006396293640136,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200505-KPSR-FXUS65-AFDPSR",
-    "afd_time": "2026-12-20T05:05:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
+    "product_id": "202612201020-KPSR-FXUS65-AFDPSR",
+    "afd_time": "2026-12-20T10:20:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "PUB": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.34021256268024447,
-    "n_severe": 8,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.32036916315555575,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.34 below confidence floor 0.7",
-    "product_id": "202612200525-KPUB-FXUS65-AFDPUB",
-    "afd_time": "2026-12-20T05:25:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.32 below confidence floor 0.7",
+    "product_id": "202612201147-KPUB-FXUS65-AFDPUB",
+    "afd_time": "2026-12-20T11:47:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "REV": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.37523377537727354,
+    "mean_similarity": 0.38113893866539,
     "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612192002-KREV-FXUS65-AFDREV",
-    "afd_time": "2026-12-19T20:02:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "product_id": "202612201038-KREV-FXUS65-AFDREV",
+    "afd_time": "2026-12-20T10:38:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "RIW": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.5,
-    "mean_similarity": 0.3951647698879242,
+    "mean_similarity": 0.43177123069763185,
     "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200511-KRIW-FXUS65-AFDRIW",
-    "afd_time": "2026-12-20T05:11:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612201027-KRIW-FXUS65-AFDRIW",
+    "afd_time": "2026-12-20T10:27:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "RLX": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 1.0,
-    "mean_similarity": 0.3993171155452728,
-    "n_severe": 10,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.428559273481369,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612192356-KRLX-FXUS61-AFDRLX",
-    "afd_time": "2026-12-19T23:56:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612201031-KRLX-FXUS61-AFDRLX",
+    "afd_time": "2026-12-20T10:31:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "RNK": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.5024760007858277,
+    "mean_similarity": 0.46984667181968687,
     "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
-    "product_id": "202612200518-KRNK-FXUS61-AFDRNK",
-    "afd_time": "2026-12-20T05:18:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612201112-KRNK-FXUS61-AFDRNK",
+    "afd_time": "2026-12-20T11:12:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "SEW": {
     "level": "INSUFFICIENT_MATCH",
@@ -1211,25 +1213,25 @@
   },
   "SGF": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.4926901668310165,
-    "n_severe": 2,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.4405504822731018,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202612200501-KSGF-FXUS63-AFDSGF",
-    "afd_time": "2026-12-20T05:01:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612201108-KSGF-FXUS63-AFDSGF",
+    "afd_time": "2026-12-20T11:08:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "SHV": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.4037503212690353,
-    "n_severe": 9,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.40815157294273374,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
-    "product_id": "202612200458-KSHV-FXUS64-AFDSHV-AAA",
-    "afd_time": "2026-12-20T04:58:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612201218-KSHV-FXUS64-AFDSHV",
+    "afd_time": "2026-12-20T12:18:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "SJT": {
     "level": "INSUFFICIENT_MATCH",
@@ -1238,9 +1240,9 @@
     "n_severe": 0,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612200603-KSJT-FXUS64-AFDSJT",
-    "afd_time": "2026-12-20T06:03:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201128-KSJT-FXUS64-AFDSJT",
+    "afd_time": "2026-12-20T11:28:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "SLC": {
     "level": "INSUFFICIENT_MATCH",
@@ -1256,13 +1258,13 @@
   "STO": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.4583176225423813,
+    "mean_similarity": 0.45831758975982667,
     "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612192114-KSTO-FXUS66-AFDSTO",
-    "afd_time": "2026-12-19T21:14:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "product_id": "202612200816-KSTO-FXUS66-AFDSTO",
+    "afd_time": "2026-12-20T08:16:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "TFX": {
     "level": "INSUFFICIENT_MATCH",
@@ -1293,53 +1295,53 @@
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200441-KTSA-FXUS64-AFDTSA",
-    "afd_time": "2026-12-20T04:41:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "product_id": "202612201107-KTSA-FXUS64-AFDTSA",
+    "afd_time": "2026-12-20T11:07:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "TWC": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.4752595067024231,
+    "mean_similarity": 0.5018859446048737,
     "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612192118-KTWC-FXUS65-AFDTWC",
-    "afd_time": "2026-12-19T21:18:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "reason": "top-10 mean similarity 0.50 below confidence floor 0.7",
+    "product_id": "202612201017-KTWC-FXUS65-AFDTWC",
+    "afd_time": "2026-12-20T10:17:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "VEF": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.48717476427555084,
-    "n_severe": 1,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.46735980808734895,
+    "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202612200527-KVEF-FXUS65-AFDVEF",
-    "afd_time": "2026-12-20T05:27:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612201200-KVEF-FXUS65-AFDVEF",
+    "afd_time": "2026-12-20T12:00:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "EKA": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.44428294599056245,
+    "mean_similarity": 0.4508030116558075,
     "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612200057-KEKA-FXUS66-AFDEKA",
-    "afd_time": "2026-12-20T00:57:00Z",
-    "updated": "2026-12-20T01:09:53.054010+00:00"
+    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
+    "product_id": "202612200835-KEKA-FXUS66-AFDEKA",
+    "afd_time": "2026-12-20T08:35:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "AFG": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.1,
-    "mean_similarity": 0.43074906170368193,
+    "mean_similarity": 0.4183703750371933,
     "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612200117-PAFG-FXAK69-AFDAFG",
-    "afd_time": "2026-12-20T01:17:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612201310-PAFG-FXAK69-AFDAFG",
+    "afd_time": "2026-12-20T13:10:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   },
   "OKX": {
     "level": "INSUFFICIENT_MATCH",

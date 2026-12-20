@@ -1,91 +1,91 @@
 {
   "office": "MAF",
-  "product_id": "202612200433-KMAF-FXUS64-AFDMAF",
-  "afd_time": "2026-12-20T04:33:00Z",
+  "product_id": "202612201120-KMAF-FXUS64-AFDMAF",
+  "afd_time": "2026-12-20T11:20:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-20T06:29:40.408177+00:00",
-  "query_preview": "..\n(Monday through Friday)\nIssued at 145 PM CST Sat Dec 19 2026\n\nThe warming trend continues on Monday with highs reaching the mid to \nupper 70s and potentially 80s along the Rio Grande, as strong \nsurface troughing remains over the region ahead of an approaching \nupper level system. As this mid to ",
+  "updated": "2026-12-20T13:29:09.769166+00:00",
+  "query_preview": "..\n(Monday night through Saturday)\nIssued at 207 AM CST Sun Dec 20 2026\n\nA more active weather pattern takes shape heading into Tuesday. An \nupper-level storm system approaches from the Desert Southwest Monday \nnight. Guidance has a strong mid to upper jet along with a mountain \nwave signature devel",
   "analogs": [
     {
       "datetime_utc": "2005-02-06T19:04Z",
       "source_file": "MAF_2005_06_1904.txt",
-      "similarity": 0.5494680404663086,
+      "similarity": 0.5262830257415771,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2010-11-11T15:56Z",
       "source_file": "MAF_2010_11_1556.txt",
-      "similarity": 0.541480302810669,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-01-28T09:17Z",
-      "source_file": "MAF_2017_28_0917.txt",
-      "similarity": 0.5389207005500793,
+      "similarity": 0.5199134945869446,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2009-09-12T19:35Z",
       "source_file": "MAF_2009_12_1935.txt",
-      "similarity": 0.5366578102111816,
+      "similarity": 0.5157780647277832,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-01-28T09:17Z",
+      "source_file": "MAF_2017_28_0917.txt",
+      "similarity": 0.51261967420578,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-07-04T05:15Z",
+      "source_file": "MAF_2012_04_0515_1.txt",
+      "similarity": 0.5106415152549744,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-07-19T02:50Z",
+      "source_file": "MAF_2013_19_0250.txt",
+      "similarity": 0.5103429555892944,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-03-14T22:31Z",
       "source_file": "MAF_2005_14_2231.txt",
-      "similarity": 0.5329992771148682,
+      "similarity": 0.5103415250778198,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-04-10T00:22Z",
-      "source_file": "MAF_2013_10_0022.txt",
-      "similarity": 0.5305339097976685,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2018-09-12T16:52Z",
+      "source_file": "MAF_2018_12_1652.txt",
+      "similarity": 0.5089254379272461,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2013-04-10T05:34Z",
-      "source_file": "MAF_2013_10_0534.txt",
-      "similarity": 0.5305339097976685,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-04-09T19:45Z",
-      "source_file": "MAF_2013_09_1945.txt",
-      "similarity": 0.5305339097976685,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-04-09T23:22Z",
-      "source_file": "MAF_2013_09_2322.txt",
-      "similarity": 0.5305339097976685,
-      "label": "tornado",
+      "datetime_utc": "2009-08-06T19:10Z",
+      "source_file": "MAF_2009_06_1910.txt",
+      "similarity": 0.5078369379043579,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2025-06-25T17:31Z",
       "source_file": "MAF_2025_25_1731.txt",
-      "similarity": 0.5300678610801697,
+      "similarity": 0.5072779059410095,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.535172963142395,
-    "n_severe": 5,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.5129960536956787,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.54 below confidence floor 0.7",
-    "product_id": "202612200433-KMAF-FXUS64-AFDMAF",
-    "afd_time": "2026-12-20T04:33:00Z",
-    "updated": "2026-12-20T06:29:40.408177+00:00"
+    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
+    "product_id": "202612201120-KMAF-FXUS64-AFDMAF",
+    "afd_time": "2026-12-20T11:20:00Z",
+    "updated": "2026-12-20T13:29:09.769166+00:00"
   }
 }
