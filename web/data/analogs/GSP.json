@@ -1,92 +1,91 @@
 {
   "office": "GSP",
-  "product_id": "202612201054-KGSP-FXUS62-AFDGSP",
-  "afd_time": "2026-12-20T10:54:00Z",
+  "product_id": "202612201910-KGSP-FXUS62-AFDGSP",
+  "afd_time": "2026-12-20T19:10:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T13:29:09.769166+00:00",
-  "query_preview": "..\nKey message 1: Active weather returns to the area by Tuesday night, \nbringing widespread rain to the region. Confidence remains limited \non impacts, but low-end hydro and severe threats are possible.\n\nDry conditions, warming trend and quiet weather persist the \nremainder of the weekend and into t",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\nKey message 1: A strong storm system will arrive in the western\nCarolinas by Tuesday night and persist through early Thursday,\nbringing widespread rainfall to the area.  Confidence is increasing\non a heavy rainfall threat, mainly along the Blue Ridge Escarpment.\nSevere weather will also be possib",
   "analogs": [
-    {
-      "datetime_utc": "2008-01-31T16:41Z",
-      "source_file": "GSP_2008_31_1641.txt",
-      "similarity": 0.794052243232727,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2008-01-31T17:41Z",
       "source_file": "GSP_2008_31_1741.txt",
-      "similarity": 0.794052243232727,
+      "similarity": 0.6983853578567505,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-01-31T18:36Z",
       "source_file": "GSP_2008_31_1836.txt",
-      "similarity": 0.794052243232727,
+      "similarity": 0.6983853578567505,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-01-31T16:41Z",
+      "source_file": "GSP_2008_31_1641.txt",
+      "similarity": 0.6983853578567505,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-09-12T18:29Z",
       "source_file": "GSP_2007_12_1829.txt",
-      "similarity": 0.7425985336303711,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-12T23:25Z",
-      "source_file": "GSP_2007_12_2325.txt",
-      "similarity": 0.7425985336303711,
+      "similarity": 0.6278834342956543,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-09-13T01:57Z",
       "source_file": "GSP_2007_13_0157.txt",
-      "similarity": 0.7425985336303711,
+      "similarity": 0.6278834342956543,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-09-13T03:49Z",
       "source_file": "GSP_2007_13_0349.txt",
-      "similarity": 0.7425985336303711,
+      "similarity": 0.6278834342956543,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-09-12T23:25Z",
+      "source_file": "GSP_2007_12_2325.txt",
+      "similarity": 0.6278834342956543,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-02-18T15:43Z",
+      "source_file": "GSP_2007_18_1543.txt",
+      "similarity": 0.6244441270828247,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-02-18T07:35Z",
+      "source_file": "GSP_2007_18_0735.txt",
+      "similarity": 0.6244441270828247,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-06-19T07:07Z",
       "source_file": "GSP_2004_19_0707.txt",
-      "similarity": 0.7257122993469238,
+      "similarity": 0.6182081699371338,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-07-27T01:14Z",
-      "source_file": "GSP_2005_27_0114.txt",
-      "similarity": 0.7105585336685181,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-07-26T18:53Z",
-      "source_file": "GSP_2005_26_1853_1.txt",
-      "similarity": 0.7105585336685181,
-      "label": "severe_wind",
-      "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
+    "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.7499380230903625,
-    "base_rate": 0.6472505215709565,
-    "signal_value": 0.2527494784290435,
+    "mean_similarity": 0.6473786234855652,
     "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612201054-KGSP-FXUS62-AFDGSP",
-    "afd_time": "2026-12-20T10:54:00Z",
-    "updated": "2026-12-20T13:29:09.769166+00:00"
+    "reason": "top-10 mean similarity 0.65 below confidence floor 0.7",
+    "product_id": "202612201910-KGSP-FXUS62-AFDGSP",
+    "afd_time": "2026-12-20T19:10:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

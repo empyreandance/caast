@@ -1,91 +1,91 @@
 {
   "office": "FSD",
-  "product_id": "202612201729-KFSD-FXUS63-AFDFSD",
-  "afd_time": "2026-12-20T17:29:00Z",
+  "product_id": "202612202025-KFSD-FXUS63-AFDFSD",
+  "afd_time": "2026-12-20T20:25:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T18:32:33.688942+00:00",
-  "query_preview": "..\nIssued at 225 PM CST Sat Dec 19 2026\n\nDry air in the low levels has prevented any sprinkles form\nreaching the surface this afternoon. Partly cloudy skies \nremain, which has allowed highs to warm to the 40s and 50s. The \npartly cloudy skies will persist through the rest of today and \ntonight. Some",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\nIssued at 222 PM CST Sun Dec 20 2026\n\nQuiet conditions persist this afternoon. High temperatures have \nwarmed to the 40s and 50s along with light northwesterly winds \nthanks to high pressure sliding into the area. This high will \nquickly slide east through the evening and overnight hours, \nresult",
   "analogs": [
     {
       "datetime_utc": "2005-01-23T16:25Z",
       "source_file": "FSD_2005_23_1625.txt",
-      "similarity": 0.4737606346607208,
+      "similarity": 0.40165406465530396,
       "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-03-16T20:22Z",
+      "source_file": "FSD_2019_16_2022.txt",
+      "similarity": 0.3947957754135132,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-03-17T03:57Z",
+      "source_file": "FSD_2019_17_0357.txt",
+      "similarity": 0.3947957754135132,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-03-16T23:33Z",
+      "source_file": "FSD_2019_16_2333.txt",
+      "similarity": 0.3947957754135132,
+      "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-10-05T16:07Z",
       "source_file": "FSD_2005_05_1607.txt",
-      "similarity": 0.46985146403312683,
+      "similarity": 0.3903876543045044,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-05-07T20:14Z",
-      "source_file": "FSD_2011_07_2014.txt",
-      "similarity": 0.4672977328300476,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-05-08T01:55Z",
-      "source_file": "FSD_2011_08_0155_1.txt",
-      "similarity": 0.4672977328300476,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-05-08T01:55Z",
-      "source_file": "FSD_2011_08_0155.txt",
-      "similarity": 0.4672977328300476,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-10-30T08:29Z",
-      "source_file": "FSD_2009_30_0829.txt",
-      "similarity": 0.46032604575157166,
+      "datetime_utc": "2007-12-10T02:05Z",
+      "source_file": "FSD_2007_10_0205.txt",
+      "similarity": 0.3872353434562683,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-10-31T02:54Z",
-      "source_file": "FSD_2009_31_0254.txt",
-      "similarity": 0.46032604575157166,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-01-31T03:06Z",
-      "source_file": "FSD_2010_31_0306.txt",
-      "similarity": 0.45829445123672485,
+      "datetime_utc": "2007-12-09T21:29Z",
+      "source_file": "FSD_2007_09_2129.txt",
+      "similarity": 0.3872353434562683,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-02-17T02:28Z",
-      "source_file": "FSD_2020_17_0228.txt",
-      "similarity": 0.4547726809978485,
+      "datetime_utc": "2025-11-28T09:06Z",
+      "source_file": "FSD_2025_28_0906.txt",
+      "similarity": 0.3868359923362732,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-02-17T05:24Z",
-      "source_file": "FSD_2020_17_0524.txt",
-      "similarity": 0.4547726809978485,
+      "datetime_utc": "2025-11-28T21:00Z",
+      "source_file": "FSD_2025_28_2100.txt",
+      "similarity": 0.3868359923362732,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-11-28T11:52Z",
+      "source_file": "FSD_2025_28_1152.txt",
+      "similarity": 0.3868359923362732,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4633997201919556,
-    "n_severe": 3,
+    "severe_fraction": 0.0,
+    "mean_similarity": 0.3911407709121704,
+    "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
-    "product_id": "202612201729-KFSD-FXUS63-AFDFSD",
-    "afd_time": "2026-12-20T17:29:00Z",
-    "updated": "2026-12-20T18:32:33.688942+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612202025-KFSD-FXUS63-AFDFSD",
+    "afd_time": "2026-12-20T20:25:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

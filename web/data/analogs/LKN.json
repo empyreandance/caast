@@ -1,91 +1,91 @@
 {
   "office": "LKN",
-  "product_id": "202612192054-KLKN-FXUS65-AFDLKN",
-  "afd_time": "2026-12-19T20:54:00Z",
+  "product_id": "202612202057-KLKN-FXUS65-AFDLKN",
+  "afd_time": "2026-12-20T20:57:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-19T22:16:44.514272+00:00",
-  "query_preview": "..\n(This evening through next Friday)\n\nWEATHER PATTERN OVERVIEW: Current satellite/radar imagery shows a\ncalm, partly cloudy day today, a pattern that will continue \novernight. Lows tonight will be in the 30s, the last above normal \nnight before our next weather system sweeps through Nevada. Winds \n",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\n(This evening through next Saturday)\n\nWEATHER PATTERN OVERVIEW: Satellite and radar imagery still show \na dry, partly cloudy day outside but conditions are already \nchanging. Winds are increasing across the forecast area and will \nonly get worse, with the strongest winds expected to peak around \n",
   "analogs": [
     {
       "datetime_utc": "2018-06-29T21:24Z",
       "source_file": "LKN_2018_29_2124.txt",
-      "similarity": 0.45654720067977905,
+      "similarity": 0.432587206363678,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-07-05T19:59Z",
-      "source_file": "LKN_2024_05_1959.txt",
-      "similarity": 0.4319600462913513,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-07-24T22:12Z",
-      "source_file": "LKN_2010_24_2212.txt",
-      "similarity": 0.4275335967540741,
+      "datetime_utc": "2004-06-29T19:59Z",
+      "source_file": "LKN_2004_29_1959.txt",
+      "similarity": 0.42184311151504517,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-06-15T03:43Z",
-      "source_file": "LKN_2014_15_0343.txt",
-      "similarity": 0.425942063331604,
+      "datetime_utc": "2005-07-26T21:08Z",
+      "source_file": "LKN_2005_26_2108.txt",
+      "similarity": 0.4188832640647888,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-24T22:12Z",
+      "source_file": "LKN_2010_24_2212.txt",
+      "similarity": 0.4186990261077881,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-07-05T19:59Z",
+      "source_file": "LKN_2024_05_1959.txt",
+      "similarity": 0.41706663370132446,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-11-03T22:36Z",
+      "source_file": "LKN_2008_03_2236.txt",
+      "similarity": 0.41478049755096436,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2014-06-14T22:34Z",
       "source_file": "LKN_2014_14_2234.txt",
-      "similarity": 0.425942063331604,
+      "similarity": 0.412427693605423,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-07-26T21:08Z",
-      "source_file": "LKN_2005_26_2108.txt",
-      "similarity": 0.42139455676078796,
-      "label": "severe_hail",
+      "datetime_utc": "2014-06-15T03:43Z",
+      "source_file": "LKN_2014_15_0343.txt",
+      "similarity": 0.412427693605423,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-09-19T21:10Z",
+      "source_file": "LKN_2016_19_2110.txt",
+      "similarity": 0.4120774567127228,
+      "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-11-03T22:36Z",
-      "source_file": "LKN_2008_03_2236.txt",
-      "similarity": 0.4206490218639374,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2023-10-11T20:27Z",
-      "source_file": "LKN_2023_11_2027.txt",
-      "similarity": 0.4205563962459564,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2015-10-21T10:35Z",
       "source_file": "LKN_2015_21_1035.txt",
-      "similarity": 0.41878223419189453,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-08-29T10:48Z",
-      "source_file": "LKN_2010_29_1048.txt",
-      "similarity": 0.4173700213432312,
+      "similarity": 0.4119749665260315,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.426667720079422,
-    "n_severe": 2,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.4172767549753189,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612192054-KLKN-FXUS65-AFDLKN",
-    "afd_time": "2026-12-19T20:54:00Z",
-    "updated": "2026-12-19T22:16:44.514272+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612202057-KLKN-FXUS65-AFDLKN",
+    "afd_time": "2026-12-20T20:57:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

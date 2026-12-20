@@ -1,78 +1,78 @@
 {
   "office": "FWD",
-  "product_id": "202612201122-KFWD-FXUS64-AFDFWD",
-  "afd_time": "2026-12-20T11:22:00Z",
+  "product_id": "202612201834-KFWD-FXUS64-AFDFWD",
+  "afd_time": "2026-12-20T18:34:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-20T13:29:09.769166+00:00",
-  "query_preview": "..\n(Monday night through next Saturday)\nIssued at 1121 PM CST Sat Dec 19 2026\n\n...Tuesday and Wednesday...\n\nBy Tuesday, longwave troughing will have established itself over\nthe western half of the CONUS. As the trough nudges out into the\nPlains during the day on Tuesday, strong forcing for ascent wi",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\n(Monday night through next Saturday)\nIssued at 1234 PM CST Sun Dec 20 2026\n\nThe long-term period will begin with the potential for strong to \nsevere storms on Tuesday afternoon and evening. By this time, an \napproaching 500mb vort max and favorable upper-level jet dynamics \nwill have aided in the",
   "analogs": [
     {
       "datetime_utc": "2007-11-12T08:51Z",
       "source_file": "FWD_2007_12_0851.txt",
-      "similarity": 0.44825905561447144,
+      "similarity": 0.41961902379989624,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-10-01T19:48Z",
+      "source_file": "FWD_2004_01_1948.txt",
+      "similarity": 0.41639938950538635,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-10-02T09:40Z",
+      "source_file": "FWD_2004_02_0940.txt",
+      "similarity": 0.41639938950538635,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-09-19T08:41Z",
+      "source_file": "FWD_2014_19_0841.txt",
+      "similarity": 0.4155626893043518,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-11-12T21:06Z",
+      "source_file": "FWD_2007_12_2106.txt",
+      "similarity": 0.4141080975532532,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-11-12T10:17Z",
       "source_file": "FWD_2007_12_1017.txt",
-      "similarity": 0.44078195095062256,
+      "similarity": 0.4141080975532532,
       "label": "flood",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-11-12T21:06Z",
-      "source_file": "FWD_2007_12_2106.txt",
-      "similarity": 0.44078195095062256,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-09-25T09:37Z",
-      "source_file": "FWD_2005_25_0937.txt",
-      "similarity": 0.43992316722869873,
-      "label": "severe_wind",
-      "is_severe": true
     },
     {
       "datetime_utc": "2005-09-24T19:51Z",
       "source_file": "FWD_2005_24_1951.txt",
-      "similarity": 0.43992316722869873,
+      "similarity": 0.4094698429107666,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-09-19T08:41Z",
-      "source_file": "FWD_2014_19_0841.txt",
-      "similarity": 0.43740472197532654,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2005-09-25T09:37Z",
+      "source_file": "FWD_2005_25_0937.txt",
+      "similarity": 0.4094698429107666,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2005-01-29T08:59Z",
-      "source_file": "FWD_2005_29_0859.txt",
-      "similarity": 0.43354910612106323,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-29T22:02Z",
-      "source_file": "FWD_2005_29_2202.txt",
-      "similarity": 0.43354910612106323,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-06-27T20:00Z",
-      "source_file": "FWD_2006_27_2000.txt",
-      "similarity": 0.43123286962509155,
+      "datetime_utc": "2005-07-16T09:18Z",
+      "source_file": "FWD_2005_16_0918.txt",
+      "similarity": 0.40091878175735474,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-06-27T08:14Z",
-      "source_file": "FWD_2006_27_0814.txt",
-      "similarity": 0.43123286962509155,
+      "datetime_utc": "2005-07-15T19:50Z",
+      "source_file": "FWD_2005_15_1950.txt",
+      "similarity": 0.40083348751068115,
       "label": "severe_hail",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.437663796544075,
+    "mean_similarity": 0.4116888642311096,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612201122-KFWD-FXUS64-AFDFWD",
-    "afd_time": "2026-12-20T11:22:00Z",
-    "updated": "2026-12-20T13:29:09.769166+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612201834-KFWD-FXUS64-AFDFWD",
+    "afd_time": "2026-12-20T18:34:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

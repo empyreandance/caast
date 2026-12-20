@@ -1,92 +1,92 @@
 {
   "office": "CTP",
-  "product_id": "202612201719-KCTP-FXUS61-AFDCTP",
-  "afd_time": "2026-12-20T17:19:00Z",
+  "product_id": "202612202000-KCTP-FXUS61-AFDCTP",
+  "afd_time": "2026-12-20T20:00:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T18:32:33.688942+00:00",
-  "query_preview": "..\nKEY MESSAGE 1: Quick period of rain/snow in the northern tier \nfollowed by gusty winds Sunday night into early Monday \n\nA shortwave trough and associated low pressure crossing eastern\nCanada look to bring a short-lived period of rain/snow to the \nnorthern tier of CPA Sunday night. Latest RRFS/HRR",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\nKEY MESSAGE 1: Quick period of rain/snow in the northern tier \ntonight followed by gusty winds into Monday morning  \n\nA shortwave trough and associated low pressure crossing eastern\nCanada look to bring a short-lived period of rain/snow to the \nnorthern tier of CPA Sunday night. Latest RRFS/HRRR ",
   "analogs": [
+    {
+      "datetime_utc": "2004-03-03T09:21Z",
+      "source_file": "CTP_2004_03_0921.txt",
+      "similarity": 0.8757956027984619,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2011-04-02T02:57Z",
       "source_file": "CTP_2011_02_0257.txt",
-      "similarity": 0.8504343032836914,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-04-01T19:28Z",
-      "source_file": "CTP_2011_01_1928.txt",
-      "similarity": 0.8489541411399841,
+      "similarity": 0.8686425685882568,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-04-01T23:57Z",
       "source_file": "CTP_2011_01_2357.txt",
-      "similarity": 0.8489541411399841,
+      "similarity": 0.8652305603027344,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-03-03T09:21Z",
-      "source_file": "CTP_2004_03_0921.txt",
-      "similarity": 0.8361160755157471,
-      "label": "quiet",
+      "datetime_utc": "2011-04-01T19:28Z",
+      "source_file": "CTP_2011_01_1928.txt",
+      "similarity": 0.8652305603027344,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-08-14T07:34Z",
+      "source_file": "CTP_2014_14_0734.txt",
+      "similarity": 0.8297594785690308,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-02-10T00:49Z",
+      "source_file": "CTP_2021_10_0049_1.txt",
+      "similarity": 0.8219480514526367,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-07-08T22:02Z",
-      "source_file": "CTP_2013_08_2202.txt",
-      "similarity": 0.8203469514846802,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2021-02-09T20:00Z",
+      "source_file": "CTP_2021_09_2000.txt",
+      "similarity": 0.8219480514526367,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2013-07-09T06:00Z",
-      "source_file": "CTP_2013_09_0600.txt",
-      "similarity": 0.8203469514846802,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2021-02-09T20:20Z",
+      "source_file": "CTP_2021_09_2020.txt",
+      "similarity": 0.8219480514526367,
+      "label": "winter",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2013-07-09T00:20Z",
-      "source_file": "CTP_2013_09_0020.txt",
-      "similarity": 0.8203469514846802,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-07-08T23:59Z",
-      "source_file": "CTP_2013_08_2359.txt",
-      "similarity": 0.8203469514846802,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2013-07-09T02:38Z",
-      "source_file": "CTP_2013_09_0238.txt",
-      "similarity": 0.8203469514846802,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2021-02-10T00:49Z",
+      "source_file": "CTP_2021_10_0049.txt",
+      "similarity": 0.8219480514526367,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2013-07-08T20:09Z",
       "source_file": "CTP_2013_08_2009.txt",
-      "similarity": 0.8203469514846802,
+      "similarity": 0.8211555480957031,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "LOW",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.8306540369987487,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.8413606524467468,
     "base_rate": 0.5841577927145483,
-    "signal_value": 0.31584220728545176,
-    "n_severe": 9,
+    "signal_value": -0.08415779271454826,
+    "n_severe": 5,
     "n_total": 10,
-    "product_id": "202612201719-KCTP-FXUS61-AFDCTP",
-    "afd_time": "2026-12-20T17:19:00Z",
-    "updated": "2026-12-20T18:32:33.688942+00:00"
+    "product_id": "202612202000-KCTP-FXUS61-AFDCTP",
+    "afd_time": "2026-12-20T20:00:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

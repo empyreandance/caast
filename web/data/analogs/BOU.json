@@ -1,91 +1,91 @@
 {
   "office": "BOU",
-  "product_id": "202612201725-KBOU-FXUS65-AFDBOU",
-  "afd_time": "2026-12-20T17:25:00Z",
+  "product_id": "202612202125-KBOU-FXUS65-AFDBOU",
+  "afd_time": "2026-12-20T21:25:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T18:32:33.688942+00:00",
-  "query_preview": "/Through Saturday/...\nIssued at 1124 PM MST Sat Dec 19 2026\n\nOverall, this is a busy forecast for the week ahead leading into \nChristmas! To start, gusty winds are expected to continue over the \nnext several hours for the highest elevations of Boulder and Larimer \ncounties with gusts generally in th",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "/Through Sunday/...\nIssued at 136 PM MST Sun Dec 20 2026\n\nThe upper level trough currently off the coast of the Pacific \nNorthwest will approach the area tomorrow. Ahead of this system, \nwe'll see strong southwest winds move in aloft, bringing windy\nconditions to our area. The biggest uncertainty wi",
   "analogs": [
     {
-      "datetime_utc": "2005-09-01T08:05Z",
-      "source_file": "BOU_2005_01_0805.txt",
-      "similarity": 0.4495612382888794,
-      "label": "severe_wind",
+      "datetime_utc": "2004-09-30T21:32Z",
+      "source_file": "BOU_2004_30_2132.txt",
+      "similarity": 0.429004043340683,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2011-09-28T03:21Z",
-      "source_file": "BOU_2011_28_0321.txt",
-      "similarity": 0.4477122128009796,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-09-27T20:55Z",
-      "source_file": "BOU_2011_27_2055.txt",
-      "similarity": 0.4477122128009796,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2004-06-16T20:13Z",
+      "source_file": "BOU_2004_16_2013.txt",
+      "similarity": 0.4283963739871979,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2008-07-01T08:43Z",
       "source_file": "BOU_2008_01_0843.txt",
-      "similarity": 0.4465927481651306,
+      "similarity": 0.42424944043159485,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-09-30T21:32Z",
-      "source_file": "BOU_2004_30_2132.txt",
-      "similarity": 0.4461473226547241,
-      "label": "tornado",
+      "datetime_utc": "2005-09-01T08:05Z",
+      "source_file": "BOU_2005_01_0805.txt",
+      "similarity": 0.4231839179992676,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-09-01T20:42Z",
+      "source_file": "BOU_2006_01_2042.txt",
+      "similarity": 0.4226174056529999,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-05-14T09:56Z",
+      "source_file": "BOU_2006_14_0956.txt",
+      "similarity": 0.4212186932563782,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-07-22T20:57Z",
       "source_file": "BOU_2007_22_2057_1.txt",
-      "similarity": 0.44551336765289307,
+      "similarity": 0.4204384386539459,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-08-16T08:46Z",
+      "source_file": "BOU_2004_16_0846.txt",
+      "similarity": 0.41622021794319153,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-05-05T21:10Z",
+      "source_file": "BOU_2006_05_2110.txt",
+      "similarity": 0.4161800146102905,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-09-10T08:54Z",
       "source_file": "BOU_2006_10_0854.txt",
-      "similarity": 0.4452197551727295,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-05-14T09:56Z",
-      "source_file": "BOU_2006_14_0956.txt",
-      "similarity": 0.44427889585494995,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-12-25T10:29Z",
-      "source_file": "BOU_2005_25_1029.txt",
-      "similarity": 0.4431721568107605,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-03-16T09:19Z",
-      "source_file": "BOU_2009_16_0919.txt",
-      "similarity": 0.4431111812591553,
+      "similarity": 0.4154529571533203,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.44590210914611816,
-    "n_severe": 7,
+    "severe_fraction": 0.9,
+    "mean_similarity": 0.421696150302887,
+    "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612201725-KBOU-FXUS65-AFDBOU",
-    "afd_time": "2026-12-20T17:25:00Z",
-    "updated": "2026-12-20T18:32:33.688942+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612202125-KBOU-FXUS65-AFDBOU",
+    "afd_time": "2026-12-20T21:25:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }

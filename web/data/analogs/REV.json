@@ -1,78 +1,78 @@
 {
   "office": "REV",
-  "product_id": "202612201038-KREV-FXUS65-AFDREV",
-  "afd_time": "2026-12-20T10:38:00Z",
+  "product_id": "202612202002-KREV-FXUS65-AFDREV",
+  "afd_time": "2026-12-20T20:02:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-20T13:29:09.769166+00:00",
-  "query_preview": "..\n\nA strong, fast moving winter storm remains on track to impact the\nregion starting this afternoon. This system will bring strong \ndamaging winds, rain quickly changing to heavy snow, and very cold\ntemperatures.  \n\nWinds:\n\nOvernight model and ensemble guidance remains unchanged from the\nprior fore",
+  "updated": "2026-12-20T22:31:21.082608+00:00",
+  "query_preview": "..\n\nStrong-damaging winds and winter storm remains on track today.\nBigger changes to the forecast are later in the week when two\nwinter storms arrive from Christmas Eve through December 28\nimpacting holiday travel.\n\nSo far today winds have hit 40-60 mph in foothill and valley\nlocations with canyons ",
   "analogs": [
     {
       "datetime_utc": "2016-08-28T09:39Z",
       "source_file": "REV_2016_28_0939.txt",
-      "similarity": 0.4625798463821411,
+      "similarity": 0.4240078032016754,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-09-16T10:29Z",
+      "source_file": "REV_2007_16_1029.txt",
+      "similarity": 0.35989904403686523,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-08-29T10:16Z",
+      "source_file": "REV_2004_29_1016.txt",
+      "similarity": 0.3560047149658203,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-02-17T11:59Z",
       "source_file": "REV_2011_17_1159.txt",
-      "similarity": 0.3840314447879791,
+      "similarity": 0.3550960421562195,
       "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-09-16T10:29Z",
-      "source_file": "REV_2007_16_1029.txt",
-      "similarity": 0.38143596053123474,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2020-08-16T23:21Z",
-      "source_file": "REV_2020_16_2321.txt",
-      "similarity": 0.37757736444473267,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-11-05T10:29Z",
-      "source_file": "REV_2014_05_1029.txt",
-      "similarity": 0.3752342164516449,
-      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-10-02T10:15Z",
       "source_file": "REV_2016_02_1015.txt",
-      "similarity": 0.37359383702278137,
+      "similarity": 0.3449058532714844,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-08-29T10:16Z",
-      "source_file": "REV_2004_29_1016.txt",
-      "similarity": 0.3726201355457306,
+      "datetime_utc": "2014-11-05T10:29Z",
+      "source_file": "REV_2014_05_1029.txt",
+      "similarity": 0.34356454014778137,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2020-08-16T23:21Z",
+      "source_file": "REV_2020_16_2321.txt",
+      "similarity": 0.3426326811313629,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-08-20T08:48Z",
+      "source_file": "REV_2016_20_0848.txt",
+      "similarity": 0.3410017490386963,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2022-02-03T20:42Z",
       "source_file": "REV_2022_03_2042.txt",
-      "similarity": 0.36689212918281555,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-08-20T08:48Z",
-      "source_file": "REV_2016_20_0848.txt",
-      "similarity": 0.36083489656448364,
+      "similarity": 0.33263111114501953,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2008-03-17T22:37Z",
       "source_file": "REV_2008_17_2237_1.txt",
-      "similarity": 0.35658955574035645,
+      "similarity": 0.32176727056503296,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.2,
-    "mean_similarity": 0.38113893866539,
+    "mean_similarity": 0.3521510809659958,
     "n_severe": 2,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612201038-KREV-FXUS65-AFDREV",
-    "afd_time": "2026-12-20T10:38:00Z",
-    "updated": "2026-12-20T13:29:09.769166+00:00"
+    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
+    "product_id": "202612202002-KREV-FXUS65-AFDREV",
+    "afd_time": "2026-12-20T20:02:00Z",
+    "updated": "2026-12-20T22:31:21.082608+00:00"
   }
 }
