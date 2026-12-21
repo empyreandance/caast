@@ -1,91 +1,91 @@
 {
   "office": "SJU",
-  "product_id": "202612061702-TJSJ-FXCA62-AFDSJU",
-  "afd_time": "2026-12-06T17:02:00Z",
-  "section_type": "long_term",
-  "updated": "2026-12-07T01:56:49.700585+00:00",
-  "query_preview": "...KML \nKEY MESSAGES/MARINE/BEACH FORECAST/AVIATION...MMC",
+  "product_id": "202612210609-TJSJ-FXCA62-AFDSJU",
+  "afd_time": "2026-12-21T06:09:00Z",
+  "section_type": "extended",
+  "updated": "2026-12-21T09:06:52.415051+00:00",
+  "query_preview": "Conditions slightly improve by Wednesday night into \nThursday, but are expected to become hazardous Friday onward once \nagain.",
   "analogs": [
-    {
-      "datetime_utc": "2009-03-28T17:44Z",
-      "source_file": "SJU_2009_28_1744.txt",
-      "similarity": 0.4270224869251251,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2010-09-02T00:54Z",
       "source_file": "SJU_2010_02_0054.txt",
-      "similarity": 0.41783106327056885,
+      "similarity": 0.45922327041625977,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-05-18T16:28Z",
-      "source_file": "SJU_2013_18_1628.txt",
-      "similarity": 0.4137989282608032,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-08-06T19:13Z",
-      "source_file": "SJU_2011_06_1913.txt",
-      "similarity": 0.4065648913383484,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-08-07T02:42Z",
-      "source_file": "SJU_2011_07_0242.txt",
-      "similarity": 0.4065648913383484,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-03-09T07:32Z",
-      "source_file": "SJU_2009_09_0732.txt",
-      "similarity": 0.4021310806274414,
+      "datetime_utc": "2009-03-28T17:44Z",
+      "source_file": "SJU_2009_28_1744.txt",
+      "similarity": 0.43027186393737793,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2023-01-03T09:32Z",
-      "source_file": "SJU_2023_03_0932.txt",
-      "similarity": 0.39962145686149597,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2023-01-03T15:06Z",
-      "source_file": "SJU_2023_03_1506.txt",
-      "similarity": 0.39962145686149597,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-12-30T13:57Z",
-      "source_file": "SJU_2011_30_1357.txt",
-      "similarity": 0.39651986956596375,
+      "datetime_utc": "2010-03-03T07:37Z",
+      "source_file": "SJU_2010_03_0737.txt",
+      "similarity": 0.40136265754699707,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2023-04-16T01:22Z",
       "source_file": "SJU_2023_16_0122.txt",
-      "similarity": 0.3922049403190613,
+      "similarity": 0.40120795369148254,
       "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-04-29T02:03Z",
+      "source_file": "SJU_2013_29_0203.txt",
+      "similarity": 0.38960549235343933,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-27T19:07Z",
+      "source_file": "SJU_2012_27_1907.txt",
+      "similarity": 0.3654709756374359,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-07-29T15:26Z",
+      "source_file": "SJU_2013_29_1526.txt",
+      "similarity": 0.3650953769683838,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-07-05T20:43Z",
+      "source_file": "SJU_2018_05_2043.txt",
+      "similarity": 0.36265015602111816,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-11-21T18:24Z",
+      "source_file": "SJU_2012_21_1824.txt",
+      "similarity": 0.3594154417514801,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-12-10T19:59Z",
+      "source_file": "SJU_2022_10_1959.txt",
+      "similarity": 0.3585571050643921,
+      "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4061881065368652,
-    "n_severe": 3,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.38928602933883666,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612061702-TJSJ-FXCA62-AFDSJU",
-    "afd_time": "2026-12-06T17:02:00Z",
-    "updated": "2026-12-07T01:56:49.700585+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612210609-TJSJ-FXCA62-AFDSJU",
+    "afd_time": "2026-12-21T06:09:00Z",
+    "updated": "2026-12-21T09:06:52.415051+00:00"
   }
 }

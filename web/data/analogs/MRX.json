@@ -1,91 +1,91 @@
 {
   "office": "MRX",
-  "product_id": "202612202302-KMRX-FXUS64-AFDMRX-AAA",
-  "afd_time": "2026-12-20T23:02:00Z",
+  "product_id": "202612210530-KMRX-FXUS64-AFDMRX",
+  "afd_time": "2026-12-21T05:30:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-21T02:14:59.497868+00:00",
-  "query_preview": "..\nIssued at 1253 PM EST Sun Dec 20 2026\n\nLongwave ridging currently encompasses the entire CONUS and will \nuntil a trough enters the PNW tonight, which will be the focus of\nour weather for Christmas week. Until then, surface high pressure\nwill dominate overhead and eventually shift east. This will\n",
+  "updated": "2026-12-21T09:06:52.415051+00:00",
+  "query_preview": "..\nIssued at 1226 AM EST Mon Dec 21 2026\n\nIn the upper levels, a strong ridge will be over the Central U.S. \ntoday and a trough will be over the Northeast. At the surface, high \npressure remains over the Southeast. Today will be dry, sunny and \nwarmer with highs in the 50s throughout the Tennessee V",
   "analogs": [
+    {
+      "datetime_utc": "2004-06-02T22:34Z",
+      "source_file": "MRX_2004_02_2234.txt",
+      "similarity": 0.46805340051651,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-09-24T18:05Z",
+      "source_file": "MRX_2007_24_1805.txt",
+      "similarity": 0.44669705629348755,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-09-25T00:58Z",
+      "source_file": "MRX_2007_25_0058.txt",
+      "similarity": 0.44669705629348755,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-08-12T08:10Z",
+      "source_file": "MRX_2007_12_0810.txt",
+      "similarity": 0.43518203496932983,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-08-12T15:27Z",
+      "source_file": "MRX_2007_12_1527.txt",
+      "similarity": 0.43518203496932983,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2019-09-29T07:34Z",
       "source_file": "MRX_2019_29_0734.txt",
-      "similarity": 0.4064781069755554,
+      "similarity": 0.4337235987186432,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-09-27T06:59Z",
       "source_file": "MRX_2014_27_0659.txt",
-      "similarity": 0.4007663130760193,
+      "similarity": 0.43345338106155396,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-06-24T19:18Z",
       "source_file": "MRX_2016_24_1918.txt",
-      "similarity": 0.3964686691761017,
+      "similarity": 0.4315766394138336,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-06-22T19:03Z",
-      "source_file": "MRX_2018_22_1903.txt",
-      "similarity": 0.3861026167869568,
+      "datetime_utc": "2017-05-06T07:32Z",
+      "source_file": "MRX_2017_06_0732.txt",
+      "similarity": 0.43055933713912964,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-06-22T19:03Z",
-      "source_file": "MRX_2018_22_1903_1.txt",
-      "similarity": 0.3861026167869568,
-      "label": "severe_wind",
+      "datetime_utc": "2010-07-23T08:38Z",
+      "source_file": "MRX_2010_23_0838.txt",
+      "similarity": 0.42935478687286377,
+      "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2016-08-21T18:48Z",
-      "source_file": "MRX_2016_21_1848.txt",
-      "similarity": 0.38529929518699646,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-05-30T19:12Z",
-      "source_file": "MRX_2015_30_1912.txt",
-      "similarity": 0.38447386026382446,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-06-21T19:23Z",
-      "source_file": "MRX_2015_21_1923.txt",
-      "similarity": 0.38245123624801636,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2016-06-16T07:54Z",
-      "source_file": "MRX_2016_16_0754.txt",
-      "similarity": 0.38169047236442566,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-10-26T19:09Z",
-      "source_file": "MRX_2005_26_1909.txt",
-      "similarity": 0.3794786334037781,
-      "label": "quiet",
-      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.3889311820268631,
-    "n_severe": 9,
+    "severe_fraction": 1.0,
+    "mean_similarity": 0.4390479326248169,
+    "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612202302-KMRX-FXUS64-AFDMRX-AAA",
-    "afd_time": "2026-12-20T23:02:00Z",
-    "updated": "2026-12-21T02:14:59.497868+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612210530-KMRX-FXUS64-AFDMRX",
+    "afd_time": "2026-12-21T05:30:00Z",
+    "updated": "2026-12-21T09:06:52.415051+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "BOX",
-  "product_id": "202612202338-KBOX-FXUS61-AFDBOX",
-  "afd_time": "2026-12-20T23:38:00Z",
+  "product_id": "202612210608-KBOX-FXUS61-AFDBOX",
+  "afd_time": "2026-12-21T06:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-21T02:14:59.497868+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...A clipper system brings some light snow to\ninterior MA this afternoon into Monday morning. Gusty winds \nfollow on Monday.\n\nNot much change to the overall synoptic forecast tonight into\nMonday. A clipper moves across northern New England tonight and\nMonday, swinging its associated ",
+  "updated": "2026-12-21T09:06:52.415051+00:00",
+  "query_preview": "..\n\nKEY MESSAGE 1...A clipper system brings some light snow to interior \nMA early this morning followed by gusty west winds. \n\nRegional radar shows some initial light returns over SNE early this \nmorning though we've yet to see precip making it to the ground \noutside of upstate NY. Bufkit soundings ",
   "analogs": [
-    {
-      "datetime_utc": "2019-09-15T11:00Z",
-      "source_file": "BOX_2019_15_1100.txt",
-      "similarity": 0.38437721133232117,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2019-09-15T09:01Z",
       "source_file": "BOX_2019_15_0901.txt",
-      "similarity": 0.38437721133232117,
+      "similarity": 0.41093897819519043,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-06-28T07:44Z",
-      "source_file": "BOX_2009_28_0744.txt",
-      "similarity": 0.381348192691803,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-28T01:44Z",
-      "source_file": "BOX_2009_28_0144.txt",
-      "similarity": 0.381348192691803,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-27T22:11Z",
-      "source_file": "BOX_2009_27_2211.txt",
-      "similarity": 0.381348192691803,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-27T19:37Z",
-      "source_file": "BOX_2009_27_1937.txt",
-      "similarity": 0.381348192691803,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2019-09-15T11:00Z",
+      "source_file": "BOX_2019_15_1100.txt",
+      "similarity": 0.41093897819519043,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2004-07-20T07:05Z",
       "source_file": "BOX_2004_20_0705.txt",
-      "similarity": 0.37826669216156006,
+      "similarity": 0.39848577976226807,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-07-20T09:10Z",
       "source_file": "BOX_2004_20_0910.txt",
-      "similarity": 0.37826669216156006,
+      "similarity": 0.39848577976226807,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-06-03T20:17Z",
-      "source_file": "BOX_2009_03_2017.txt",
-      "similarity": 0.3774871826171875,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-08-06T19:22Z",
-      "source_file": "BOX_2005_06_1922.txt",
-      "similarity": 0.37613219022750854,
+      "datetime_utc": "2009-06-28T07:44Z",
+      "source_file": "BOX_2009_28_0744.txt",
+      "similarity": 0.39841175079345703,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-27T22:11Z",
+      "source_file": "BOX_2009_27_2211.txt",
+      "similarity": 0.39841175079345703,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-28T01:44Z",
+      "source_file": "BOX_2009_28_0144.txt",
+      "similarity": 0.39841175079345703,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-06-27T19:37Z",
+      "source_file": "BOX_2009_27_1937.txt",
+      "similarity": 0.39841175079345703,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-10-22T19:42Z",
+      "source_file": "BOX_2004_22_1942.txt",
+      "similarity": 0.3981342017650604,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-10-23T01:54Z",
+      "source_file": "BOX_2004_23_0154.txt",
+      "similarity": 0.3981342017650604,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.38042999505996705,
-    "n_severe": 5,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.4008764922618866,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612202338-KBOX-FXUS61-AFDBOX",
-    "afd_time": "2026-12-20T23:38:00Z",
-    "updated": "2026-12-21T02:14:59.497868+00:00"
+    "reason": "top-10 mean similarity 0.40 below confidence floor 0.7",
+    "product_id": "202612210608-KBOX-FXUS61-AFDBOX",
+    "afd_time": "2026-12-21T06:08:00Z",
+    "updated": "2026-12-21T09:06:52.415051+00:00"
   }
 }
