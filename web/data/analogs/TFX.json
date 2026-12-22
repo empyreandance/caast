@@ -1,91 +1,91 @@
 {
   "office": "TFX",
-  "product_id": "202612220533-KTFX-FXUS65-AFDTFX",
-  "afd_time": "2026-12-22T05:33:00Z",
+  "product_id": "202612221051-KTFX-FXUS65-AFDTFX",
+  "afd_time": "2026-12-22T10:51:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-22T09:01:50.712868+00:00",
-  "query_preview": "..\n/Issued 504 PM MST Mon Dec 21 2026/ \n\n - Meteorological Overview: \nA low pressure system is currently \nmoving across Montana with most of the frontal passage associated \nsnow squalls and showers having departed the CWA. Northwesterly cold \nair advection is spilling down from Alberta on the backsi",
+  "updated": "2026-12-22T16:54:14.070002+00:00",
+  "query_preview": "..\n\n - Meteorological Overview:\nA cold upper level trof is moving across the Rockies today. With\nvery cold air aloft, the airmass remains a bit unstable, resulting\nin scattered light snow showers across the CWA today. Overall snow\naccumulations today will generally be less than an inch at lower\nelev",
   "analogs": [
     {
-      "datetime_utc": "2004-02-28T03:39Z",
-      "source_file": "TFX_2004_28_0339.txt",
-      "similarity": 0.3654553294181824,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-02-27T21:22Z",
-      "source_file": "TFX_2004_27_2122.txt",
-      "similarity": 0.35970935225486755,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-08-21T05:55Z",
-      "source_file": "TFX_2015_21_0555.txt",
-      "similarity": 0.34674209356307983,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-08-20T23:40Z",
-      "source_file": "TFX_2015_20_2340.txt",
-      "similarity": 0.34674209356307983,
+      "datetime_utc": "2015-08-21T03:22Z",
+      "source_file": "TFX_2015_21_0322.txt",
+      "similarity": 0.3487599492073059,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-08-20T21:54Z",
       "source_file": "TFX_2015_20_2154_1.txt",
-      "similarity": 0.34674209356307983,
+      "similarity": 0.3487599492073059,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2015-08-21T03:22Z",
-      "source_file": "TFX_2015_21_0322.txt",
-      "similarity": 0.34674209356307983,
+      "datetime_utc": "2015-08-20T23:40Z",
+      "source_file": "TFX_2015_20_2340.txt",
+      "similarity": 0.3487599492073059,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-07-21T23:51Z",
-      "source_file": "TFX_2018_21_2351.txt",
-      "similarity": 0.3416725993156433,
+      "datetime_utc": "2015-08-21T05:55Z",
+      "source_file": "TFX_2015_21_0555.txt",
+      "similarity": 0.3487599492073059,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-04-09T03:11Z",
+      "source_file": "TFX_2011_09_0311.txt",
+      "similarity": 0.3468043804168701,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-07-22T03:06Z",
-      "source_file": "TFX_2018_22_0306.txt",
-      "similarity": 0.3416725993156433,
+      "datetime_utc": "2011-04-09T00:06Z",
+      "source_file": "TFX_2011_09_0006.txt",
+      "similarity": 0.3468043804168701,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-07-22T05:47Z",
-      "source_file": "TFX_2018_22_0547.txt",
-      "similarity": 0.3416725993156433,
+      "datetime_utc": "2011-04-09T05:01Z",
+      "source_file": "TFX_2011_09_0501.txt",
+      "similarity": 0.3468043804168701,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-07-21T20:47Z",
-      "source_file": "TFX_2018_21_2047.txt",
-      "similarity": 0.3416725993156433,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2011-12-02T04:29Z",
+      "source_file": "TFX_2011_02_0429.txt",
+      "similarity": 0.34539279341697693,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-12-01T21:33Z",
+      "source_file": "TFX_2011_01_2133.txt",
+      "similarity": 0.34539279341697693,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-12-01T23:56Z",
+      "source_file": "TFX_2011_01_2356.txt",
+      "similarity": 0.34539279341697693,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.34788234531879425,
-    "n_severe": 4,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.34716313183307645,
+    "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
-    "product_id": "202612220533-KTFX-FXUS65-AFDTFX",
-    "afd_time": "2026-12-22T05:33:00Z",
-    "updated": "2026-12-22T09:01:50.712868+00:00"
+    "product_id": "202612221051-KTFX-FXUS65-AFDTFX",
+    "afd_time": "2026-12-22T10:51:00Z",
+    "updated": "2026-12-22T16:54:14.070002+00:00"
   }
 }
