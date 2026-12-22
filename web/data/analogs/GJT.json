@@ -1,78 +1,78 @@
 {
   "office": "GJT",
-  "product_id": "202612210555-KGJT-FXUS65-AFDGJT",
-  "afd_time": "2026-12-21T05:55:00Z",
+  "product_id": "202612212352-KGJT-FXUS65-AFDGJT",
+  "afd_time": "2026-12-21T23:52:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-21T09:06:52.415051+00:00",
-  "query_preview": "..\nIssued at 1054 PM MST Sun Dec 20 2026\n\nWINTER WEATHER IMPACTS EXPECTED MONDAY AND TUESDAY:\n\nThe first day of winter may not feel like it but the second day \ncertainly will. Strong prefrontal flow ahead of an approaching \ncold storm system will bring gusty winds and erode the valley \ninversions to",
+  "updated": "2026-12-22T01:33:08.316219+00:00",
+  "query_preview": "..\nIssued at 941 AM MST Mon Dec 21 2026\n\nWINTER WEATHER IMPACTS EXPECTED THROUGH TUESDAY:\n\nA deep upper-level trough and accompanying strong cold front will \nmove across the region from this afternoon into Tuesday, bringing \nwidespread snowfall and gusty winds. While southwesterly flow is \nkeeping d",
   "analogs": [
     {
-      "datetime_utc": "2017-11-06T05:57Z",
-      "source_file": "GJT_2017_06_0557.txt",
-      "similarity": 0.37604743242263794,
+      "datetime_utc": "2017-06-14T05:27Z",
+      "source_file": "GJT_2017_14_0527.txt",
+      "similarity": 0.38896721601486206,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-06-13T19:52Z",
+      "source_file": "GJT_2017_13_1952.txt",
+      "similarity": 0.38896721601486206,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-10-26T17:41Z",
+      "source_file": "GJT_2018_26_1741.txt",
+      "similarity": 0.38205015659332275,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-11-05T22:56Z",
-      "source_file": "GJT_2017_05_2256.txt",
-      "similarity": 0.37604743242263794,
+      "datetime_utc": "2018-10-26T08:26Z",
+      "source_file": "GJT_2018_26_0826.txt",
+      "similarity": 0.38205015659332275,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-11-05T23:39Z",
       "source_file": "GJT_2017_05_2339.txt",
-      "similarity": 0.37604743242263794,
+      "similarity": 0.3806784749031067,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-06-13T19:52Z",
-      "source_file": "GJT_2017_13_1952.txt",
-      "similarity": 0.3718140721321106,
-      "label": "quiet",
+      "datetime_utc": "2017-11-05T22:56Z",
+      "source_file": "GJT_2017_05_2256.txt",
+      "similarity": 0.3806784749031067,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-06-14T05:27Z",
-      "source_file": "GJT_2017_14_0527.txt",
-      "similarity": 0.3718140721321106,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2017-11-06T05:57Z",
+      "source_file": "GJT_2017_06_0557.txt",
+      "similarity": 0.3806784749031067,
+      "label": "winter",
+      "is_severe": false
     },
     {
       "datetime_utc": "2023-01-24T17:33Z",
       "source_file": "GJT_2023_24_1733.txt",
-      "similarity": 0.3701671361923218,
+      "similarity": 0.37989822030067444,
       "label": "winter",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-01-19T04:38Z",
-      "source_file": "GJT_2014_19_0438.txt",
-      "similarity": 0.3678562641143799,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-01-18T20:50Z",
-      "source_file": "GJT_2014_18_2050.txt",
-      "similarity": 0.3678562641143799,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-08-12T20:33Z",
-      "source_file": "GJT_2013_12_2033.txt",
-      "similarity": 0.3656125068664551,
-      "label": "severe_wind",
-      "is_severe": true
     },
     {
       "datetime_utc": "2013-08-13T04:35Z",
       "source_file": "GJT_2013_13_0435.txt",
-      "similarity": 0.3656125068664551,
+      "similarity": 0.3790137767791748,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2013-08-13T02:30Z",
+      "source_file": "GJT_2013_13_0230.txt",
+      "similarity": 0.3790137767791748,
       "label": "severe_wind",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.3,
-    "mean_similarity": 0.3708875119686127,
+    "mean_similarity": 0.3821995943784714,
     "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612210555-KGJT-FXUS65-AFDGJT",
-    "afd_time": "2026-12-21T05:55:00Z",
-    "updated": "2026-12-21T09:06:52.415051+00:00"
+    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
+    "product_id": "202612212352-KGJT-FXUS65-AFDGJT",
+    "afd_time": "2026-12-21T23:52:00Z",
+    "updated": "2026-12-22T01:33:08.316219+00:00"
   }
 }
