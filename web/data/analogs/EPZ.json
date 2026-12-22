@@ -1,91 +1,91 @@
 {
   "office": "EPZ",
-  "product_id": "202612221345-KEPZ-FXUS64-AFDEPZ",
-  "afd_time": "2026-12-22T13:45:00Z",
-  "section_type": "discussion",
-  "updated": "2026-12-22T16:54:14.070002+00:00",
-  "query_preview": "..\nIssued at 1045 PM MST Mon Dec 21 2026\n\nWe will have active weather for the next 36 to 48 hours as a\nstrong winter storm system moves across the region, bringing\nstrong winds, lowland rain and heavy snow to area mountains.\nCurrently the upper level trough was dropping to the southeast \nthrough the",
+  "product_id": "202612221737-KEPZ-FXUS64-AFDEPZ",
+  "afd_time": "2026-12-22T17:37:00Z",
+  "section_type": "extended",
+  "updated": "2026-12-22T22:03:41.167437+00:00",
+  "query_preview": "through about the central third of NM with the left-exit \nregion of the UL jet nosing into the Rio Grande Valley. The \nheaviest precip is within this sector, and it will continue to \nmove east, exiting the area later this morning. Heavy snow and \npoor visibility continues into the Sacramento Mountai",
   "analogs": [
     {
-      "datetime_utc": "2007-05-13T21:28Z",
-      "source_file": "EPZ_2007_13_2128.txt",
-      "similarity": 0.4728500247001648,
+      "datetime_utc": "2016-05-18T19:38Z",
+      "source_file": "EPZ_2016_18_1938.txt",
+      "similarity": 0.33019715547561646,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-09-04T17:48Z",
+      "source_file": "EPZ_2020_04_1748.txt",
+      "similarity": 0.3281984031200409,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-12-17T10:17Z",
-      "source_file": "EPZ_2004_17_1017.txt",
-      "similarity": 0.45171141624450684,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-08-12T23:47Z",
-      "source_file": "EPZ_2021_12_2347.txt",
-      "similarity": 0.4396461844444275,
+      "datetime_utc": "2020-09-04T11:43Z",
+      "source_file": "EPZ_2020_04_1143.txt",
+      "similarity": 0.3281984031200409,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2021-08-12T19:46Z",
-      "source_file": "EPZ_2021_12_1946.txt",
-      "similarity": 0.4396461844444275,
+      "datetime_utc": "2020-09-04T09:23Z",
+      "source_file": "EPZ_2020_04_0923.txt",
+      "similarity": 0.3281984031200409,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2021-08-13T05:41Z",
-      "source_file": "EPZ_2021_13_0541_1.txt",
-      "similarity": 0.4396461844444275,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-09-24T10:43Z",
-      "source_file": "EPZ_2012_24_1043.txt",
-      "similarity": 0.4375372529029846,
+      "datetime_utc": "2011-03-29T20:06Z",
+      "source_file": "EPZ_2011_29_2006.txt",
+      "similarity": 0.32751205563545227,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-04-20T09:08Z",
-      "source_file": "EPZ_2009_20_0908.txt",
-      "similarity": 0.43540000915527344,
+      "datetime_utc": "2011-11-07T21:09Z",
+      "source_file": "EPZ_2011_07_2109.txt",
+      "similarity": 0.32716822624206543,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-11-04T10:29Z",
-      "source_file": "EPZ_2017_04_1029.txt",
-      "similarity": 0.4336109459400177,
+      "datetime_utc": "2008-04-20T20:14Z",
+      "source_file": "EPZ_2008_20_2014.txt",
+      "similarity": 0.326438844203949,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-04-11T21:16Z",
-      "source_file": "EPZ_2018_11_2116.txt",
-      "similarity": 0.4319632351398468,
-      "label": "quiet",
+      "datetime_utc": "2018-10-22T21:10Z",
+      "source_file": "EPZ_2018_22_2110.txt",
+      "similarity": 0.32601988315582275,
+      "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2023-06-22T11:21Z",
-      "source_file": "EPZ_2023_22_1121.txt",
-      "similarity": 0.42881542444229126,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2008-02-25T11:13Z",
+      "source_file": "EPZ_2008_25_1113.txt",
+      "similarity": 0.32560890913009644,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-09-24T20:47Z",
+      "source_file": "EPZ_2012_24_2047.txt",
+      "similarity": 0.32493263483047485,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.4410826861858368,
-    "n_severe": 5,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.32724729180336,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612221345-KEPZ-FXUS64-AFDEPZ",
-    "afd_time": "2026-12-22T13:45:00Z",
-    "updated": "2026-12-22T16:54:14.070002+00:00"
+    "reason": "top-10 mean similarity 0.33 below confidence floor 0.7",
+    "product_id": "202612221737-KEPZ-FXUS64-AFDEPZ",
+    "afd_time": "2026-12-22T17:37:00Z",
+    "updated": "2026-12-22T22:03:41.167437+00:00"
   }
 }

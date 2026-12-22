@@ -1,78 +1,78 @@
 {
   "office": "EAX",
-  "product_id": "202612221109-KEAX-FXUS63-AFDEAX",
-  "afd_time": "2026-12-22T11:09:00Z",
+  "product_id": "202612222033-KEAX-FXUS63-AFDEAX",
+  "afd_time": "2026-12-22T20:33:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-22T16:54:14.070002+00:00",
-  "query_preview": "..\nIssued at 332 AM CST Tue Dec 22 2026\n\nGusty conditions have continued well into the overnight hours \nwith several Kansas City metro observations reporting gusts \nabove 30 and even 40 MPH just before 3 AM. The strong southerly \nflow across the region has resulted in overnight temperatures \nseveral",
+  "updated": "2026-12-22T22:03:41.167437+00:00",
+  "query_preview": "..\nIssued at 227 PM CST Tue Dec 22 2026\n\nA dynamic storm system will be moving through the region over the \nnext 24-30 hours with the potential for severe weather this eventing \non the warm side of the system with winter weather expected on the \nback side tonight into Wednesday. A cold front is exte",
   "analogs": [
-    {
-      "datetime_utc": "2014-08-03T20:44Z",
-      "source_file": "EAX_2014_03_2044.txt",
-      "similarity": 0.46412378549575806,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2014-08-03T17:37Z",
       "source_file": "EAX_2014_03_1737.txt",
-      "similarity": 0.46412378549575806,
+      "similarity": 0.4407923221588135,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-05-15T08:11Z",
-      "source_file": "EAX_2024_15_0811.txt",
-      "similarity": 0.45391881465911865,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-05-15T11:35Z",
-      "source_file": "EAX_2024_15_1135.txt",
-      "similarity": 0.45391881465911865,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-05-15T17:40Z",
-      "source_file": "EAX_2024_15_1740.txt",
-      "similarity": 0.45391881465911865,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2016-03-29T09:00Z",
-      "source_file": "EAX_2016_29_0900_2.txt",
-      "similarity": 0.4470808804035187,
+      "datetime_utc": "2014-08-03T20:44Z",
+      "source_file": "EAX_2014_03_2044.txt",
+      "similarity": 0.4407923221588135,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-03-29T18:05Z",
       "source_file": "EAX_2016_29_1805.txt",
-      "similarity": 0.4470808804035187,
+      "similarity": 0.4300088882446289,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-03-29T09:00Z",
+      "source_file": "EAX_2016_29_0900_2.txt",
+      "similarity": 0.4300088882446289,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-03-29T10:59Z",
       "source_file": "EAX_2016_29_1059.txt",
-      "similarity": 0.4470808804035187,
+      "similarity": 0.4300088882446289,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-03-30T09:03Z",
-      "source_file": "EAX_2014_30_0903.txt",
-      "similarity": 0.44496655464172363,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-03-30T17:40Z",
       "source_file": "EAX_2014_30_1740_1.txt",
-      "similarity": 0.44496655464172363,
+      "similarity": 0.4249431788921356,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-03-30T09:03Z",
+      "source_file": "EAX_2014_30_0903.txt",
+      "similarity": 0.4249431788921356,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-03-30T10:54Z",
+      "source_file": "EAX_2014_30_1054.txt",
+      "similarity": 0.4249431788921356,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-05-15T08:11Z",
+      "source_file": "EAX_2024_15_0811.txt",
+      "similarity": 0.42319583892822266,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-05-15T11:35Z",
+      "source_file": "EAX_2024_15_1135.txt",
+      "similarity": 0.42319583892822266,
       "label": "tornado",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 1.0,
-    "mean_similarity": 0.45211797654628755,
+    "mean_similarity": 0.42928325235843656,
     "n_severe": 10,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612221109-KEAX-FXUS63-AFDEAX",
-    "afd_time": "2026-12-22T11:09:00Z",
-    "updated": "2026-12-22T16:54:14.070002+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612222033-KEAX-FXUS63-AFDEAX",
+    "afd_time": "2026-12-22T20:33:00Z",
+    "updated": "2026-12-22T22:03:41.167437+00:00"
   }
 }
