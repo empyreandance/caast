@@ -1,78 +1,78 @@
 {
   "office": "LIX",
-  "product_id": "202612222027-KLIX-FXUS64-AFDLIX",
-  "afd_time": "2026-12-22T20:27:00Z",
+  "product_id": "202612230540-KLIX-FXUS64-AFDLIX",
+  "afd_time": "2026-12-23T05:40:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-22T22:03:41.167437+00:00",
-  "query_preview": "..\n(Friday night through Monday night)\nIssued at 102 PM CST Tue Dec 22 2026\n\nThe long term starts with high pressure in control across the \nregion. Aloft, the flow transitions to a southwesterly direction. \nWithin the flow an H5 impulse is riding northeast within the flow \ntoward the northern Gulf. ",
+  "updated": "2026-12-23T10:15:05.846359+00:00",
+  "query_preview": "..\n(Sunday through Tuesday) \nIssued at 1135 PM CST Tue Dec 22 2026\n\nHigh pressure should control the weather early next week, and the \nlatest GFS has come in line with the earlier ECMWF solutions for \nSunday and early next week with temperatures near or just below \nnormal.",
   "analogs": [
     {
-      "datetime_utc": "2011-02-05T02:40Z",
-      "source_file": "LIX_2011_05_0240.txt",
-      "similarity": 0.7404283285140991,
+      "datetime_utc": "2016-07-24T01:09Z",
+      "source_file": "LIX_2016_24_0109.txt",
+      "similarity": 0.6531499624252319,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-09-19T20:07Z",
-      "source_file": "LIX_2012_19_2007.txt",
-      "similarity": 0.7169038653373718,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2016-07-23T21:04Z",
       "source_file": "LIX_2016_23_2104_1.txt",
-      "similarity": 0.7161208391189575,
+      "similarity": 0.6531499624252319,
       "label": "flood",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-07-24T01:09Z",
-      "source_file": "LIX_2016_24_0109.txt",
-      "similarity": 0.7161208391189575,
+      "datetime_utc": "2011-02-05T02:40Z",
+      "source_file": "LIX_2011_05_0240.txt",
+      "similarity": 0.6446164846420288,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-10-16T09:27Z",
       "source_file": "LIX_2006_16_0927.txt",
-      "similarity": 0.7021875381469727,
+      "similarity": 0.6154364347457886,
       "label": "tornado",
       "is_severe": true
     },
     {
+      "datetime_utc": "2005-02-20T16:44Z",
+      "source_file": "LIX_2005_20_1644.txt",
+      "similarity": 0.5427576899528503,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2004-06-16T08:14Z",
       "source_file": "LIX_2004_16_0814.txt",
-      "similarity": 0.6868801712989807,
+      "similarity": 0.5375482439994812,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2022-09-08T11:15Z",
       "source_file": "LIX_2022_08_1115.txt",
-      "similarity": 0.663748562335968,
+      "similarity": 0.5308645963668823,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2022-09-08T09:47Z",
       "source_file": "LIX_2022_08_0947.txt",
-      "similarity": 0.663748562335968,
+      "similarity": 0.5308645963668823,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-02-20T16:44Z",
-      "source_file": "LIX_2005_20_1644.txt",
-      "similarity": 0.658650279045105,
+      "datetime_utc": "2012-09-19T20:07Z",
+      "source_file": "LIX_2012_19_2007.txt",
+      "similarity": 0.524577260017395,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2021-05-26T16:04Z",
       "source_file": "LIX_2021_26_1604.txt",
-      "similarity": 0.6515346765518188,
+      "similarity": 0.5238831639289856,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.6916323661804199,
+    "mean_similarity": 0.5756848394870758,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.69 below confidence floor 0.7",
-    "product_id": "202612222027-KLIX-FXUS64-AFDLIX",
-    "afd_time": "2026-12-22T20:27:00Z",
-    "updated": "2026-12-22T22:03:41.167437+00:00"
+    "reason": "top-10 mean similarity 0.58 below confidence floor 0.7",
+    "product_id": "202612230540-KLIX-FXUS64-AFDLIX",
+    "afd_time": "2026-12-23T05:40:00Z",
+    "updated": "2026-12-23T10:15:05.846359+00:00"
   }
 }

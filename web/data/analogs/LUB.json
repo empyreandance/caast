@@ -1,91 +1,91 @@
 {
   "office": "LUB",
-  "product_id": "202612222339-KLUB-FXUS64-AFDLUB",
-  "afd_time": "2026-12-22T23:39:00Z",
+  "product_id": "202612230443-KLUB-FXUS64-AFDLUB",
+  "afd_time": "2026-12-23T04:43:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-23T02:30:37.535805+00:00",
-  "query_preview": "..\n(Wednesday night through next Monday)\nIssued at 1111 AM CST Tue Dec 22 2026\n\nCold temperatures can be expected Wednesday night, with lows in the \nmid teens to low 20s on the Caprock, and low to mid 20s off the \nCaprock. As the upper-level trough axis moves off to the east, \nmodeling is picking up",
+  "updated": "2026-12-23T10:15:05.846359+00:00",
+  "query_preview": "..\n(Thursday night through next Tuesday)\nIssued at 1034 PM CST Tue Dec 22 2026\n\nMoving into Thursday, the area will begin to experience a rise in \n500 mb geopotential heights and a weakening of gradients at that \nlevel. This upper level ridging along with a shift to westerly winds \nwill support a wa",
   "analogs": [
-    {
-      "datetime_utc": "2024-04-23T23:22Z",
-      "source_file": "LUB_2024_23_2322_1.txt",
-      "similarity": 0.5213374495506287,
-      "label": "tornado",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2018-12-10T20:42Z",
       "source_file": "LUB_2018_10_2042.txt",
-      "similarity": 0.5207376480102539,
+      "similarity": 0.4876149594783783,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-04-05T21:00Z",
-      "source_file": "LUB_2007_05_2100_1.txt",
-      "similarity": 0.5161417722702026,
+      "datetime_utc": "2024-04-23T23:22Z",
+      "source_file": "LUB_2024_23_2322_1.txt",
+      "similarity": 0.48344889283180237,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-07-16T09:00Z",
+      "source_file": "LUB_2006_16_0900.txt",
+      "similarity": 0.480052649974823,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-04-23T21:13Z",
+      "source_file": "LUB_2008_23_2113.txt",
+      "similarity": 0.4777025878429413,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-11-10T05:51Z",
       "source_file": "LUB_2016_10_0551.txt",
-      "similarity": 0.5157769322395325,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-11-09T23:43Z",
-      "source_file": "LUB_2016_09_2343.txt",
-      "similarity": 0.5157769322395325,
+      "similarity": 0.47690683603286743,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-11-09T21:43Z",
       "source_file": "LUB_2016_09_2143.txt",
-      "similarity": 0.5157769322395325,
+      "similarity": 0.47690683603286743,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2021-01-17T17:25Z",
-      "source_file": "LUB_2021_17_1725_1.txt",
-      "similarity": 0.512150764465332,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-01-17T11:11Z",
-      "source_file": "LUB_2021_17_1111.txt",
-      "similarity": 0.512150764465332,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-01-17T09:19Z",
-      "source_file": "LUB_2021_17_0919.txt",
-      "similarity": 0.512150764465332,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-10-25T17:47Z",
-      "source_file": "LUB_2016_25_1747.txt",
-      "similarity": 0.5107883214950562,
+      "datetime_utc": "2016-11-09T23:43Z",
+      "source_file": "LUB_2016_09_2343.txt",
+      "similarity": 0.47690683603286743,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-03-04T17:25Z",
+      "source_file": "LUB_2016_04_1725.txt",
+      "similarity": 0.47195538878440857,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-03-04T09:03Z",
+      "source_file": "LUB_2016_04_0903.txt",
+      "similarity": 0.47195538878440857,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2016-03-04T11:29Z",
+      "source_file": "LUB_2016_04_1129.txt",
+      "similarity": 0.47195538878440857,
+      "label": "severe_hail",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.5152788281440734,
-    "n_severe": 3,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.4775405764579773,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
-    "product_id": "202612222339-KLUB-FXUS64-AFDLUB",
-    "afd_time": "2026-12-22T23:39:00Z",
-    "updated": "2026-12-23T02:30:37.535805+00:00"
+    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
+    "product_id": "202612230443-KLUB-FXUS64-AFDLUB",
+    "afd_time": "2026-12-23T04:43:00Z",
+    "updated": "2026-12-23T10:15:05.846359+00:00"
   }
 }

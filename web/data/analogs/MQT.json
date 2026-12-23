@@ -1,91 +1,91 @@
 {
   "office": "MQT",
-  "product_id": "202612222322-KMQT-FXUS63-AFDMQT",
-  "afd_time": "2026-12-22T23:22:00Z",
+  "product_id": "202612230739-KMQT-FXUS63-AFDMQT",
+  "afd_time": "2026-12-23T07:39:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-23T02:30:37.535805+00:00",
-  "query_preview": "..\nIssued at 357 PM EST Tue Dec 22 2026\n\nEarly afternoon water vapor imagery shows a trough near El Paso and \na closed low in southern SK, with moisture streaming NEwd ahead of \nthese features on strong SW midlevel flow. Advanced Layer \nPrecipitable Water imagery shows Gulf moisture streaming northw",
+  "updated": "2026-12-23T10:15:05.846359+00:00",
+  "query_preview": "..\nIssued at 238 AM EST Wed Dec 23 2026\n\nEarly morning water vapor imagery and RAP analysis feature a \nshortwave tracking northward into the Central Plains, and a closed \nlow over Manitoba that is extending troughing into the Northern \nPlains. A strong zonal upper level jet core is stretching across",
   "analogs": [
     {
       "datetime_utc": "2011-10-12T05:24Z",
       "source_file": "MQT_2011_12_0524.txt",
-      "similarity": 0.3854551315307617,
+      "similarity": 0.3645744025707245,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2011-10-11T20:14Z",
       "source_file": "MQT_2011_11_2014.txt",
-      "similarity": 0.3854551315307617,
+      "similarity": 0.3645744025707245,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-30T19:53Z",
-      "source_file": "MQT_2004_30_1953.txt",
-      "similarity": 0.3663165867328644,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2016-09-03T08:48Z",
       "source_file": "MQT_2016_03_0848_1.txt",
-      "similarity": 0.36243927478790283,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-09-30T23:13Z",
-      "source_file": "MQT_2017_30_2313.txt",
-      "similarity": 0.36221563816070557,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-10-01T09:13Z",
-      "source_file": "MQT_2017_01_0913.txt",
-      "similarity": 0.36221563816070557,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-09-30T19:24Z",
-      "source_file": "MQT_2017_30_1924.txt",
-      "similarity": 0.36221563816070557,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-09-30T18:21Z",
-      "source_file": "MQT_2017_30_1821.txt",
-      "similarity": 0.36221563816070557,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-07-07T20:43Z",
-      "source_file": "MQT_2010_07_2043.txt",
-      "similarity": 0.3558068573474884,
+      "similarity": 0.34854578971862793,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-07-08T07:15Z",
       "source_file": "MQT_2010_08_0715.txt",
-      "similarity": 0.3558068573474884,
+      "similarity": 0.34264063835144043,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-07T20:43Z",
+      "source_file": "MQT_2010_07_2043.txt",
+      "similarity": 0.34264063835144043,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-06-30T19:53Z",
+      "source_file": "MQT_2004_30_1953.txt",
+      "similarity": 0.3416905999183655,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-08-17T05:01Z",
+      "source_file": "MQT_2018_17_0501.txt",
+      "similarity": 0.3389471173286438,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-08-16T22:31Z",
+      "source_file": "MQT_2018_16_2231.txt",
+      "similarity": 0.3389471173286438,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-08-16T20:21Z",
+      "source_file": "MQT_2018_16_2021.txt",
+      "similarity": 0.3389471173286438,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-08-16T19:40Z",
+      "source_file": "MQT_2018_16_1940.txt",
+      "similarity": 0.3389471173286438,
+      "label": "severe_hail",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.366014239192009,
+    "mean_similarity": 0.34604549407958984,
     "n_severe": 9,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612222322-KMQT-FXUS63-AFDMQT",
-    "afd_time": "2026-12-22T23:22:00Z",
-    "updated": "2026-12-23T02:30:37.535805+00:00"
+    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
+    "product_id": "202612230739-KMQT-FXUS63-AFDMQT",
+    "afd_time": "2026-12-23T07:39:00Z",
+    "updated": "2026-12-23T10:15:05.846359+00:00"
   }
 }
