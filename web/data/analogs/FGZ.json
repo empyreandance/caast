@@ -1,91 +1,91 @@
 {
   "office": "FGZ",
-  "product_id": "202612230724-KFGZ-FXUS65-AFDFGZ",
-  "afd_time": "2026-12-23T07:24:00Z",
+  "product_id": "202612231945-KFGZ-FXUS65-AFDFGZ",
+  "afd_time": "2026-12-23T19:45:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-23T10:15:05.846359+00:00",
-  "query_preview": "..Today and Thursday...Cold temperature remain today \nafter a very cold start this morning, thanks to very dry air and \nfresh snowpack over the higher terrain. Afternoon highs are expected\nto largely remain in the 10s F to 20s F over the higher terrain \nand 30s F to 40s F in the lower elevations. Br",
+  "updated": "2026-12-23T23:06:06.769160+00:00",
+  "query_preview": "..Breezy north to northwest winds will continue \nthrough the afternoon hours and then ease this evening and become \nlight for most locations tonight. Wind chills this afternoon will be \nin the single digits to around 10F in the higher terrain and around \n20-40F in the lower elevations, with actual a",
   "analogs": [
     {
-      "datetime_utc": "2008-12-28T03:36Z",
-      "source_file": "FGZ_2008_28_0336.txt",
-      "similarity": 0.4089282155036926,
-      "label": "winter",
+      "datetime_utc": "2017-03-21T22:12Z",
+      "source_file": "FGZ_2017_21_2212.txt",
+      "similarity": 0.3431103825569153,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2020-03-28T11:22Z",
+      "source_file": "FGZ_2020_28_1122_1.txt",
+      "similarity": 0.34208106994628906,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-02-29T16:12Z",
-      "source_file": "FGZ_2016_29_1612.txt",
-      "similarity": 0.40750622749328613,
+      "datetime_utc": "2015-08-23T16:47Z",
+      "source_file": "FGZ_2015_23_1647.txt",
+      "similarity": 0.33933234214782715,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2017-11-02T16:09Z",
-      "source_file": "FGZ_2017_02_1609.txt",
-      "similarity": 0.4075056314468384,
+      "datetime_utc": "2012-11-24T09:30Z",
+      "source_file": "FGZ_2012_24_0930.txt",
+      "similarity": 0.33728447556495667,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-11-02T10:19Z",
-      "source_file": "FGZ_2017_02_1019.txt",
-      "similarity": 0.4075056314468384,
+      "datetime_utc": "2012-11-24T03:15Z",
+      "source_file": "FGZ_2012_24_0315.txt",
+      "similarity": 0.33728447556495667,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2022-02-03T21:36Z",
-      "source_file": "FGZ_2022_03_2136.txt",
-      "similarity": 0.40688270330429077,
+      "datetime_utc": "2017-09-28T17:22Z",
+      "source_file": "FGZ_2017_28_1722.txt",
+      "similarity": 0.3369666039943695,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-01-16T04:00Z",
+      "source_file": "FGZ_2008_16_0400.txt",
+      "similarity": 0.33595359325408936,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-03-29T11:24Z",
-      "source_file": "FGZ_2020_29_1124_1.txt",
-      "similarity": 0.4060899615287781,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2015-05-04T17:18Z",
+      "source_file": "FGZ_2015_04_1718.txt",
+      "similarity": 0.3357849717140198,
+      "label": "severe_hail",
+      "is_severe": true
     },
     {
       "datetime_utc": "2005-12-17T04:09Z",
       "source_file": "FGZ_2005_17_0409.txt",
-      "similarity": 0.40588974952697754,
+      "similarity": 0.33436065912246704,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-10-24T16:07Z",
-      "source_file": "FGZ_2019_24_1607.txt",
-      "similarity": 0.4058694541454315,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-10-24T10:45Z",
-      "source_file": "FGZ_2019_24_1045.txt",
-      "similarity": 0.4058694541454315,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-12-11T10:11Z",
-      "source_file": "FGZ_2019_11_1011.txt",
-      "similarity": 0.4056030809879303,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2015-10-11T04:21Z",
+      "source_file": "FGZ_2015_11_0421.txt",
+      "similarity": 0.3338988125324249,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.40676501095294954,
-    "n_severe": 1,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.33760573863983157,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612230724-KFGZ-FXUS65-AFDFGZ",
-    "afd_time": "2026-12-23T07:24:00Z",
-    "updated": "2026-12-23T10:15:05.846359+00:00"
+    "reason": "top-10 mean similarity 0.34 below confidence floor 0.7",
+    "product_id": "202612231945-KFGZ-FXUS65-AFDFGZ",
+    "afd_time": "2026-12-23T19:45:00Z",
+    "updated": "2026-12-23T23:06:06.769160+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "PDT",
-  "product_id": "202612230613-KPDT-FXUS66-AFDPDT",
-  "afd_time": "2026-12-23T06:13:00Z",
+  "product_id": "202612232154-KPDT-FXUS66-AFDPDT",
+  "afd_time": "2026-12-23T21:54:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-23T10:15:05.846359+00:00",
-  "query_preview": "..\nA Wind Advisory goes in effect from 1 AM on Thursday to 1 AM on\nFriday for the Grande Ronde Valley and the foothills of the\nBlue Mountains. Likewise, a Winter Weather Advisory goes in\neffect for the east slopes of the Oregon Cascades and the Upper\nSlopes of the Washington Cascades from 10 PM Wedn",
+  "updated": "2026-12-23T23:06:06.769160+00:00",
+  "query_preview": "..Current satellite shows there to be a stratus \nlayer overhead across the entirety of the region. At the \nsurface, temperatures have struggles to increase keeping most of\nthe area with cooler temperatures. Temperatures across the area\nare in the low to mid 30s through the Basin and adjacent \nvalley",
   "analogs": [
+    {
+      "datetime_utc": "2005-01-01T10:25Z",
+      "source_file": "PDT_2005_01_1025.txt",
+      "similarity": 0.4323287308216095,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2020-07-10T09:36Z",
       "source_file": "PDT_2020_10_0936.txt",
-      "similarity": 0.4179459512233734,
+      "similarity": 0.42686861753463745,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2020-07-10T16:42Z",
       "source_file": "PDT_2020_10_1642.txt",
-      "similarity": 0.4179459512233734,
+      "similarity": 0.42686861753463745,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2020-07-10T17:32Z",
       "source_file": "PDT_2020_10_1732.txt",
-      "similarity": 0.4179459512233734,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-01T10:25Z",
-      "source_file": "PDT_2005_01_1025.txt",
-      "similarity": 0.4092986583709717,
+      "similarity": 0.42686861753463745,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-08-19T16:20Z",
       "source_file": "PDT_2006_19_1620.txt",
-      "similarity": 0.40920329093933105,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-08-19T09:29Z",
-      "source_file": "PDT_2006_19_0929.txt",
-      "similarity": 0.40920329093933105,
+      "similarity": 0.42313283681869507,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-08-19T09:30Z",
       "source_file": "PDT_2006_19_0930.txt",
-      "similarity": 0.40920329093933105,
+      "similarity": 0.42313283681869507,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2016-07-30T03:46Z",
-      "source_file": "PDT_2016_30_0346.txt",
-      "similarity": 0.4030081033706665,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2006-08-19T09:29Z",
+      "source_file": "PDT_2006_19_0929.txt",
+      "similarity": 0.42313283681869507,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2016-07-29T21:24Z",
-      "source_file": "PDT_2016_29_2124.txt",
-      "similarity": 0.4030081033706665,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2024-05-23T09:34Z",
+      "source_file": "PDT_2024_23_0934.txt",
+      "similarity": 0.42028576135635376,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2011-08-30T03:34Z",
-      "source_file": "PDT_2011_30_0334.txt",
-      "similarity": 0.4028198719024658,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2024-05-23T15:58Z",
+      "source_file": "PDT_2024_23_1558.txt",
+      "similarity": 0.42028576135635376,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-05-23T17:25Z",
+      "source_file": "PDT_2024_23_1725.txt",
+      "similarity": 0.42028576135635376,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.4099582463502884,
-    "n_severe": 3,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.42431903779506686,
+    "n_severe": 6,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612230613-KPDT-FXUS66-AFDPDT",
-    "afd_time": "2026-12-23T06:13:00Z",
-    "updated": "2026-12-23T10:15:05.846359+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612232154-KPDT-FXUS66-AFDPDT",
+    "afd_time": "2026-12-23T21:54:00Z",
+    "updated": "2026-12-23T23:06:06.769160+00:00"
   }
 }

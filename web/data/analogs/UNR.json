@@ -1,91 +1,92 @@
 {
   "office": "UNR",
-  "product_id": "202612230452-KUNR-FXUS63-AFDUNR",
-  "afd_time": "2026-12-23T04:52:00Z",
+  "product_id": "202612231845-KUNR-FXUS63-AFDUNR",
+  "afd_time": "2026-12-23T18:45:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-23T10:15:05.846359+00:00",
-  "query_preview": "..(This Afternoon Through Monday)\nIssued at 1032 AM MST Tue Dec 22 2026\n\nPhasing upper trough will move through today and support a \nsecondary cold front into the region tonight. Meanwhile a sfc low \nover the western Great Lakes will deepen and support a \nstrengthening pressure gradient to the west ",
+  "updated": "2026-12-23T23:06:06.769160+00:00",
+  "query_preview": "..(This Afternoon Through Tuesday)\nIssued at 1144 AM MST Wed Dec 23 2026\n\nDeep upper trough will move east with western CONUS ridging \nresuming. Cold NW flow will continue this afternoon with winds \ngradually slackening some overnight as the Great Lakes sfc low \nshifts NE. It will remain breezy on t",
   "analogs": [
-    {
-      "datetime_utc": "2009-03-21T16:13Z",
-      "source_file": "UNR_2009_21_1613_1.txt",
-      "similarity": 0.644412636756897,
-      "label": "tornado",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2009-11-06T03:46Z",
       "source_file": "UNR_2009_06_0346.txt",
-      "similarity": 0.6382023692131042,
+      "similarity": 0.7493274211883545,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-12-13T03:20Z",
+      "source_file": "UNR_2008_13_0320.txt",
+      "similarity": 0.7450554370880127,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-12-08T04:37Z",
       "source_file": "UNR_2017_08_0437.txt",
-      "similarity": 0.6147899627685547,
+      "similarity": 0.7277306318283081,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2017-12-08T05:17Z",
       "source_file": "UNR_2017_08_0517.txt",
-      "similarity": 0.6147899627685547,
+      "similarity": 0.7277306318283081,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-07-22T02:44Z",
-      "source_file": "UNR_2009_22_0244.txt",
-      "similarity": 0.5728757381439209,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-08-14T01:42Z",
-      "source_file": "UNR_2006_14_0142.txt",
-      "similarity": 0.5426153540611267,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2004-12-10T10:25Z",
       "source_file": "UNR_2004_10_1025.txt",
-      "similarity": 0.5391407012939453,
+      "similarity": 0.7243646383285522,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-06-13T16:02Z",
       "source_file": "UNR_2006_13_1602.txt",
-      "similarity": 0.525074303150177,
+      "similarity": 0.6921968460083008,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-12-13T03:20Z",
-      "source_file": "UNR_2008_13_0320.txt",
-      "similarity": 0.5211844444274902,
+      "datetime_utc": "2004-10-09T20:57Z",
+      "source_file": "UNR_2004_09_2057.txt",
+      "similarity": 0.6912850141525269,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-12-05T00:09Z",
+      "source_file": "UNR_2013_05_0009.txt",
+      "similarity": 0.6861390471458435,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-11-25T16:20Z",
-      "source_file": "UNR_2005_25_1620.txt",
-      "similarity": 0.5015742778778076,
+      "datetime_utc": "2013-12-04T21:11Z",
+      "source_file": "UNR_2013_04_2111.txt",
+      "similarity": 0.6861390471458435,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2013-12-05T02:02Z",
+      "source_file": "UNR_2013_05_0202.txt",
+      "similarity": 0.6861390471458435,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.5714659750461578,
-    "n_severe": 4,
+    "level": "QUIET",
+    "severe_fraction": 0.1,
+    "mean_similarity": 0.7116107761859893,
+    "base_rate": 0.4636352927317705,
+    "signal_value": -0.36363529273177053,
+    "n_severe": 1,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.57 below confidence floor 0.7",
-    "product_id": "202612230452-KUNR-FXUS63-AFDUNR",
-    "afd_time": "2026-12-23T04:52:00Z",
-    "updated": "2026-12-23T10:15:05.846359+00:00"
+    "product_id": "202612231845-KUNR-FXUS63-AFDUNR",
+    "afd_time": "2026-12-23T18:45:00Z",
+    "updated": "2026-12-23T23:06:06.769160+00:00"
   }
 }

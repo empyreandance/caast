@@ -1,91 +1,91 @@
 {
   "office": "TSA",
-  "product_id": "202612230514-KTSA-FXUS64-AFDTSA",
-  "afd_time": "2026-12-23T05:14:00Z",
+  "product_id": "202612231739-KTSA-FXUS64-AFDTSA",
+  "afd_time": "2026-12-23T17:39:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-23T10:15:05.846359+00:00",
-  "query_preview": "..\n(Wednesday Night through Tuesday)\nIssued at 1037 PM CST Tue Dec 22 2026\n\nMuch colder night Wednesday night as winds diminish and skies \nclear with overnight lows in the mid teens to lower 20s. Continued\nchilly conditions but with lighter winds expected for Christmas \nEve, with a cold start again ",
+  "updated": "2026-12-23T23:06:06.769160+00:00",
+  "query_preview": "..\n(Tomorrow through Wednesday)\nIssued at 1011 AM CST Wed Dec 23 2026\n\nThe bulk of the extended looks lower impact, particularly compared\nto the weather associated with this current storm system.\nChristmas Eve looks slightly warmer but still below normal\ntemperature wise. Christmas morning will cont",
   "analogs": [
     {
       "datetime_utc": "2008-12-16T15:40Z",
       "source_file": "TSA_2008_16_1540.txt",
-      "similarity": 0.37586382031440735,
+      "similarity": 0.36433976888656616,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-06-21T11:32Z",
-      "source_file": "TSA_2009_21_1132.txt",
-      "similarity": 0.37163639068603516,
+      "datetime_utc": "2007-08-27T20:14Z",
+      "source_file": "TSA_2007_27_2014.txt",
+      "similarity": 0.35550442337989807,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-08-28T02:22Z",
+      "source_file": "TSA_2007_28_0222.txt",
+      "similarity": 0.35550442337989807,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-07-16T16:01Z",
+      "source_file": "TSA_2010_16_1601.txt",
+      "similarity": 0.34842514991760254,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-09-30T09:05Z",
-      "source_file": "TSA_2012_30_0905.txt",
-      "similarity": 0.36864539980888367,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2007-07-13T02:21Z",
+      "source_file": "TSA_2007_13_0221.txt",
+      "similarity": 0.3463546633720398,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-07-12T20:25Z",
+      "source_file": "TSA_2007_12_2025.txt",
+      "similarity": 0.3463546633720398,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2012-09-30T12:04Z",
       "source_file": "TSA_2012_30_1204.txt",
-      "similarity": 0.36864539980888367,
+      "similarity": 0.3441716730594635,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-09-29T18:59Z",
-      "source_file": "TSA_2020_29_1859.txt",
-      "similarity": 0.3683271110057831,
+      "datetime_utc": "2012-09-30T09:05Z",
+      "source_file": "TSA_2012_30_0905.txt",
+      "similarity": 0.3441716730594635,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-08-29T08:43Z",
-      "source_file": "TSA_2006_29_0843.txt",
-      "similarity": 0.3675040006637573,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-08-29T15:50Z",
-      "source_file": "TSA_2006_29_1550.txt",
-      "similarity": 0.3675040006637573,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-08-22T17:24Z",
-      "source_file": "TSA_2014_22_1724.txt",
-      "similarity": 0.3662872910499573,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-08-22T15:36Z",
-      "source_file": "TSA_2014_22_1536.txt",
-      "similarity": 0.3662872910499573,
+      "datetime_utc": "2013-06-25T23:54Z",
+      "source_file": "TSA_2013_25_2354.txt",
+      "similarity": 0.3409998416900635,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-08-22T08:57Z",
       "source_file": "TSA_2014_22_0857.txt",
-      "similarity": 0.3662872910499573,
+      "similarity": 0.3404494524002075,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.36869879961013796,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.3486275732517242,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612230514-KTSA-FXUS64-AFDTSA",
-    "afd_time": "2026-12-23T05:14:00Z",
-    "updated": "2026-12-23T10:15:05.846359+00:00"
+    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
+    "product_id": "202612231739-KTSA-FXUS64-AFDTSA",
+    "afd_time": "2026-12-23T17:39:00Z",
+    "updated": "2026-12-23T23:06:06.769160+00:00"
   }
 }
