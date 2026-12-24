@@ -1,91 +1,91 @@
 {
   "office": "IND",
-  "product_id": "202612241134-KIND-FXUS63-AFDIND",
-  "afd_time": "2026-12-24T11:34:00Z",
+  "product_id": "202612242317-KIND-FXUS63-AFDIND",
+  "afd_time": "2026-12-24T23:17:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T11:36:58.296320+00:00",
-  "query_preview": "(Today through Wednesday)...\nIssued at 238 AM EST Thu Dec 24 2026\n\nSynopsis...Frontal boundary has quickly pushed east across \nIndiana, with uniform winds from the west turning northwest in its\nwake. With temperatures plunging behind this boundary any \nlingering precipitation has shifted over to all",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "(This evening through Thursday)...\nIssued at 152 PM EST Thu Dec 24 2026\n\nSurface analysis this afternoon shows deep low pressure in place \nover LK Superior, providing broad cyclonic flow across the Great \nLakes and Indiana. GOES10 shows extensive stratocu across central \nIndiana, however a few break",
   "analogs": [
     {
-      "datetime_utc": "2010-04-04T20:02Z",
-      "source_file": "IND_2010_04_2002.txt",
-      "similarity": 0.47805964946746826,
+      "datetime_utc": "2007-02-22T19:06Z",
+      "source_file": "IND_2007_22_1906.txt",
+      "similarity": 0.36677026748657227,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-04-04T22:37Z",
-      "source_file": "IND_2010_04_2237.txt",
-      "similarity": 0.47805964946746826,
+      "datetime_utc": "2007-02-22T23:16Z",
+      "source_file": "IND_2007_22_2316.txt",
+      "similarity": 0.36677026748657227,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-04-05T04:01Z",
-      "source_file": "IND_2010_05_0401.txt",
-      "similarity": 0.47805964946746826,
+      "datetime_utc": "2007-02-23T05:26Z",
+      "source_file": "IND_2007_23_0526.txt",
+      "similarity": 0.36677026748657227,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-04-04T23:52Z",
-      "source_file": "IND_2010_04_2352.txt",
-      "similarity": 0.47805964946746826,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2017-09-06T17:16Z",
-      "source_file": "IND_2017_06_1716.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2011-01-18T17:25Z",
+      "source_file": "IND_2011_18_1725_1.txt",
+      "similarity": 0.3625931143760681,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-06T14:25Z",
-      "source_file": "IND_2017_06_1425.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2011-01-18T16:09Z",
+      "source_file": "IND_2011_18_1609.txt",
+      "similarity": 0.3625931143760681,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-06T10:31Z",
-      "source_file": "IND_2017_06_1031.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2011-01-18T15:42Z",
+      "source_file": "IND_2011_18_1542.txt",
+      "similarity": 0.3625931143760681,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-06T13:53Z",
-      "source_file": "IND_2017_06_1353.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2011-01-18T10:34Z",
+      "source_file": "IND_2011_18_1034_1.txt",
+      "similarity": 0.3625931143760681,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-06T08:10Z",
-      "source_file": "IND_2017_06_0810.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2011-01-18T08:23Z",
+      "source_file": "IND_2011_18_0823.txt",
+      "similarity": 0.3625931143760681,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2017-09-06T08:07Z",
-      "source_file": "IND_2017_06_0807.txt",
-      "similarity": 0.47435539960861206,
-      "label": "quiet",
+      "datetime_utc": "2005-12-05T19:53Z",
+      "source_file": "IND_2005_05_1953.txt",
+      "similarity": 0.36220961809158325,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-01-02T08:56Z",
+      "source_file": "IND_2007_02_0856.txt",
+      "similarity": 0.3618514835834503,
+      "label": "flood",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.47583709955215453,
-    "n_severe": 4,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.3637337476015091,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612241134-KIND-FXUS63-AFDIND",
-    "afd_time": "2026-12-24T11:34:00Z",
-    "updated": "2026-12-24T11:36:58.296320+00:00"
+    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
+    "product_id": "202612242317-KIND-FXUS63-AFDIND",
+    "afd_time": "2026-12-24T23:17:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }

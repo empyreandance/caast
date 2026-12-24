@@ -1,91 +1,91 @@
 {
   "office": "FSD",
-  "product_id": "202612240303-KFSD-FXUS63-AFDFSD",
-  "afd_time": "2026-12-24T03:03:00Z",
+  "product_id": "202612242323-KFSD-FXUS63-AFDFSD",
+  "afd_time": "2026-12-24T23:23:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T03:22:33.932514+00:00",
-  "query_preview": "..\nIssued at 217 PM CST Wed Dec 23 2026\n\nLight snow persists for locations along and east of I-29 this \nafternoon. Still expecting another dusting to up to about 2 inches \nof snow to fall, with the highest amounts expected to fall along and \neast of highway-59, before the system rotates northeastwar",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "..\nIssued at 123 PM CST Thu Dec 24 2026\n\nNorthwest flow slowly diminishes late this afternoon into the \nevening as northerly flow aloft turns more westerly. This westerly \nflow will spread milder air across the area overnight, building a \nfairly strong inversion as temperatures at the surface remain",
   "analogs": [
     {
-      "datetime_utc": "2018-03-16T11:43Z",
-      "source_file": "FSD_2018_16_1143.txt",
-      "similarity": 0.27033287286758423,
+      "datetime_utc": "2007-12-09T16:21Z",
+      "source_file": "FSD_2007_09_1621.txt",
+      "similarity": 0.44091933965682983,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-03-16T14:14Z",
-      "source_file": "FSD_2018_16_1414.txt",
-      "similarity": 0.27033287286758423,
+      "datetime_utc": "2007-12-10T02:05Z",
+      "source_file": "FSD_2007_10_0205.txt",
+      "similarity": 0.4380022883415222,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-03-16T17:27Z",
-      "source_file": "FSD_2018_16_1727.txt",
-      "similarity": 0.27033287286758423,
+      "datetime_utc": "2007-12-09T21:29Z",
+      "source_file": "FSD_2007_09_2129.txt",
+      "similarity": 0.4380022883415222,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-03-16T09:09Z",
-      "source_file": "FSD_2018_16_0909.txt",
-      "similarity": 0.27033287286758423,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-10-23T11:23Z",
-      "source_file": "FSD_2021_23_1123.txt",
-      "similarity": 0.26964443922042847,
+      "datetime_utc": "2006-11-22T15:49Z",
+      "source_file": "FSD_2006_22_1549.txt",
+      "similarity": 0.4353971481323242,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2021-10-23T08:44Z",
-      "source_file": "FSD_2021_23_0844.txt",
-      "similarity": 0.26964443922042847,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2017-05-10T23:08Z",
+      "source_file": "FSD_2017_10_2308_1.txt",
+      "similarity": 0.4283908009529114,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-10-23T17:24Z",
-      "source_file": "FSD_2021_23_1724.txt",
-      "similarity": 0.26964443922042847,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2017-05-10T20:51Z",
+      "source_file": "FSD_2017_10_2051.txt",
+      "similarity": 0.4283908009529114,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2005-01-23T16:25Z",
-      "source_file": "FSD_2005_23_1625.txt",
-      "similarity": 0.2693916857242584,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2017-05-11T03:25Z",
+      "source_file": "FSD_2017_11_0325.txt",
+      "similarity": 0.4283908009529114,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2005-10-05T16:07Z",
       "source_file": "FSD_2005_05_1607.txt",
-      "similarity": 0.269386351108551,
+      "similarity": 0.42482006549835205,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-07-18T15:32Z",
-      "source_file": "FSD_2005_18_1532.txt",
-      "similarity": 0.26848211884498596,
-      "label": "tornado",
+      "datetime_utc": "2007-03-02T16:03Z",
+      "source_file": "FSD_2007_02_1603.txt",
+      "similarity": 0.42462804913520813,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-04-21T16:47Z",
+      "source_file": "FSD_2010_21_1647.txt",
+      "similarity": 0.42451411485671997,
+      "label": "severe_hail",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.2697524964809418,
-    "n_severe": 1,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.43114556968212125,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.27 below confidence floor 0.7",
-    "product_id": "202612240303-KFSD-FXUS63-AFDFSD",
-    "afd_time": "2026-12-24T03:03:00Z",
-    "updated": "2026-12-24T03:22:33.932514+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612242323-KFSD-FXUS63-AFDFSD",
+    "afd_time": "2026-12-24T23:23:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }

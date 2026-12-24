@@ -1,78 +1,78 @@
 {
   "office": "CAR",
-  "product_id": "202612241127-KCAR-FXUS61-AFDCAR",
-  "afd_time": "2026-12-24T11:27:00Z",
+  "product_id": "202612241924-KCAR-FXUS61-AFDCAR",
+  "afd_time": "2026-12-24T19:24:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T11:36:58.296320+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...Widespread heavy rainfall, damaging winds, and \nnear-record high temperatures are likely for today into early \nChristmas Day.\n\nKEY MESSAGE 1 DESCRIPTION...\nHigh Confidence in Rainfall Forecast\nHigh Confidence in Wind Gusts\nModerate Confidence in Flood Threats\nModerate Confidence i",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...Widespread heavy rainfall, damaging winds, and \nnear-record high temperatures through early Christmas Day.\n\nKEY MESSAGE 1 DESCRIPTION...\nHigh confidence in rainfall amounts \nHigh confidence in wind gust timing and strength \nModerate confidence in flood threats and locations \nModer",
   "analogs": [
     {
-      "datetime_utc": "2012-07-23T10:09Z",
-      "source_file": "CAR_2012_23_1009.txt",
-      "similarity": 0.4537241458892822,
+      "datetime_utc": "2012-07-30T05:17Z",
+      "source_file": "CAR_2012_30_0517.txt",
+      "similarity": 0.45385420322418213,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-07-30T02:05Z",
+      "source_file": "CAR_2012_30_0205_1.txt",
+      "similarity": 0.45385420322418213,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-07-29T23:23Z",
+      "source_file": "CAR_2012_29_2323.txt",
+      "similarity": 0.45385420322418213,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-07-29T19:56Z",
+      "source_file": "CAR_2012_29_1956.txt",
+      "similarity": 0.45385420322418213,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-07-23T16:46Z",
+      "source_file": "CAR_2012_23_1646_1.txt",
+      "similarity": 0.4527597427368164,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-23T08:22Z",
       "source_file": "CAR_2012_23_0822.txt",
-      "similarity": 0.4537241458892822,
+      "similarity": 0.4527597427368164,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2012-07-23T10:09Z",
+      "source_file": "CAR_2012_23_1009.txt",
+      "similarity": 0.4527597427368164,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-23T14:30Z",
       "source_file": "CAR_2012_23_1430.txt",
-      "similarity": 0.4537241458892822,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-07-23T16:46Z",
-      "source_file": "CAR_2012_23_1646_1.txt",
-      "similarity": 0.4537241458892822,
+      "similarity": 0.4527597427368164,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-05-16T09:12Z",
       "source_file": "CAR_2004_16_0912.txt",
-      "similarity": 0.45247095823287964,
+      "similarity": 0.4527043402194977,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2025-07-11T00:29Z",
-      "source_file": "CAR_2025_11_0029.txt",
-      "similarity": 0.45200115442276,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2025-07-10T19:29Z",
       "source_file": "CAR_2025_10_1929.txt",
-      "similarity": 0.45200115442276,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-05-22T16:47Z",
-      "source_file": "CAR_2018_22_1647.txt",
-      "similarity": 0.4511094391345978,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-05-22T13:52Z",
-      "source_file": "CAR_2018_22_1352.txt",
-      "similarity": 0.4511094391345978,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2018-05-22T08:16Z",
-      "source_file": "CAR_2018_22_0816_1.txt",
-      "similarity": 0.4511094391345978,
+      "similarity": 0.4510129392147064,
       "label": "severe_wind",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.45246981680393217,
+    "mean_similarity": 0.45301730632781984,
     "n_severe": 9,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612241127-KCAR-FXUS61-AFDCAR",
-    "afd_time": "2026-12-24T11:27:00Z",
-    "updated": "2026-12-24T11:36:58.296320+00:00"
+    "product_id": "202612241924-KCAR-FXUS61-AFDCAR",
+    "afd_time": "2026-12-24T19:24:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }

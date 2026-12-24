@@ -1,91 +1,91 @@
 {
   "office": "VEF",
-  "product_id": "202612241002-KVEF-FXUS65-AFDVEF",
-  "afd_time": "2026-12-24T10:02:00Z",
+  "product_id": "202612242021-KVEF-FXUS65-AFDVEF",
+  "afd_time": "2026-12-24T20:21:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T11:36:58.296320+00:00",
-  "query_preview": "..through Tuesday.\n\nLas Vegas officially reached freezing for the first time in 700 days \nthis morning. Freeze Warnings for parts of southern Nevada and \nnorthwestern Arizona will expire later this morning. After that, \nmost of the area will experience quiet weather with seasonal \ntemperatures throu",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "..through Wednesday.\n\nA progressive, active pattern continues through the next 7 days as a \nseries of shortwaves move through with transient ridging between \nthem. Ensemble guidance depictions of these systems have been fairly \nconsistent over the last 24 hours in terms of timing and depth. The \nfir",
   "analogs": [
     {
       "datetime_utc": "2005-01-17T22:27Z",
       "source_file": "VEF_2005_17_2227.txt",
-      "similarity": 0.4065897464752197,
+      "similarity": 0.41336730122566223,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-05-28T21:04Z",
-      "source_file": "VEF_2016_28_2104.txt",
-      "similarity": 0.40209460258483887,
+      "datetime_utc": "2024-07-16T03:19Z",
+      "source_file": "VEF_2024_16_0319.txt",
+      "similarity": 0.3938519060611725,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-06-22T10:05Z",
+      "source_file": "VEF_2006_22_1005.txt",
+      "similarity": 0.39292365312576294,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-09-13T17:05Z",
+      "source_file": "VEF_2005_13_1705.txt",
+      "similarity": 0.3915673494338989,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-09-13T09:37Z",
+      "source_file": "VEF_2005_13_0937.txt",
+      "similarity": 0.3915673494338989,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-11-02T22:49Z",
+      "source_file": "VEF_2006_02_2249.txt",
+      "similarity": 0.38804298639297485,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-11-03T03:35Z",
+      "source_file": "VEF_2006_03_0335.txt",
+      "similarity": 0.38804298639297485,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-01-15T10:58Z",
+      "source_file": "VEF_2005_15_1058.txt",
+      "similarity": 0.38684916496276855,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-05-29T02:50Z",
       "source_file": "VEF_2016_29_0250.txt",
-      "similarity": 0.40209460258483887,
+      "similarity": 0.38637083768844604,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-10-16T16:48Z",
-      "source_file": "VEF_2011_16_1648.txt",
-      "similarity": 0.3940924406051636,
+      "datetime_utc": "2016-05-28T21:04Z",
+      "source_file": "VEF_2016_28_2104.txt",
+      "similarity": 0.38637083768844604,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-10-16T10:29Z",
-      "source_file": "VEF_2011_16_1029.txt",
-      "similarity": 0.3940924406051636,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-03-08T18:08Z",
-      "source_file": "VEF_2013_08_1808.txt",
-      "similarity": 0.3910912871360779,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-03-08T12:15Z",
-      "source_file": "VEF_2013_08_1215.txt",
-      "similarity": 0.3910912871360779,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-12-23T04:21Z",
-      "source_file": "VEF_2018_23_0421.txt",
-      "similarity": 0.38756465911865234,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-12-22T21:56Z",
-      "source_file": "VEF_2018_22_2156.txt",
-      "similarity": 0.38756465911865234,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2024-07-16T03:19Z",
-      "source_file": "VEF_2024_16_0319.txt",
-      "similarity": 0.38742494583129883,
-      "label": "severe_wind",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.3943700671195984,
-    "n_severe": 1,
+    "severe_fraction": 0.2,
+    "mean_similarity": 0.3918954372406006,
+    "n_severe": 2,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612241002-KVEF-FXUS65-AFDVEF",
-    "afd_time": "2026-12-24T10:02:00Z",
-    "updated": "2026-12-24T11:36:58.296320+00:00"
+    "product_id": "202612242021-KVEF-FXUS65-AFDVEF",
+    "afd_time": "2026-12-24T20:21:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }

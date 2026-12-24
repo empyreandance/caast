@@ -1,91 +1,92 @@
 {
   "office": "JAN",
-  "product_id": "202612240849-KJAN-FXUS64-AFDJAN",
-  "afd_time": "2026-12-24T08:49:00Z",
+  "product_id": "202612242104-KJAN-FXUS64-AFDJAN",
+  "afd_time": "2026-12-24T21:04:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T11:36:58.296320+00:00",
-  "query_preview": "..\nIssued at 249 AM CST Thu Dec 24 2026\n\nToday and Tonight...\n\nWhile no impacts are expected, a quick glance at the 12Z GFS \ncontinues to suggest a brief period of light snow flurries around \ndawn this morning. The combination of the right entrance region of \nan approaching jet max along with the ap",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "..\nIssued at 300 PM CST Thu Dec 24 2026\n\nLongwave troughing over the eastern CONUS will favor a suppressed\nand progressive upper level weather pattern as we go through the\nnext week. This will bring mostly dry continental polar air and a\ncouple of fast moving systems with light rainfall. \n\nThe colde",
   "analogs": [
-    {
-      "datetime_utc": "2013-11-17T10:47Z",
-      "source_file": "JAN_2013_17_1047.txt",
-      "similarity": 0.7062608599662781,
-      "label": "quiet",
-      "is_severe": false
-    },
     {
       "datetime_utc": "2006-09-24T02:13Z",
       "source_file": "JAN_2006_24_0213.txt",
-      "similarity": 0.6945119500160217,
+      "similarity": 0.8640293478965759,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-10-26T08:42Z",
-      "source_file": "JAN_2012_26_0842.txt",
-      "similarity": 0.6927893161773682,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2007-12-28T10:57Z",
       "source_file": "JAN_2007_28_1057.txt",
-      "similarity": 0.6918644905090332,
+      "similarity": 0.8628185391426086,
       "label": "severe_hail",
       "is_severe": true
     },
     {
+      "datetime_utc": "2013-11-17T10:47Z",
+      "source_file": "JAN_2013_17_1047.txt",
+      "similarity": 0.8578053712844849,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-26T08:42Z",
+      "source_file": "JAN_2012_26_0842.txt",
+      "similarity": 0.8551825284957886,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2012-02-21T20:58Z",
       "source_file": "JAN_2012_21_2058.txt",
-      "similarity": 0.6917442083358765,
+      "similarity": 0.854733943939209,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-09-07T09:15Z",
       "source_file": "JAN_2006_07_0915.txt",
-      "similarity": 0.6841801404953003,
+      "similarity": 0.8512548208236694,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-12-29T18:15Z",
+      "source_file": "JAN_2019_29_1815.txt",
+      "similarity": 0.8453080058097839,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2013-11-16T21:09Z",
       "source_file": "JAN_2013_16_2109.txt",
-      "similarity": 0.6826409101486206,
+      "similarity": 0.842747688293457,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-12-29T18:15Z",
-      "source_file": "JAN_2019_29_1815.txt",
-      "similarity": 0.6798856258392334,
+      "datetime_utc": "2012-10-16T16:20Z",
+      "source_file": "JAN_2012_16_1620.txt",
+      "similarity": 0.8417043685913086,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2012-03-07T09:16Z",
-      "source_file": "JAN_2012_07_0916.txt",
-      "similarity": 0.6793068647384644,
-      "label": "tornado",
+      "datetime_utc": "2007-12-27T10:10Z",
+      "source_file": "JAN_2007_27_1010.txt",
+      "similarity": 0.841399610042572,
+      "label": "severe_hail",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-11-30T09:25Z",
-      "source_file": "JAN_2011_30_0925.txt",
-      "similarity": 0.6769679188728333,
-      "label": "winter",
-      "is_severe": false
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.6880152285099029,
-    "n_severe": 6,
+    "level": "LOW",
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.8516984224319458,
+    "base_rate": 0.7026448991231197,
+    "signal_value": -0.002644899123119715,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.69 below confidence floor 0.7",
-    "product_id": "202612240849-KJAN-FXUS64-AFDJAN",
-    "afd_time": "2026-12-24T08:49:00Z",
-    "updated": "2026-12-24T11:36:58.296320+00:00"
+    "product_id": "202612242104-KJAN-FXUS64-AFDJAN",
+    "afd_time": "2026-12-24T21:04:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }

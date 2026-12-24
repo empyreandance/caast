@@ -1,92 +1,91 @@
 {
   "office": "APX",
-  "product_id": "202612240738-KAPX-FXUS63-AFDAPX",
-  "afd_time": "2026-12-24T07:38:00Z",
+  "product_id": "202612242324-KAPX-FXUS63-AFDAPX",
+  "afd_time": "2026-12-24T23:24:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T11:36:58.296320+00:00",
-  "query_preview": "..\nIssued at 1216 AM EST Thu Dec 24 2026\n\nCurrent surface observation place a 981mb surface low centered \nover the western U.P. of MI this morning. This strengthening \ncyclone has been aided by a negatively tilted upper low stacked \nnicely to the west of the surface cyclone (ready to aid in \nintensi",
+  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "query_preview": "..\nIssued at 1253 PM EST Thu Dec 24 2026\n\nImpressive mature cyclone over central Lake Superior as of 15z, with \nsurface cold front having cleared through the region this morning, \ndispatching anomalous warmth and rain showers well off to the east. \nResulting cold air surge has drummed up some lake e",
   "analogs": [
-    {
-      "datetime_utc": "2011-07-25T15:26Z",
-      "source_file": "APX_2011_25_1526.txt",
-      "similarity": 0.9463768005371094,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-07-25T11:04Z",
-      "source_file": "APX_2011_25_1104.txt",
-      "similarity": 0.9463768005371094,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-07-25T07:30Z",
-      "source_file": "APX_2011_25_0730.txt",
-      "similarity": 0.9463768005371094,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-07-25T17:43Z",
-      "source_file": "APX_2011_25_1743.txt",
-      "similarity": 0.9463768005371094,
-      "label": "severe_wind",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2005-04-26T07:46Z",
       "source_file": "APX_2005_26_0746.txt",
-      "similarity": 0.921316385269165,
+      "similarity": 0.6764661073684692,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-04-26T09:51Z",
       "source_file": "APX_2005_26_0951.txt",
-      "similarity": 0.9209511280059814,
+      "similarity": 0.6764266490936279,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-04-26T15:00Z",
       "source_file": "APX_2005_26_1500.txt",
-      "similarity": 0.9209511280059814,
+      "similarity": 0.6764266490936279,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-05-29T02:58Z",
-      "source_file": "APX_2006_29_0258.txt",
-      "similarity": 0.9159367084503174,
+      "datetime_utc": "2011-07-25T11:04Z",
+      "source_file": "APX_2011_25_1104.txt",
+      "similarity": 0.6669282913208008,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-06-07T08:03Z",
-      "source_file": "APX_2008_07_0803.txt",
-      "similarity": 0.9054271578788757,
-      "label": "tornado",
+      "datetime_utc": "2011-07-25T15:26Z",
+      "source_file": "APX_2011_25_1526.txt",
+      "similarity": 0.6669282913208008,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-07-25T17:43Z",
+      "source_file": "APX_2011_25_1743.txt",
+      "similarity": 0.6669282913208008,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-07-25T07:30Z",
+      "source_file": "APX_2011_25_0730.txt",
+      "similarity": 0.6669282913208008,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-08-23T08:33Z",
       "source_file": "APX_2007_23_0833.txt",
-      "similarity": 0.9023022651672363,
+      "similarity": 0.6655384302139282,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-12-22T11:25Z",
+      "source_file": "APX_2008_22_1125.txt",
+      "similarity": 0.6636298894882202,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-12-22T09:06Z",
+      "source_file": "APX_2008_22_0906.txt",
+      "similarity": 0.6636298894882202,
+      "label": "flood",
+      "is_severe": false
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.9272391974925995,
-    "base_rate": 0.40786493413601954,
-    "signal_value": 0.2921350658639804,
-    "n_severe": 7,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.6689830780029297,
+    "n_severe": 5,
     "n_total": 10,
-    "product_id": "202612240738-KAPX-FXUS63-AFDAPX",
-    "afd_time": "2026-12-24T07:38:00Z",
-    "updated": "2026-12-24T11:36:58.296320+00:00"
+    "reason": "top-10 mean similarity 0.67 below confidence floor 0.7",
+    "product_id": "202612242324-KAPX-FXUS63-AFDAPX",
+    "afd_time": "2026-12-24T23:24:00Z",
+    "updated": "2026-12-24T23:32:58.632005+00:00"
   }
 }
