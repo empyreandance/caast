@@ -1,91 +1,91 @@
 {
   "office": "MSO",
-  "product_id": "202612232051-KMSO-FXUS65-AFDMSO",
-  "afd_time": "2026-12-23T20:51:00Z",
-  "section_type": "extended",
-  "updated": "2026-12-23T23:06:06.769160+00:00",
-  "query_preview": "outlook: Our next chance of snow is expected to occur \nafter the Christmas Holiday, with a wave of energy moving over the\narea between Saturday night and Sunday morning. Snow \naccumulations will occur near mountain passes, and some valleys \ncould see some showers during this period. Daytime temperat",
+  "product_id": "202612240759-KMSO-FXUS65-AFDMSO",
+  "afd_time": "2026-12-24T07:59:00Z",
+  "section_type": "discussion",
+  "updated": "2026-12-24T11:36:58.296320+00:00",
+  "query_preview": "..\n\nKEY MESSAGES:\n\n- Moderate to locally heavy snow today into Christmas Day, \n  particularly mountain passes and northwest Montana valleys\n\n- Another round of light to moderate snow Saturday afternoon\n  through Sunday morning\n  \n\nCold air remains entrenched across the Northern Rockies early \nthis m",
   "analogs": [
     {
-      "datetime_utc": "2006-01-06T04:26Z",
-      "source_file": "MSO_2006_06_0426.txt",
-      "similarity": 0.4605633020401001,
-      "label": "severe_wind",
+      "datetime_utc": "2005-10-24T23:35Z",
+      "source_file": "MSO_2005_24_2335.txt",
+      "similarity": 0.3630462884902954,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-01-05T21:34Z",
       "source_file": "MSO_2006_05_2134.txt",
-      "similarity": 0.4605633020401001,
+      "similarity": 0.362930029630661,
       "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-01-06T04:26Z",
+      "source_file": "MSO_2006_06_0426.txt",
+      "similarity": 0.362930029630661,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-12-16T03:58Z",
+      "source_file": "MSO_2019_16_0358.txt",
+      "similarity": 0.35724443197250366,
+      "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-06-28T20:53Z",
       "source_file": "MSO_2004_28_2053_1.txt",
-      "similarity": 0.4485349655151367,
+      "similarity": 0.34698960185050964,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-03-24T16:48Z",
-      "source_file": "MSO_2007_24_1648.txt",
-      "similarity": 0.4469514489173889,
-      "label": "winter",
+      "datetime_utc": "2004-04-18T08:58Z",
+      "source_file": "MSO_2004_18_0858.txt",
+      "similarity": 0.34541377425193787,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2010-02-09T17:04Z",
-      "source_file": "MSO_2010_09_1704.txt",
-      "similarity": 0.44100964069366455,
-      "label": "winter",
+      "datetime_utc": "2004-04-18T13:57Z",
+      "source_file": "MSO_2004_18_1357.txt",
+      "similarity": 0.34541377425193787,
+      "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-10-24T20:29Z",
-      "source_file": "MSO_2005_24_2029.txt",
-      "similarity": 0.4352146089076996,
-      "label": "severe_hail",
+      "datetime_utc": "2018-08-28T09:20Z",
+      "source_file": "MSO_2018_28_0920.txt",
+      "similarity": 0.34426891803741455,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-06-20T09:44Z",
+      "source_file": "MSO_2018_20_0944.txt",
+      "similarity": 0.34367018938064575,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-01-19T16:19Z",
-      "source_file": "MSO_2004_19_1619.txt",
-      "similarity": 0.43514126539230347,
-      "label": "winter",
+      "datetime_utc": "2004-05-12T08:43Z",
+      "source_file": "MSO_2004_12_0843.txt",
+      "similarity": 0.3411824703216553,
+      "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-01-19T09:30Z",
-      "source_file": "MSO_2004_19_0930.txt",
-      "similarity": 0.43514126539230347,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2011-01-24T13:10Z",
-      "source_file": "MSO_2011_24_1310.txt",
-      "similarity": 0.43260636925697327,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-10-24T23:35Z",
-      "source_file": "MSO_2005_24_2335.txt",
-      "similarity": 0.42928004264831543,
-      "label": "severe_hail",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.44250062108039856,
+    "mean_similarity": 0.3513089507818222,
     "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612232051-KMSO-FXUS65-AFDMSO",
-    "afd_time": "2026-12-23T20:51:00Z",
-    "updated": "2026-12-23T23:06:06.769160+00:00"
+    "reason": "top-10 mean similarity 0.35 below confidence floor 0.7",
+    "product_id": "202612240759-KMSO-FXUS65-AFDMSO",
+    "afd_time": "2026-12-24T07:59:00Z",
+    "updated": "2026-12-24T11:36:58.296320+00:00"
   }
 }

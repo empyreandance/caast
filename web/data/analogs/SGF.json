@@ -1,91 +1,91 @@
 {
   "office": "SGF",
-  "product_id": "202612232338-KSGF-FXUS63-AFDSGF",
-  "afd_time": "2026-12-23T23:38:00Z",
+  "product_id": "202612240900-KSGF-FXUS63-AFDSGF",
+  "afd_time": "2026-12-24T09:00:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-24T03:22:33.932514+00:00",
-  "query_preview": "/THURSDAY NIGHT THROUGH WEDNESDAY/...\nIssued at 210 PM CST Wed Dec 23 2026\n\nThe upper level trough will move off to the east of the area\nThursday night. Lows Thursday night into Friday will drop into\nthe upper teens to lower 20s. An upper level ridge and warm air\nadvection will occur on Friday into ",
+  "updated": "2026-12-24T11:36:58.296320+00:00",
+  "query_preview": "/FRIDAY NIGHT THROUGH WEDNESDAY/...\nIssued at 300 AM CST Thu Dec 24 2026\n\n20-70% chance of rain on Saturday in south-central Missouri:\n\nEnsembles are in better agreement on the next trough moving\ninto the area Saturday afternoon and evening. Models show this\ntrough exhibiting a lower amplitude with ",
   "analogs": [
+    {
+      "datetime_utc": "2021-10-01T18:06Z",
+      "source_file": "SGF_2021_01_1806.txt",
+      "similarity": 0.5669052004814148,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2021-10-01T08:42Z",
       "source_file": "SGF_2021_01_0842.txt",
-      "similarity": 0.5325179100036621,
+      "similarity": 0.5669052004814148,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2021-10-01T11:58Z",
       "source_file": "SGF_2021_01_1158.txt",
-      "similarity": 0.5325179100036621,
+      "similarity": 0.5669052004814148,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-10-01T18:06Z",
-      "source_file": "SGF_2021_01_1806.txt",
-      "similarity": 0.5325179100036621,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-02-22T11:44Z",
-      "source_file": "SGF_2008_22_1144_1.txt",
-      "similarity": 0.520944356918335,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-02-22T10:05Z",
-      "source_file": "SGF_2008_22_1005.txt",
-      "similarity": 0.520944356918335,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2022-03-25T08:15Z",
-      "source_file": "SGF_2022_25_0815_1.txt",
-      "similarity": 0.520558774471283,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2022-03-25T11:27Z",
-      "source_file": "SGF_2022_25_1127.txt",
-      "similarity": 0.520558774471283,
-      "label": "tornado",
-      "is_severe": true
     },
     {
       "datetime_utc": "2019-01-10T23:40Z",
       "source_file": "SGF_2019_10_2340.txt",
-      "similarity": 0.519932746887207,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-01-10T21:52Z",
-      "source_file": "SGF_2019_10_2152.txt",
-      "similarity": 0.519932746887207,
+      "similarity": 0.5574296712875366,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-01-11T05:19Z",
       "source_file": "SGF_2019_11_0519.txt",
-      "similarity": 0.519932746887207,
+      "similarity": 0.5574296712875366,
       "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-01-10T21:52Z",
+      "source_file": "SGF_2019_10_2152.txt",
+      "similarity": 0.5574296712875366,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-02-22T11:44Z",
+      "source_file": "SGF_2008_22_1144_1.txt",
+      "similarity": 0.55680251121521,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-02-22T10:05Z",
+      "source_file": "SGF_2008_22_1005.txt",
+      "similarity": 0.55680251121521,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-01-19T09:16Z",
+      "source_file": "SGF_2008_19_0916_1.txt",
+      "similarity": 0.5457192659378052,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-01-19T12:02Z",
+      "source_file": "SGF_2008_19_1202.txt",
+      "similarity": 0.5457192659378052,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.5240358233451843,
-    "n_severe": 2,
+    "severe_fraction": 0.0,
+    "mean_similarity": 0.5578048169612885,
+    "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.52 below confidence floor 0.7",
-    "product_id": "202612232338-KSGF-FXUS63-AFDSGF",
-    "afd_time": "2026-12-23T23:38:00Z",
-    "updated": "2026-12-24T03:22:33.932514+00:00"
+    "reason": "top-10 mean similarity 0.56 below confidence floor 0.7",
+    "product_id": "202612240900-KSGF-FXUS63-AFDSGF",
+    "afd_time": "2026-12-24T09:00:00Z",
+    "updated": "2026-12-24T11:36:58.296320+00:00"
   }
 }

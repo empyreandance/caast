@@ -1,92 +1,91 @@
 {
   "office": "MPX",
-  "product_id": "202612232326-KMPX-FXUS63-AFDMPX",
-  "afd_time": "2026-12-23T23:26:00Z",
+  "product_id": "202612240916-KMPX-FXUS63-AFDMPX",
+  "afd_time": "2026-12-24T09:16:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T03:22:33.932514+00:00",
-  "query_preview": "..\nIssued at 1231 PM CST Wed Dec 23 2026\n\nThe winter storm has arrived, with travel impacts extending from \nKansas up through northern Minnesota and northern Wisconsin. The\nlatest trend in the ensembles is a slight westward shift in the\nprecipitation amounts, so snow totals across central and \nweste",
+  "updated": "2026-12-24T11:36:58.296320+00:00",
+  "query_preview": "..\nIssued at 316 AM CST Thu Dec 24 2026\n\nWidespread light snow continues early this morning across the\nregion. There have been bands occasionally develop that produce\n1 inch/hr rates, but they are confined to northwest WI at the\nmoment. Cyclonic flow and a moist, deep DGZ will keep light snow\ngoing ",
   "analogs": [
     {
       "datetime_utc": "2006-04-16T08:35Z",
       "source_file": "MPX_2006_16_0835.txt",
-      "similarity": 0.8386367559432983,
+      "similarity": 0.5718015432357788,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-25T20:37Z",
       "source_file": "MPX_2010_25_2037.txt",
-      "similarity": 0.8216445446014404,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-06-04T08:37Z",
-      "source_file": "MPX_2005_04_0837.txt",
-      "similarity": 0.8079519867897034,
+      "similarity": 0.5665119290351868,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-11T17:47Z",
       "source_file": "MPX_2010_11_1747.txt",
-      "similarity": 0.8054229617118835,
+      "similarity": 0.5616877675056458,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2010-06-11T08:22Z",
       "source_file": "MPX_2010_11_0822.txt",
-      "similarity": 0.8054229617118835,
+      "similarity": 0.5616877675056458,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-07-14T00:01Z",
-      "source_file": "MPX_2010_14_0001.txt",
-      "similarity": 0.736912727355957,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-07-13T20:20Z",
-      "source_file": "MPX_2010_13_2020.txt",
-      "similarity": 0.736912727355957,
+      "datetime_utc": "2005-06-04T08:37Z",
+      "source_file": "MPX_2005_04_0837.txt",
+      "similarity": 0.5609523057937622,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-11-17T09:29Z",
       "source_file": "MPX_2005_17_0929.txt",
-      "similarity": 0.7270287275314331,
+      "similarity": 0.5484722852706909,
       "label": "quiet",
       "is_severe": false
     },
     {
+      "datetime_utc": "2010-07-13T20:20Z",
+      "source_file": "MPX_2010_13_2020.txt",
+      "similarity": 0.5315957069396973,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-07-14T00:01Z",
+      "source_file": "MPX_2010_14_0001.txt",
+      "similarity": 0.5315957069396973,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2006-09-22T20:10Z",
       "source_file": "MPX_2006_22_2010.txt",
-      "similarity": 0.7220461368560791,
+      "similarity": 0.527631402015686,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-06-19T09:22Z",
       "source_file": "MPX_2012_19_0922.txt",
-      "similarity": 0.7144598364830017,
+      "similarity": 0.5172896385192871,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "LOW",
+    "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.9,
-    "mean_similarity": 0.7716439366340637,
-    "base_rate": 0.5050053904204528,
-    "signal_value": 0.39499460957954724,
+    "mean_similarity": 0.5479226052761078,
     "n_severe": 9,
     "n_total": 10,
-    "product_id": "202612232326-KMPX-FXUS63-AFDMPX",
-    "afd_time": "2026-12-23T23:26:00Z",
-    "updated": "2026-12-24T03:22:33.932514+00:00"
+    "reason": "top-10 mean similarity 0.55 below confidence floor 0.7",
+    "product_id": "202612240916-KMPX-FXUS63-AFDMPX",
+    "afd_time": "2026-12-24T09:16:00Z",
+    "updated": "2026-12-24T11:36:58.296320+00:00"
   }
 }
