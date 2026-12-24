@@ -1,92 +1,92 @@
 {
   "office": "CYS",
-  "product_id": "202612232021-KCYS-FXUS65-AFDCYS",
-  "afd_time": "2026-12-23T20:21:00Z",
+  "product_id": "202612232339-KCYS-FXUS65-AFDCYS",
+  "afd_time": "2026-12-23T23:39:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-23T23:06:06.769160+00:00",
-  "query_preview": "/FRIDAY THROUGH TUESDAY/...\nIssued at 117 PM MST Wed Dec 23 2026\n\nSemi-active pattern in the long term as we see multiple\ntransitory systems push across the region, bringing periods of\nbreezy winds and some precipitation chances. We start on \nChristmas day as a High Wind Warning will be ending durin",
+  "updated": "2026-12-24T03:22:33.932514+00:00",
+  "query_preview": "/FRIDAY THROUGH WEDNESDAY/...\nIssued at 117 PM MST Wed Dec 23 2026\n\nSemi-active pattern in the long term as we see multiple\ntransitory systems push across the region, bringing periods of\nbreezy winds and some precipitation chances. We start on \nChristmas day as a High Wind Warning will be ending dur",
   "analogs": [
     {
-      "datetime_utc": "2010-05-04T21:44Z",
-      "source_file": "CYS_2010_04_2144.txt",
-      "similarity": 0.7980787754058838,
-      "label": "severe_wind",
+      "datetime_utc": "2007-01-31T04:06Z",
+      "source_file": "CYS_2007_31_0406_1.txt",
+      "similarity": 0.8512721061706543,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-07-09T08:38Z",
+      "source_file": "CYS_2004_09_0838.txt",
+      "similarity": 0.8503009676933289,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-09-14T18:53Z",
       "source_file": "CYS_2007_14_1853.txt",
-      "similarity": 0.7977293729782104,
+      "similarity": 0.8497060537338257,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-07-09T08:38Z",
-      "source_file": "CYS_2004_09_0838.txt",
-      "similarity": 0.7767091989517212,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-30T01:40Z",
-      "source_file": "CYS_2007_30_0140.txt",
-      "similarity": 0.7764420509338379,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-09-29T21:18Z",
-      "source_file": "CYS_2007_29_2118.txt",
-      "similarity": 0.7764420509338379,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-17T20:27Z",
-      "source_file": "CYS_2004_17_2027.txt",
-      "similarity": 0.775840163230896,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-10-01T22:33Z",
-      "source_file": "CYS_2012_01_2233.txt",
-      "similarity": 0.7730274200439453,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-10-02T05:15Z",
-      "source_file": "CYS_2012_02_0515.txt",
-      "similarity": 0.7730274200439453,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2012-10-01T23:20Z",
       "source_file": "CYS_2012_01_2320.txt",
-      "similarity": 0.7730274200439453,
+      "similarity": 0.8477600812911987,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2012-10-02T03:40Z",
       "source_file": "CYS_2012_02_0340.txt",
-      "similarity": 0.7730274200439453,
+      "similarity": 0.8477600812911987,
       "label": "winter",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-02T05:15Z",
+      "source_file": "CYS_2012_02_0515.txt",
+      "similarity": 0.8477600812911987,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-10-01T22:33Z",
+      "source_file": "CYS_2012_01_2233.txt",
+      "similarity": 0.8477600812911987,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-06-17T20:27Z",
+      "source_file": "CYS_2004_17_2027.txt",
+      "similarity": 0.8440812826156616,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-09-30T01:40Z",
+      "source_file": "CYS_2007_30_0140.txt",
+      "similarity": 0.8430695533752441,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-09-29T21:18Z",
+      "source_file": "CYS_2007_29_2118.txt",
+      "similarity": 0.8430695533752441,
+      "label": "severe_hail",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "LOW",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.7793351292610169,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.8472539842128753,
     "base_rate": 0.5068515384080318,
-    "signal_value": -0.006851538408031765,
-    "n_severe": 5,
+    "signal_value": -0.10685153840803174,
+    "n_severe": 4,
     "n_total": 10,
-    "product_id": "202612232021-KCYS-FXUS65-AFDCYS",
-    "afd_time": "2026-12-23T20:21:00Z",
-    "updated": "2026-12-23T23:06:06.769160+00:00"
+    "product_id": "202612232339-KCYS-FXUS65-AFDCYS",
+    "afd_time": "2026-12-23T23:39:00Z",
+    "updated": "2026-12-24T03:22:33.932514+00:00"
   }
 }

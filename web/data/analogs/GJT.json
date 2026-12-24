@@ -1,49 +1,49 @@
 {
   "office": "GJT",
-  "product_id": "202612231757-KGJT-FXUS65-AFDGJT",
-  "afd_time": "2026-12-23T17:57:00Z",
+  "product_id": "202612232329-KGJT-FXUS65-AFDGJT",
+  "afd_time": "2026-12-23T23:29:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-23T23:06:06.769160+00:00",
+  "updated": "2026-12-24T03:22:33.932514+00:00",
   "query_preview": "..\nIssued at 1054 AM MST Wed Dec 23 2026\n\nFRIGID TEMPERATURES AND LIGHT SNOW:\n\nThe main system that brought our previous snowfall has moved out \nover the Central Plains. As a result, we will see some lingering \nlight snowfall in the high country on the back side of that system. \nAccumulations will b",
   "analogs": [
     {
       "datetime_utc": "2015-07-31T22:49Z",
       "source_file": "GJT_2015_31_2249.txt",
-      "similarity": 0.3095177710056305,
+      "similarity": 0.30951792001724243,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-07-31T21:56Z",
+      "source_file": "GJT_2015_31_2156.txt",
+      "similarity": 0.30951792001724243,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-07-01T05:45Z",
       "source_file": "GJT_2015_01_0545.txt",
-      "similarity": 0.3095177710056305,
+      "similarity": 0.30951792001724243,
       "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2015-07-31T21:56Z",
-      "source_file": "GJT_2015_31_2156.txt",
-      "similarity": 0.3095177710056305,
-      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-06-14T05:27Z",
       "source_file": "GJT_2017_14_0527.txt",
-      "similarity": 0.30317938327789307,
+      "similarity": 0.30317944288253784,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-06-13T19:52Z",
       "source_file": "GJT_2017_13_1952.txt",
-      "similarity": 0.30317938327789307,
+      "similarity": 0.30317944288253784,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2016-03-07T06:26Z",
-      "source_file": "GJT_2016_07_0626.txt",
+      "datetime_utc": "2016-03-07T04:49Z",
+      "source_file": "GJT_2016_07_0449.txt",
       "similarity": 0.3017399311065674,
       "label": "winter",
       "is_severe": false
@@ -56,13 +56,6 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2016-03-07T04:49Z",
-      "source_file": "GJT_2016_07_0449.txt",
-      "similarity": 0.3017399311065674,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
       "datetime_utc": "2016-03-06T23:22Z",
       "source_file": "GJT_2016_06_2322.txt",
       "similarity": 0.3017399311065674,
@@ -70,9 +63,16 @@
       "is_severe": true
     },
     {
+      "datetime_utc": "2016-03-07T06:26Z",
+      "source_file": "GJT_2016_07_0626.txt",
+      "similarity": 0.3017399311065674,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
       "datetime_utc": "2007-05-05T10:24Z",
       "source_file": "GJT_2007_05_1024.txt",
-      "similarity": 0.30152153968811035,
+      "similarity": 0.3015216588973999,
       "label": "winter",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.30433933436870575,
+    "mean_similarity": 0.30433940291404726,
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.30 below confidence floor 0.7",
-    "product_id": "202612231757-KGJT-FXUS65-AFDGJT",
-    "afd_time": "2026-12-23T17:57:00Z",
-    "updated": "2026-12-23T23:06:06.769160+00:00"
+    "product_id": "202612232329-KGJT-FXUS65-AFDGJT",
+    "afd_time": "2026-12-23T23:29:00Z",
+    "updated": "2026-12-24T03:22:33.932514+00:00"
   }
 }
