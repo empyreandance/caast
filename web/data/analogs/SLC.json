@@ -1,91 +1,91 @@
 {
   "office": "SLC",
-  "product_id": "202612241917-KSLC-FXUS65-AFDSLC",
-  "afd_time": "2026-12-24T19:17:00Z",
+  "product_id": "202612251830-KSLC-FXUS65-AFDSLC",
+  "afd_time": "2026-12-25T18:30:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T23:32:58.632005+00:00",
-  "query_preview": "..Observed temperatures this morning were quite cold,\nreaching the single digits to mid-teens across most valleys and\neven below zero in the Wasatch Back and northern mountains. A few\ncherry-picked observations in the highest peaks of northern Utah\neven observed wind chills down to -40F yesterday ev",
+  "updated": "2026-12-25T19:56:26.423422+00:00",
+  "query_preview": "..Weak radar returns can be seen late this morning\nacross northern Utah, though little to no snowfall has\naccumulated. As a shortwave trough crosses the Great Basin this\nafternoon, these showers will marginally intensify, with \norographic showers continuing across the Wasatch through this \nevening b",
   "analogs": [
     {
       "datetime_utc": "2019-03-08T12:11Z",
       "source_file": "SLC_2019_08_1211.txt",
-      "similarity": 0.3611382246017456,
+      "similarity": 0.40554746985435486,
       "label": "winter",
       "is_severe": false
     },
     {
+      "datetime_utc": "2025-07-03T21:43Z",
+      "source_file": "SLC_2025_03_2143.txt",
+      "similarity": 0.3901335597038269,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
       "datetime_utc": "2019-04-25T10:09Z",
       "source_file": "SLC_2019_25_1009.txt",
-      "similarity": 0.35126131772994995,
+      "similarity": 0.38871294260025024,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-05-22T02:35Z",
       "source_file": "SLC_2005_22_0235.txt",
-      "similarity": 0.3461400270462036,
+      "similarity": 0.3866507411003113,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2015-04-19T21:42Z",
       "source_file": "SLC_2015_19_2142.txt",
-      "similarity": 0.34355664253234863,
+      "similarity": 0.38063812255859375,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-08-09T16:15Z",
-      "source_file": "SLC_2004_09_1615.txt",
-      "similarity": 0.3401165008544922,
+      "datetime_utc": "2024-07-10T10:14Z",
+      "source_file": "SLC_2024_10_1014.txt",
+      "similarity": 0.3794597387313843,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-06-21T15:32Z",
+      "source_file": "SLC_2010_21_1532.txt",
+      "similarity": 0.3790736794471741,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-26T22:31Z",
-      "source_file": "SLC_2019_26_2231.txt",
-      "similarity": 0.33962708711624146,
+      "datetime_utc": "2021-04-08T22:06Z",
+      "source_file": "SLC_2021_08_2206.txt",
+      "similarity": 0.3747909367084503,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-07-18T03:20Z",
+      "source_file": "SLC_2004_18_0320.txt",
+      "similarity": 0.37424299120903015,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2020-01-12T12:23Z",
-      "source_file": "SLC_2020_12_1223.txt",
-      "similarity": 0.3364070951938629,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-01-12T16:55Z",
-      "source_file": "SLC_2020_12_1655.txt",
-      "similarity": 0.3364070951938629,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-01-12T16:56Z",
-      "source_file": "SLC_2020_12_1656.txt",
-      "similarity": 0.3364070951938629,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-10-11T10:12Z",
-      "source_file": "SLC_2017_11_1012.txt",
-      "similarity": 0.3362998962402344,
+      "datetime_utc": "2014-04-02T22:09Z",
+      "source_file": "SLC_2014_02_2209.txt",
+      "similarity": 0.3729645609855652,
       "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.2,
-    "mean_similarity": 0.34273609817028045,
-    "n_severe": 2,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.3832214742898941,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.34 below confidence floor 0.7",
-    "product_id": "202612241917-KSLC-FXUS65-AFDSLC",
-    "afd_time": "2026-12-24T19:17:00Z",
-    "updated": "2026-12-24T23:32:58.632005+00:00"
+    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
+    "product_id": "202612251830-KSLC-FXUS65-AFDSLC",
+    "afd_time": "2026-12-25T18:30:00Z",
+    "updated": "2026-12-25T19:56:26.423422+00:00"
   }
 }

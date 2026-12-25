@@ -1,91 +1,91 @@
 {
   "office": "SHV",
-  "product_id": "202612251242-KSHV-FXUS64-AFDSHV",
-  "afd_time": "2026-12-25T12:42:00Z",
+  "product_id": "202612251908-KSHV-FXUS64-AFDSHV",
+  "afd_time": "2026-12-25T19:08:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-25T14:00:26.600655+00:00",
-  "query_preview": "..\nIssued at 1039 PM CST Thu Dec 24 2026\n\nAfter cool conditions today, another cold night will follow.\nTemperatures are likely to fall into the 20s, and a few upper \nteens, at their lowest by daybreak on Christmas morning. These \ntemperatures are higher than Cold Weather Advisory criteria but \nwill ",
+  "updated": "2026-12-25T19:56:26.423422+00:00",
+  "query_preview": "..\nIssued at 105 PM CST Fri Dec 25 2026\n\nAfter a chilly morning, temperatures quickly warmed after daybreak\nunder abundant sunshine and south-southwest surface winds. Warm\nair advection is expected to continue and the low-level southerly\nwill help moisture rapidly return across Southeast Oklahoma, E",
   "analogs": [
     {
       "datetime_utc": "2008-01-30T16:05Z",
       "source_file": "SHV_2008_30_1605_1.txt",
-      "similarity": 0.44768026471138,
+      "similarity": 0.43849700689315796,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2008-05-28T08:39Z",
       "source_file": "SHV_2008_28_0839.txt",
-      "similarity": 0.44003379344940186,
+      "similarity": 0.42904195189476013,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-03-28T16:18Z",
-      "source_file": "SHV_2005_28_1618.txt",
-      "similarity": 0.43243885040283203,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-12-08T09:33Z",
-      "source_file": "SHV_2005_08_0933.txt",
-      "similarity": 0.43128472566604614,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-10-03T01:20Z",
-      "source_file": "SHV_2014_03_0120.txt",
-      "similarity": 0.43032774329185486,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-09-13T01:02Z",
-      "source_file": "SHV_2008_13_0102.txt",
-      "similarity": 0.4288458228111267,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-12-02T03:00Z",
-      "source_file": "SHV_2006_02_0300.txt",
-      "similarity": 0.4285546541213989,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-11-24T20:18Z",
-      "source_file": "SHV_2016_24_2018.txt",
-      "similarity": 0.42802199721336365,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-02-20T21:10Z",
-      "source_file": "SHV_2007_20_2110.txt",
-      "similarity": 0.42784783244132996,
+      "datetime_utc": "2007-10-12T08:00Z",
+      "source_file": "SHV_2007_12_0800.txt",
+      "similarity": 0.42116779088974,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-06-05T19:56Z",
       "source_file": "SHV_2005_05_1956.txt",
-      "similarity": 0.4261440634727478,
+      "similarity": 0.4179648160934448,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-06T05:55Z",
+      "source_file": "SHV_2008_06_0555.txt",
+      "similarity": 0.4100140333175659,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-05T21:23Z",
+      "source_file": "SHV_2008_05_2123.txt",
+      "similarity": 0.4100140333175659,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2005-12-25T09:00Z",
+      "source_file": "SHV_2005_25_0900.txt",
+      "similarity": 0.4059382379055023,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-05-27T00:21Z",
+      "source_file": "SHV_2006_27_0021.txt",
+      "similarity": 0.40556198358535767,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-12-08T09:33Z",
+      "source_file": "SHV_2005_08_0933.txt",
+      "similarity": 0.40525853633880615,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-02-20T21:10Z",
+      "source_file": "SHV_2007_20_2110.txt",
+      "similarity": 0.40467989444732666,
+      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.43211797475814817,
+    "mean_similarity": 0.41481382846832277,
     "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612251242-KSHV-FXUS64-AFDSHV",
-    "afd_time": "2026-12-25T12:42:00Z",
-    "updated": "2026-12-25T14:00:26.600655+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612251908-KSHV-FXUS64-AFDSHV",
+    "afd_time": "2026-12-25T19:08:00Z",
+    "updated": "2026-12-25T19:56:26.423422+00:00"
   }
 }
