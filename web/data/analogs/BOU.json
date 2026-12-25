@@ -1,91 +1,91 @@
 {
   "office": "BOU",
-  "product_id": "202612250555-KBOU-FXUS65-AFDBOU",
-  "afd_time": "2026-12-25T05:55:00Z",
+  "product_id": "202612251155-KBOU-FXUS65-AFDBOU",
+  "afd_time": "2026-12-25T11:55:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-25T06:13:55.584747+00:00",
-  "query_preview": "/Through Thursday/...\nIssued at 138 PM MST Thu Dec 24 2026\n\nObservations show winds are decreasing in the Front Range \nmountains and foothills but gusts are still above 50 mph with some\nof the windy spots near 60 mph. The mountain wave is decreasing \nin strength and the winds will generally decrease",
+  "updated": "2026-12-25T14:00:26.600655+00:00",
+  "query_preview": "/Through Thursday/...\nIssued at 1109 PM MST Thu Dec 24 2026\n\nThe mountain wave has begun to retreat back up the foothills,\nreplaced with a more noticeable silence here at the BOU WFO over\nthe last hour or so. Before its retreat, a slight amplification \ndid allow for the Table Mesa Lab to gust to 82 ",
   "analogs": [
+    {
+      "datetime_utc": "2004-09-30T21:32Z",
+      "source_file": "BOU_2004_30_2132.txt",
+      "similarity": 0.41656598448753357,
+      "label": "tornado",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2006-09-10T08:54Z",
       "source_file": "BOU_2006_10_0854.txt",
-      "similarity": 0.3648494482040405,
+      "similarity": 0.4123367965221405,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-09-28T03:21Z",
+      "source_file": "BOU_2011_28_0321.txt",
+      "similarity": 0.40946388244628906,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-09-27T20:55Z",
+      "source_file": "BOU_2011_27_2055.txt",
+      "similarity": 0.40946388244628906,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-06-16T20:13Z",
+      "source_file": "BOU_2004_16_2013.txt",
+      "similarity": 0.4063763916492462,
+      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-05-14T09:56Z",
       "source_file": "BOU_2006_14_0956.txt",
-      "similarity": 0.3630358874797821,
+      "similarity": 0.4063027501106262,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-09-30T21:32Z",
-      "source_file": "BOU_2004_30_2132.txt",
-      "similarity": 0.36144453287124634,
+      "datetime_utc": "2007-07-08T20:12Z",
+      "source_file": "BOU_2007_08_2012.txt",
+      "similarity": 0.40465766191482544,
       "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-06-02T08:31Z",
+      "source_file": "BOU_2006_02_0831.txt",
+      "similarity": 0.40461409091949463,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-07-22T20:57Z",
       "source_file": "BOU_2007_22_2057_1.txt",
-      "similarity": 0.3603578805923462,
+      "similarity": 0.4041564464569092,
       "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-16T20:13Z",
-      "source_file": "BOU_2004_16_2013.txt",
-      "similarity": 0.3602679967880249,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-04-20T09:22Z",
       "source_file": "BOU_2005_20_0922.txt",
-      "similarity": 0.3592263460159302,
+      "similarity": 0.4021550416946411,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-06-08T20:10Z",
-      "source_file": "BOU_2005_08_2010.txt",
-      "similarity": 0.35751092433929443,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-09-13T21:08Z",
-      "source_file": "BOU_2005_13_2108.txt",
-      "similarity": 0.35685259103775024,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-30T21:18Z",
-      "source_file": "BOU_2009_30_2118_1.txt",
-      "similarity": 0.35675662755966187,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-06-30T21:18Z",
-      "source_file": "BOU_2009_30_2118.txt",
-      "similarity": 0.35675662755966187,
-      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 1.0,
-    "mean_similarity": 0.35970588624477384,
-    "n_severe": 10,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.4076092928647995,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.36 below confidence floor 0.7",
-    "product_id": "202612250555-KBOU-FXUS65-AFDBOU",
-    "afd_time": "2026-12-25T05:55:00Z",
-    "updated": "2026-12-25T06:13:55.584747+00:00"
+    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
+    "product_id": "202612251155-KBOU-FXUS65-AFDBOU",
+    "afd_time": "2026-12-25T11:55:00Z",
+    "updated": "2026-12-25T14:00:26.600655+00:00"
   }
 }

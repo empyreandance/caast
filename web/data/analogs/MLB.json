@@ -1,91 +1,91 @@
 {
   "office": "MLB",
-  "product_id": "202612250601-KMLB-FXUS62-AFDMLB",
-  "afd_time": "2026-12-25T06:01:00Z",
+  "product_id": "202612251112-KMLB-FXUS62-AFDMLB",
+  "afd_time": "2026-12-25T11:12:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-25T06:13:55.584747+00:00",
-  "query_preview": "..\nIssued at 139 PM EST Thu Dec 24 2026\n\nCurrent-Early Evening...Unseasonably warm (80s) and humid (dewpoints \n70s) conditions this afternoon ahead of an approaching strong cold \nfront. Many warm low records (70s) from early this morning, but they \nwon't hold until midnight as much colder air will r",
+  "updated": "2026-12-25T14:00:26.600655+00:00",
+  "query_preview": "..\nIssued at 314 AM EST Fri Dec 25 2026\n\nToday...Much colder temperatures today will likely come as a \nshock after above normal temps yesterday and even record highs at \nVero Beach and Fort Pierce. The showers will end early this \nmorning as much drier air in the low and mid levels advects in. \nHowe",
   "analogs": [
-    {
-      "datetime_utc": "2011-10-05T07:31Z",
-      "source_file": "MLB_2011_05_0731.txt",
-      "similarity": 0.4629809856414795,
-      "label": "tornado",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2005-01-18T07:30Z",
       "source_file": "MLB_2005_18_0730.txt",
-      "similarity": 0.44560956954956055,
+      "similarity": 0.439479798078537,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2016-10-03T08:37Z",
+      "source_file": "MLB_2016_03_0837.txt",
+      "similarity": 0.42954838275909424,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2023-11-03T19:56Z",
       "source_file": "MLB_2023_03_1956.txt",
-      "similarity": 0.4378123879432678,
+      "similarity": 0.4257034957408905,
       "label": "quiet",
       "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-12-16T15:49Z",
+      "source_file": "MLB_2010_16_1549_1.txt",
+      "similarity": 0.4251498579978943,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-12-16T15:49Z",
+      "source_file": "MLB_2010_16_1549.txt",
+      "similarity": 0.4251498579978943,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-10-05T07:31Z",
+      "source_file": "MLB_2011_05_0731.txt",
+      "similarity": 0.4251254200935364,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2005-06-14T18:16Z",
       "source_file": "MLB_2005_14_1816.txt",
-      "similarity": 0.43026286363601685,
+      "similarity": 0.422174870967865,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2018-10-27T19:10Z",
-      "source_file": "MLB_2018_27_1910.txt",
-      "similarity": 0.4298061728477478,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-11-08T09:43Z",
-      "source_file": "MLB_2009_08_0943.txt",
-      "similarity": 0.4292416572570801,
+      "datetime_utc": "2006-12-31T09:16Z",
+      "source_file": "MLB_2006_31_0916.txt",
+      "similarity": 0.4218798279762268,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2024-09-16T11:44Z",
-      "source_file": "MLB_2024_16_1144.txt",
-      "similarity": 0.42553088068962097,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2009-11-08T09:43Z",
+      "source_file": "MLB_2009_08_0943.txt",
+      "similarity": 0.41891491413116455,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2024-09-16T18:25Z",
-      "source_file": "MLB_2024_16_1825.txt",
-      "similarity": 0.42553088068962097,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-09-16T08:45Z",
-      "source_file": "MLB_2024_16_0845.txt",
-      "similarity": 0.42553088068962097,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-02-01T19:54Z",
-      "source_file": "MLB_2006_01_1954.txt",
-      "similarity": 0.4232250452041626,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2010-04-13T08:38Z",
+      "source_file": "MLB_2010_13_0838.txt",
+      "similarity": 0.4182628393173218,
+      "label": "quiet",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.4335531324148178,
-    "n_severe": 7,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.42513892650604246,
+    "n_severe": 3,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612250601-KMLB-FXUS62-AFDMLB",
-    "afd_time": "2026-12-25T06:01:00Z",
-    "updated": "2026-12-25T06:13:55.584747+00:00"
+    "product_id": "202612251112-KMLB-FXUS62-AFDMLB",
+    "afd_time": "2026-12-25T11:12:00Z",
+    "updated": "2026-12-25T14:00:26.600655+00:00"
   }
 }
