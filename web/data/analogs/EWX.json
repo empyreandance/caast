@@ -1,44 +1,51 @@
 {
   "office": "EWX",
-  "product_id": "202612241815-KEWX-FXUS64-AFDEWX-CCA",
-  "afd_time": "2026-12-24T18:15:00Z",
+  "product_id": "202612250533-KEWX-FXUS64-AFDEWX",
+  "afd_time": "2026-12-25T05:33:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-24T23:32:58.632005+00:00",
+  "updated": "2026-12-25T06:13:55.584747+00:00",
   "query_preview": "..\n(Saturday through next Thursday)\nIssued at 1211 PM CST Thu Dec 24 2026\n\nA quiet, mostly zonal upper-level pattern will hold through the \nlong term. A shortwave passing through Kansas and Oklahoma will \nsend a dry cold front across the region Saturday afternoon and \nevening. Ahead of this front, s",
   "analogs": [
     {
-      "datetime_utc": "2019-02-03T04:44Z",
-      "source_file": "EWX_2019_03_0444.txt",
-      "similarity": 0.5143687129020691,
+      "datetime_utc": "2019-02-02T20:55Z",
+      "source_file": "EWX_2019_02_2055.txt",
+      "similarity": 0.5143687725067139,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-02-02T23:24Z",
       "source_file": "EWX_2019_02_2324_1.txt",
-      "similarity": 0.5143687129020691,
+      "similarity": 0.5143687725067139,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-02-02T20:55Z",
-      "source_file": "EWX_2019_02_2055.txt",
-      "similarity": 0.5143687129020691,
+      "datetime_utc": "2019-02-03T04:44Z",
+      "source_file": "EWX_2019_03_0444.txt",
+      "similarity": 0.5143687725067139,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2019-02-03T03:08Z",
       "source_file": "EWX_2019_03_0308.txt",
-      "similarity": 0.5143687129020691,
+      "similarity": 0.5143687725067139,
       "label": "winter",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-04-03T19:37Z",
       "source_file": "EWX_2016_03_1937.txt",
-      "similarity": 0.5115790963172913,
+      "similarity": 0.511579155921936,
       "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-06-10T11:28Z",
+      "source_file": "EWX_2019_10_1128.txt",
+      "similarity": 0.5042369365692139,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
@@ -56,23 +63,16 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2019-06-10T11:28Z",
-      "source_file": "EWX_2019_10_1128.txt",
-      "similarity": 0.5042369365692139,
+      "datetime_utc": "2014-07-19T17:51Z",
+      "source_file": "EWX_2014_19_1751.txt",
+      "similarity": 0.5031112432479858,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-07-19T08:19Z",
       "source_file": "EWX_2014_19_0819.txt",
-      "similarity": 0.5031110644340515,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-07-19T17:51Z",
-      "source_file": "EWX_2014_19_1751.txt",
-      "similarity": 0.5031110644340515,
+      "similarity": 0.5031112432479858,
       "label": "severe_wind",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.6,
-    "mean_similarity": 0.5087986886501312,
+    "mean_similarity": 0.5087987542152405,
     "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612241815-KEWX-FXUS64-AFDEWX-CCA",
-    "afd_time": "2026-12-24T18:15:00Z",
-    "updated": "2026-12-24T23:32:58.632005+00:00"
+    "product_id": "202612250533-KEWX-FXUS64-AFDEWX",
+    "afd_time": "2026-12-25T05:33:00Z",
+    "updated": "2026-12-25T06:13:55.584747+00:00"
   }
 }

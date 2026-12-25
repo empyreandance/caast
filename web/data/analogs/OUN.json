@@ -1,91 +1,91 @@
 {
   "office": "OUN",
-  "product_id": "202612242324-KOUN-FXUS64-AFDOUN",
-  "afd_time": "2026-12-24T23:24:00Z",
+  "product_id": "202612250616-KOUN-FXUS64-AFDOUN",
+  "afd_time": "2026-12-25T06:16:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-24T23:32:58.632005+00:00",
-  "query_preview": "..\n(Sunday through Wednesday)\nIssued at 112 AM CST Thu Dec 24 2026\n\nAnother front is anticipated on Monday with breezy winds\nassociated with that feature. Other than that, afternoon\ntemperatures are expected to remain fairly steady (in the 50's) on \nSunday and through middle of next week. No precipi",
+  "updated": "2026-12-25T06:13:55.584747+00:00",
+  "query_preview": "..\n(Monday through Thursday)\nIssued at 1215 AM CST Fri Dec 25 2026\n\nIn the wake of the shortwave Monday, another cold front will dive \nsouth across Oklahoma with breezy afternoon northwest winds. Once \nagain, cold air advection will remain weak with highs generally \nremaining near normal in the 50s.",
   "analogs": [
+    {
+      "datetime_utc": "2006-08-07T19:58Z",
+      "source_file": "OUN_2006_07_1958.txt",
+      "similarity": 0.5316144227981567,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2011-11-23T12:15Z",
+      "source_file": "OUN_2011_23_1215.txt",
+      "similarity": 0.5281857252120972,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2011-11-23T17:21Z",
+      "source_file": "OUN_2011_23_1721.txt",
+      "similarity": 0.5281857252120972,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-10-17T02:25Z",
+      "source_file": "OUN_2015_17_0225.txt",
+      "similarity": 0.5280195474624634,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2009-08-25T01:55Z",
       "source_file": "OUN_2009_25_0155.txt",
-      "similarity": 0.46195143461227417,
+      "similarity": 0.5275920629501343,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-09-05T09:47Z",
       "source_file": "OUN_2012_05_0947.txt",
-      "similarity": 0.4451119601726532,
+      "similarity": 0.5262366533279419,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-09-05T11:42Z",
       "source_file": "OUN_2012_05_1142.txt",
-      "similarity": 0.4451119601726532,
+      "similarity": 0.5262366533279419,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2013-01-15T09:50Z",
-      "source_file": "OUN_2013_15_0950.txt",
-      "similarity": 0.44280168414115906,
-      "label": "quiet",
+      "datetime_utc": "2014-02-03T17:46Z",
+      "source_file": "OUN_2014_03_1746.txt",
+      "similarity": 0.5227365493774414,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2013-01-15T11:40Z",
-      "source_file": "OUN_2013_15_1140.txt",
-      "similarity": 0.44280168414115906,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2013-01-15T16:40Z",
-      "source_file": "OUN_2013_15_1640.txt",
-      "similarity": 0.44280168414115906,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2007-06-05T09:21Z",
-      "source_file": "OUN_2007_05_0921_1.txt",
-      "similarity": 0.4425644278526306,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-06-19T15:55Z",
-      "source_file": "OUN_2005_19_1555.txt",
-      "similarity": 0.44129297137260437,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-08-27T02:41Z",
-      "source_file": "OUN_2010_27_0241.txt",
-      "similarity": 0.4380519986152649,
-      "label": "severe_wind",
+      "datetime_utc": "2004-09-13T08:06Z",
+      "source_file": "OUN_2004_13_0806.txt",
+      "similarity": 0.5223531723022461,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-07-16T15:27Z",
       "source_file": "OUN_2012_16_1527.txt",
-      "similarity": 0.4342561364173889,
+      "similarity": 0.5215238332748413,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.6,
-    "mean_similarity": 0.44367459416389465,
-    "n_severe": 6,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.5262684345245361,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612242324-KOUN-FXUS64-AFDOUN",
-    "afd_time": "2026-12-24T23:24:00Z",
-    "updated": "2026-12-24T23:32:58.632005+00:00"
+    "reason": "top-10 mean similarity 0.53 below confidence floor 0.7",
+    "product_id": "202612250616-KOUN-FXUS64-AFDOUN",
+    "afd_time": "2026-12-25T06:16:00Z",
+    "updated": "2026-12-25T06:13:55.584747+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "BGM",
-  "product_id": "202612241906-KBGM-FXUS61-AFDBGM",
-  "afd_time": "2026-12-24T19:06:00Z",
+  "product_id": "202612250559-KBGM-FXUS61-AFDBGM",
+  "afd_time": "2026-12-25T05:59:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-24T23:32:58.632005+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...\n\nWidespread rainshowers will continue across the region this \nafternoon. The Wind Advisory has been dropped as the threat for \nstrong synoptic winds has dissipated, but we could see some \ngusty winds from shallow, weak convective cells that are moving \nacross the area ahead of a ",
+  "updated": "2026-12-25T06:13:55.584747+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...\n\nPrecipitation from the departing low pressure system has mainly\nchanged to snowfall, with areas in NE PA and the Catskills\ncurrently still a little too warm for that transition, but it's\nexpected to occur over the next few hours. The edge of\nprecipitation can already be seen on ",
   "analogs": [
     {
-      "datetime_utc": "2004-07-15T02:46Z",
-      "source_file": "BGM_2004_15_0246.txt",
-      "similarity": 0.3884678781032562,
-      "label": "quiet",
+      "datetime_utc": "2022-04-25T01:38Z",
+      "source_file": "BGM_2022_25_0138.txt",
+      "similarity": 0.3825429081916809,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-07-14T23:16Z",
-      "source_file": "BGM_2004_14_2316.txt",
-      "similarity": 0.3884678781032562,
-      "label": "quiet",
+      "datetime_utc": "2022-04-25T06:35Z",
+      "source_file": "BGM_2022_25_0635.txt",
+      "similarity": 0.3825429081916809,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-07-14T18:19Z",
-      "source_file": "BGM_2004_14_1819.txt",
-      "similarity": 0.3884678781032562,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2022-04-24T22:31Z",
+      "source_file": "BGM_2022_24_2231.txt",
+      "similarity": 0.3825429081916809,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T08:05Z",
-      "source_file": "BGM_2021_17_0805.txt",
-      "similarity": 0.38617220520973206,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2022-04-24T23:35Z",
+      "source_file": "BGM_2022_24_2335.txt",
+      "similarity": 0.3825429081916809,
+      "label": "tornado",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2021-03-17T17:50Z",
-      "source_file": "BGM_2021_17_1750.txt",
-      "similarity": 0.38617220520973206,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-03-17T07:47Z",
-      "source_file": "BGM_2021_17_0747.txt",
-      "similarity": 0.38617220520973206,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2021-03-17T16:27Z",
-      "source_file": "BGM_2021_17_1627.txt",
-      "similarity": 0.38617220520973206,
-      "label": "flood",
-      "is_severe": false
+      "datetime_utc": "2022-04-24T19:45Z",
+      "source_file": "BGM_2022_24_1945.txt",
+      "similarity": 0.3825429081916809,
+      "label": "tornado",
+      "is_severe": true
     },
     {
       "datetime_utc": "2018-05-22T06:56Z",
       "source_file": "BGM_2018_22_0656.txt",
-      "similarity": 0.3836223781108856,
+      "similarity": 0.3780781030654907,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-22T11:08Z",
       "source_file": "BGM_2018_22_1108.txt",
-      "similarity": 0.3836223781108856,
+      "similarity": 0.3780781030654907,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2018-05-22T07:49Z",
       "source_file": "BGM_2018_22_0749.txt",
-      "similarity": 0.3836223781108856,
+      "similarity": 0.3780781030654907,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-05-22T17:47Z",
+      "source_file": "BGM_2018_22_1747.txt",
+      "similarity": 0.3780781030654907,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2018-05-22T14:50Z",
+      "source_file": "BGM_2018_22_1450.txt",
+      "similarity": 0.3780781030654907,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.38609595894813536,
-    "n_severe": 3,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.3803105056285858,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
-    "product_id": "202612241906-KBGM-FXUS61-AFDBGM",
-    "afd_time": "2026-12-24T19:06:00Z",
-    "updated": "2026-12-24T23:32:58.632005+00:00"
+    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
+    "product_id": "202612250559-KBGM-FXUS61-AFDBGM",
+    "afd_time": "2026-12-25T05:59:00Z",
+    "updated": "2026-12-25T06:13:55.584747+00:00"
   }
 }
