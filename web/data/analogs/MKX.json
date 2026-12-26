@@ -1,92 +1,92 @@
 {
   "office": "MKX",
-  "product_id": "202612261232-KMKX-FXUS63-AFDMKX",
-  "afd_time": "2026-12-26T12:32:00Z",
+  "product_id": "202612261920-KMKX-FXUS63-AFDMKX",
+  "afd_time": "2026-12-26T19:20:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T13:17:42.256488+00:00",
-  "query_preview": "..\nIssued 1220 AM CST Sat Dec 26 2026\n\nMonday through Friday:\n\nHigh pressure along with drier and milder pattern continues \ninto the start of next week. Models still look to bring a mid-\nlevel trough across the central CONUS later Monday into Tuesday,\nbut upper- level forcing and moisture continue t",
+  "updated": "2026-12-26T22:01:57.538305+00:00",
+  "query_preview": "..\nIssued 1249 PM CST Sat Dec 26 2026\n\nMonday through Saturday:\n\nA quiet week is in store as persistent troughing over the\neastern US and high pressure over the Great Lakes will prohibit\nthe formation of any large storm systems. Expect a mix of sun\nand clouds through the week, with above normal high",
   "analogs": [
     {
       "datetime_utc": "2005-01-27T08:41Z",
       "source_file": "MKX_2005_27_0841.txt",
-      "similarity": 0.9314500093460083,
+      "similarity": 0.7924246788024902,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2021-06-08T13:44Z",
+      "source_file": "MKX_2021_08_1344.txt",
+      "similarity": 0.7714115381240845,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-06-08T08:40Z",
+      "source_file": "MKX_2021_08_0840.txt",
+      "similarity": 0.7714115381240845,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-09-28T08:40Z",
+      "source_file": "MKX_2004_28_0840.txt",
+      "similarity": 0.7634831666946411,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2011-01-17T21:13Z",
       "source_file": "MKX_2011_17_2113.txt",
-      "similarity": 0.9291854500770569,
+      "similarity": 0.7595802545547485,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-11-21T09:28Z",
-      "source_file": "MKX_2005_21_0928.txt",
-      "similarity": 0.9262216687202454,
-      "label": "winter",
-      "is_severe": false
+      "datetime_utc": "2011-02-11T09:18Z",
+      "source_file": "MKX_2011_11_0918.txt",
+      "similarity": 0.7535045742988586,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2011-01-14T20:56Z",
       "source_file": "MKX_2011_14_2056.txt",
-      "similarity": 0.915625274181366,
+      "similarity": 0.7527056932449341,
       "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-08-26T08:14Z",
-      "source_file": "MKX_2006_26_0814.txt",
-      "similarity": 0.9067544937133789,
-      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-08-17T08:02Z",
       "source_file": "MKX_2006_17_0802.txt",
-      "similarity": 0.9036213755607605,
+      "similarity": 0.746572732925415,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-09-28T08:40Z",
-      "source_file": "MKX_2004_28_0840.txt",
-      "similarity": 0.9004415273666382,
-      "label": "quiet",
+      "datetime_utc": "2005-11-19T20:58Z",
+      "source_file": "MKX_2005_19_2058.txt",
+      "similarity": 0.743437647819519,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-07-07T08:00Z",
-      "source_file": "MKX_2005_07_0800.txt",
-      "similarity": 0.8975043296813965,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2006-04-30T19:11Z",
-      "source_file": "MKX_2006_30_1911.txt",
-      "similarity": 0.8950926065444946,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-01-13T20:34Z",
-      "source_file": "MKX_2005_13_2034.txt",
-      "similarity": 0.8920875787734985,
+      "datetime_utc": "2006-11-02T10:05Z",
+      "source_file": "MKX_2006_02_1005.txt",
+      "similarity": 0.7427562475204468,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
-    "level": "QUIET",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.9097984313964844,
+    "level": "LOW",
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.7597288072109223,
     "base_rate": 0.5278065630397236,
-    "signal_value": -0.42780656303972364,
-    "n_severe": 1,
+    "signal_value": -0.1278065630397236,
+    "n_severe": 4,
     "n_total": 10,
-    "product_id": "202612261232-KMKX-FXUS63-AFDMKX",
-    "afd_time": "2026-12-26T12:32:00Z",
-    "updated": "2026-12-26T13:17:42.256488+00:00"
+    "product_id": "202612261920-KMKX-FXUS63-AFDMKX",
+    "afd_time": "2026-12-26T19:20:00Z",
+    "updated": "2026-12-26T22:01:57.538305+00:00"
   }
 }

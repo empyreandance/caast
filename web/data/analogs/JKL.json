@@ -1,91 +1,91 @@
 {
   "office": "JKL",
-  "product_id": "202612261150-KJKL-FXUS63-AFDJKL-AAA",
-  "afd_time": "2026-12-26T11:50:00Z",
+  "product_id": "202612262053-KJKL-FXUS63-AFDJKL",
+  "afd_time": "2026-12-26T20:53:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T13:17:42.256488+00:00",
-  "query_preview": "..(Sunday night through Friday)\nIssued at 530 AM EST SAT DEC 26 2026\n\nThe synoptic weather pattern looks quite progressive at the \nbeginning the long term forecast period. On Sunday night, model \nguidance collectively depicts a shortwave trough taking on a more \nnegative orientation as it propagates",
+  "updated": "2026-12-26T22:01:57.538305+00:00",
+  "query_preview": "..(Monday through Saturday)\nIssued at 353 PM EST SAT DEC 26 2026\n\nAn amplified and mainly progressive long wave pattern will be in \nplace over the CONUS through next week. On Monday, a closed low \nwill be positioned off of the North Carolina Coast, with ridging \naligned from the Great Lakes through ",
   "analogs": [
+    {
+      "datetime_utc": "2023-07-05T19:13Z",
+      "source_file": "JKL_2023_05_1913.txt",
+      "similarity": 0.38407862186431885,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-07-05T11:34Z",
+      "source_file": "JKL_2023_05_1134.txt",
+      "similarity": 0.38407862186431885,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2023-07-05T08:55Z",
+      "source_file": "JKL_2023_05_0855_1.txt",
+      "similarity": 0.38407862186431885,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2004-08-09T09:27Z",
+      "source_file": "JKL_2004_09_0927.txt",
+      "similarity": 0.3821637034416199,
+      "label": "severe_hail",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2004-08-09T02:17Z",
       "source_file": "JKL_2004_09_0217.txt",
-      "similarity": 0.3952922821044922,
+      "similarity": 0.3821637034416199,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-08-08T21:13Z",
       "source_file": "JKL_2004_08_2113.txt",
-      "similarity": 0.3952922821044922,
+      "similarity": 0.3821637034416199,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2004-08-09T09:27Z",
-      "source_file": "JKL_2004_09_0927.txt",
-      "similarity": 0.3952922821044922,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-10-20T21:24Z",
-      "source_file": "JKL_2004_20_2124.txt",
-      "similarity": 0.3777897357940674,
+      "datetime_utc": "2005-02-06T19:40Z",
+      "source_file": "JKL_2005_06_1940.txt",
+      "similarity": 0.3752363920211792,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-10-21T01:38Z",
-      "source_file": "JKL_2004_21_0138.txt",
-      "similarity": 0.3777897357940674,
+      "datetime_utc": "2005-02-07T10:18Z",
+      "source_file": "JKL_2005_07_1018.txt",
+      "similarity": 0.3752363920211792,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-10-20T16:02Z",
-      "source_file": "JKL_2004_20_1602.txt",
-      "similarity": 0.3777897357940674,
+      "datetime_utc": "2005-02-07T15:53Z",
+      "source_file": "JKL_2005_07_1553.txt",
+      "similarity": 0.3752363920211792,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2004-10-20T09:35Z",
-      "source_file": "JKL_2004_20_0935.txt",
-      "similarity": 0.3777897357940674,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-08-29T05:50Z",
-      "source_file": "JKL_2009_29_0550.txt",
-      "similarity": 0.3762282729148865,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-09-23T20:54Z",
-      "source_file": "JKL_2020_23_2054.txt",
-      "similarity": 0.37559905648231506,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-09-23T08:25Z",
-      "source_file": "JKL_2020_23_0825.txt",
-      "similarity": 0.37559905648231506,
-      "label": "quiet",
+      "datetime_utc": "2009-01-08T05:52Z",
+      "source_file": "JKL_2009_08_0552.txt",
+      "similarity": 0.3718566298484802,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.3,
-    "mean_similarity": 0.38244621753692626,
-    "n_severe": 3,
+    "severe_fraction": 0.6,
+    "mean_similarity": 0.3796292781829834,
+    "n_severe": 6,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612261150-KJKL-FXUS63-AFDJKL-AAA",
-    "afd_time": "2026-12-26T11:50:00Z",
-    "updated": "2026-12-26T13:17:42.256488+00:00"
+    "product_id": "202612262053-KJKL-FXUS63-AFDJKL",
+    "afd_time": "2026-12-26T20:53:00Z",
+    "updated": "2026-12-26T22:01:57.538305+00:00"
   }
 }

@@ -1,42 +1,35 @@
 {
   "office": "MFL",
-  "product_id": "202612261250-KMFL-FXUS62-AFDMFL",
-  "afd_time": "2026-12-26T12:50:00Z",
+  "product_id": "202612261735-KMFL-FXUS62-AFDMFL",
+  "afd_time": "2026-12-26T17:35:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T13:17:42.256488+00:00",
+  "updated": "2026-12-26T22:01:57.538305+00:00",
   "query_preview": "..\n(Sunday night through Friday)\nIssued at 157 AM EST Sat Dec 26 2026\n\nA deepening upper trough and attendant surface low pressure system \nwill continue to slide eastward into the eastern half of the \nContiguous United States on Sunday night into Monday, allowing the \nsame cold front ahead of which ",
   "analogs": [
     {
       "datetime_utc": "2012-01-02T11:28Z",
       "source_file": "MFL_2012_02_1128.txt",
-      "similarity": 0.42333370447158813,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2012-01-02T11:42Z",
-      "source_file": "MFL_2012_02_1142.txt",
-      "similarity": 0.42333370447158813,
+      "similarity": 0.4233337342739105,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2012-01-02T18:00Z",
       "source_file": "MFL_2012_02_1800.txt",
-      "similarity": 0.42333370447158813,
+      "similarity": 0.4233337342739105,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2012-01-02T11:42Z",
+      "source_file": "MFL_2012_02_1142.txt",
+      "similarity": 0.4233337342739105,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2018-01-12T08:53Z",
       "source_file": "MFL_2018_12_0853.txt",
-      "similarity": 0.4123994708061218,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-01-12T17:25Z",
-      "source_file": "MFL_2018_12_1725.txt",
       "similarity": 0.4123994708061218,
       "label": "quiet",
       "is_severe": false
@@ -49,30 +42,37 @@
       "is_severe": false
     },
     {
-      "datetime_utc": "2014-09-18T01:22Z",
-      "source_file": "MFL_2014_18_0122.txt",
-      "similarity": 0.41077762842178345,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-09-17T23:43Z",
-      "source_file": "MFL_2014_17_2343.txt",
-      "similarity": 0.41077762842178345,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2018-01-12T17:25Z",
+      "source_file": "MFL_2018_12_1725.txt",
+      "similarity": 0.4123994708061218,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2014-09-17T18:18Z",
       "source_file": "MFL_2014_17_1818.txt",
-      "similarity": 0.41077762842178345,
+      "similarity": 0.4107777774333954,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-09-18T01:22Z",
+      "source_file": "MFL_2014_18_0122.txt",
+      "similarity": 0.4107777774333954,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-09-18T05:54Z",
       "source_file": "MFL_2014_18_0554.txt",
-      "similarity": 0.41077762842178345,
+      "similarity": 0.4107777774333954,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2014-09-17T23:43Z",
+      "source_file": "MFL_2014_17_2343.txt",
+      "similarity": 0.4107777774333954,
       "label": "severe_wind",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.4,
-    "mean_similarity": 0.41503100395202636,
+    "mean_similarity": 0.41503107249736787,
     "n_severe": 4,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612261250-KMFL-FXUS62-AFDMFL",
-    "afd_time": "2026-12-26T12:50:00Z",
-    "updated": "2026-12-26T13:17:42.256488+00:00"
+    "product_id": "202612261735-KMFL-FXUS62-AFDMFL",
+    "afd_time": "2026-12-26T17:35:00Z",
+    "updated": "2026-12-26T22:01:57.538305+00:00"
   }
 }
