@@ -1,91 +1,91 @@
 {
   "office": "BUF",
-  "product_id": "202612251936-KBUF-FXUS61-AFDBUF",
-  "afd_time": "2026-12-25T19:36:00Z",
+  "product_id": "202612260012-KBUF-FXUS61-AFDBUF",
+  "afd_time": "2026-12-26T00:12:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-25T19:56:26.423422+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...Locally heavy lake effect snow and gusty winds \ncontinues northeast of the lakes into this evening, then tapers \noff tonight.\n\nLake-induced equilibrium levels around 10k feet on a stout \nsouthwesterly low level flow will keep bands of heavy lake effect \nsnow going through this eve",
+  "updated": "2026-12-26T06:02:56.903540+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...Locally heavy lake effect snow and gusty winds \nacross north-central NY tonight.\n\nLake effect snow has quickly diminished off Lake Erie this\nevening. Lake-induced equilibrium levels around 10k feet on a \nstout southwesterly low level flow will keep bands of heavy lake\neffect snow ",
   "analogs": [
-    {
-      "datetime_utc": "2012-05-13T20:00Z",
-      "source_file": "BUF_2012_13_2000.txt",
-      "similarity": 0.3741857707500458,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2012-05-14T05:26Z",
-      "source_file": "BUF_2012_14_0526.txt",
-      "similarity": 0.3741857707500458,
-      "label": "severe_hail",
-      "is_severe": true
-    },
     {
       "datetime_utc": "2012-05-13T23:37Z",
       "source_file": "BUF_2012_13_2337.txt",
-      "similarity": 0.3741857707500458,
+      "similarity": 0.39493632316589355,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2012-05-14T00:23Z",
       "source_file": "BUF_2012_14_0023.txt",
-      "similarity": 0.3741857707500458,
+      "similarity": 0.39493632316589355,
       "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-07-05T13:53Z",
-      "source_file": "BUF_2009_05_1353.txt",
-      "similarity": 0.3682771921157837,
-      "label": "severe_wind",
+      "datetime_utc": "2012-05-14T05:26Z",
+      "source_file": "BUF_2012_14_0526.txt",
+      "similarity": 0.39493632316589355,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-07-05T07:30Z",
-      "source_file": "BUF_2009_05_0730.txt",
-      "similarity": 0.3682771921157837,
-      "label": "severe_wind",
+      "datetime_utc": "2012-05-13T20:00Z",
+      "source_file": "BUF_2012_13_2000.txt",
+      "similarity": 0.39493632316589355,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-07-05T11:39Z",
-      "source_file": "BUF_2009_05_1139.txt",
-      "similarity": 0.3682771921157837,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2011-12-26T18:31Z",
-      "source_file": "BUF_2011_26_1831.txt",
-      "similarity": 0.3652055263519287,
-      "label": "quiet",
+      "datetime_utc": "2025-11-29T11:42Z",
+      "source_file": "BUF_2025_29_1142.txt",
+      "similarity": 0.3859434127807617,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-12-26T15:42Z",
-      "source_file": "BUF_2011_26_1542.txt",
-      "similarity": 0.3652055263519287,
-      "label": "quiet",
+      "datetime_utc": "2025-11-29T07:17Z",
+      "source_file": "BUF_2025_29_0717.txt",
+      "similarity": 0.3859434127807617,
+      "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-10-01T18:40Z",
-      "source_file": "BUF_2005_01_1840.txt",
-      "similarity": 0.3636215925216675,
-      "label": "quiet",
+      "datetime_utc": "2025-11-28T20:17Z",
+      "source_file": "BUF_2025_28_2017.txt",
+      "similarity": 0.3853905200958252,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2025-11-29T00:04Z",
+      "source_file": "BUF_2025_29_0004.txt",
+      "similarity": 0.3853905200958252,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-12-08T00:52Z",
+      "source_file": "BUF_2019_08_0052.txt",
+      "similarity": 0.38472720980644226,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-12-07T22:14Z",
+      "source_file": "BUF_2019_07_2214.txt",
+      "similarity": 0.38472720980644226,
+      "label": "winter",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.3695607304573059,
-    "n_severe": 7,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.38918675780296325,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.37 below confidence floor 0.7",
-    "product_id": "202612251936-KBUF-FXUS61-AFDBUF",
-    "afd_time": "2026-12-25T19:36:00Z",
-    "updated": "2026-12-25T19:56:26.423422+00:00"
+    "reason": "top-10 mean similarity 0.39 below confidence floor 0.7",
+    "product_id": "202612260012-KBUF-FXUS61-AFDBUF",
+    "afd_time": "2026-12-26T00:12:00Z",
+    "updated": "2026-12-26T06:02:56.903540+00:00"
   }
 }
