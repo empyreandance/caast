@@ -1,78 +1,78 @@
 {
   "office": "MAF",
-  "product_id": "202612260441-KMAF-FXUS64-AFDMAF",
-  "afd_time": "2026-12-26T04:41:00Z",
+  "product_id": "202612261134-KMAF-FXUS64-AFDMAF",
+  "afd_time": "2026-12-26T11:34:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T06:02:56.903540+00:00",
-  "query_preview": "..\n(Sunday through Thursday)\nIssued at 111 PM CST Fri Dec 25 2026\n\nAs winds from northwest and then north decrease through Saturday \nnight into Sunday morning, cooler temperatures and calmer weather \nreturn late weekend through early week. This occurs as \ndisturbances continue developing across the ",
+  "updated": "2026-12-26T13:17:42.256488+00:00",
+  "query_preview": "..\n(Sunday night through Friday)\nIssued at 138 AM CST Sat Dec 26 2026\n\nA second upper trough moves into the Great Plains Sunday night and\nMonday bringing a reinforcing push of cool air, keeping temps near\nnormal early next week. Westerly flow develops by Wednesday\nsending temperatures back up into t",
   "analogs": [
+    {
+      "datetime_utc": "2010-11-11T15:56Z",
+      "source_file": "MAF_2010_11_1556.txt",
+      "similarity": 0.5163851976394653,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-01-28T09:17Z",
+      "source_file": "MAF_2017_28_0917.txt",
+      "similarity": 0.5162381529808044,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2005-02-06T19:04Z",
       "source_file": "MAF_2005_06_1904.txt",
-      "similarity": 0.5005654692649841,
+      "similarity": 0.514604389667511,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-03-14T22:31Z",
-      "source_file": "MAF_2005_14_2231.txt",
-      "similarity": 0.49403515458106995,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-01-07T08:31Z",
-      "source_file": "MAF_2017_07_0831_3.txt",
-      "similarity": 0.49401381611824036,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-08-31T09:28Z",
-      "source_file": "MAF_2004_31_0928.txt",
-      "similarity": 0.4925609230995178,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2009-01-02T20:08Z",
-      "source_file": "MAF_2009_02_2008.txt",
-      "similarity": 0.48965951800346375,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2016-12-03T20:11Z",
-      "source_file": "MAF_2016_03_2011.txt",
-      "similarity": 0.48952972888946533,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-11-22T09:45Z",
-      "source_file": "MAF_2019_22_0945.txt",
-      "similarity": 0.48899227380752563,
+      "datetime_utc": "2007-01-28T10:03Z",
+      "source_file": "MAF_2007_28_1003.txt",
+      "similarity": 0.512619137763977,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2010-11-11T15:56Z",
-      "source_file": "MAF_2010_11_1556.txt",
-      "similarity": 0.4886457026004791,
+      "datetime_utc": "2009-09-12T19:35Z",
+      "source_file": "MAF_2009_12_1935.txt",
+      "similarity": 0.5118942260742188,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2009-03-31T03:03Z",
-      "source_file": "MAF_2009_31_0303.txt",
-      "similarity": 0.4885515570640564,
+      "datetime_utc": "2016-01-05T18:22Z",
+      "source_file": "MAF_2016_05_1822.txt",
+      "similarity": 0.5112122893333435,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2018-09-12T16:52Z",
+      "source_file": "MAF_2018_12_1652.txt",
+      "similarity": 0.511061429977417,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2022-01-21T17:11Z",
-      "source_file": "MAF_2022_21_1711.txt",
-      "similarity": 0.48792144656181335,
+      "datetime_utc": "2022-11-25T10:44Z",
+      "source_file": "MAF_2022_25_1044.txt",
+      "similarity": 0.508444607257843,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-11-25T11:40Z",
+      "source_file": "MAF_2022_25_1140.txt",
+      "similarity": 0.508444607257843,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-11-25T17:58Z",
+      "source_file": "MAF_2022_25_1758.txt",
+      "similarity": 0.508444607257843,
       "label": "winter",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.0,
-    "mean_similarity": 0.49144755899906156,
+    "mean_similarity": 0.5119348645210267,
     "n_severe": 0,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.49 below confidence floor 0.7",
-    "product_id": "202612260441-KMAF-FXUS64-AFDMAF",
-    "afd_time": "2026-12-26T04:41:00Z",
-    "updated": "2026-12-26T06:02:56.903540+00:00"
+    "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
+    "product_id": "202612261134-KMAF-FXUS64-AFDMAF",
+    "afd_time": "2026-12-26T11:34:00Z",
+    "updated": "2026-12-26T13:17:42.256488+00:00"
   }
 }

@@ -1,91 +1,91 @@
 {
   "office": "PSR",
-  "product_id": "202612260556-KPSR-FXUS65-AFDPSR",
-  "afd_time": "2026-12-26T05:56:00Z",
+  "product_id": "202612261132-KPSR-FXUS65-AFDPSR",
+  "afd_time": "2026-12-26T11:32:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T06:02:56.903540+00:00",
-  "query_preview": "/MONDAY THROUGH THURSDAY/...    \nThe same pattern from the weekend remains largely in place as we \nhead into next week, albeit with breezy easterly/northeasterly \ngradient winds to start the week. By Tuesday, ensembles continue to \nadvertise a third shortwave moving through the region, this time \nwi",
+  "updated": "2026-12-26T13:17:42.256488+00:00",
+  "query_preview": "/TUESDAY THROUGH FRIDAY/...    \nEnsembles continue to show a third shortwave ejecting eastward \nand influencing the region by Tuesday as the longwave troughing \noff the West Coast begins to sink further south. The trajectory of\nthis third disturbance will bring it far enough south to result \nin a no",
   "analogs": [
     {
-      "datetime_utc": "2018-02-17T16:15Z",
-      "source_file": "PSR_2018_17_1615.txt",
-      "similarity": 0.4875152111053467,
+      "datetime_utc": "2022-03-23T23:06Z",
+      "source_file": "PSR_2022_23_2306.txt",
+      "similarity": 0.4368559718132019,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-05-15T10:25Z",
+      "source_file": "PSR_2010_15_1025.txt",
+      "similarity": 0.43593066930770874,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2010-05-16T04:35Z",
+      "source_file": "PSR_2010_16_0435.txt",
+      "similarity": 0.43593066930770874,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-02-17T12:46Z",
-      "source_file": "PSR_2018_17_1246.txt",
-      "similarity": 0.4875152111053467,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-02-17T11:27Z",
-      "source_file": "PSR_2018_17_1127.txt",
-      "similarity": 0.4875152111053467,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2018-01-25T10:30Z",
-      "source_file": "PSR_2018_25_1030.txt",
-      "similarity": 0.4821516275405884,
+      "datetime_utc": "2010-05-15T11:30Z",
+      "source_file": "PSR_2010_15_1130.txt",
+      "similarity": 0.43593066930770874,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2018-01-24T21:56Z",
-      "source_file": "PSR_2018_24_2156.txt",
-      "similarity": 0.4821516275405884,
+      "datetime_utc": "2010-05-15T16:35Z",
+      "source_file": "PSR_2010_15_1635.txt",
+      "similarity": 0.43593066930770874,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2011-04-14T21:31Z",
-      "source_file": "PSR_2011_14_2131.txt",
-      "similarity": 0.4763256311416626,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2007-07-21T17:47Z",
+      "source_file": "PSR_2007_21_1747.txt",
+      "similarity": 0.43281108140945435,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2011-04-15T03:36Z",
-      "source_file": "PSR_2011_15_0336_1.txt",
-      "similarity": 0.4763256311416626,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2007-07-22T05:51Z",
+      "source_file": "PSR_2007_22_0551.txt",
+      "similarity": 0.43281108140945435,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
-      "datetime_utc": "2011-04-14T19:59Z",
-      "source_file": "PSR_2011_14_1959.txt",
-      "similarity": 0.4763256311416626,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2007-07-21T22:20Z",
+      "source_file": "PSR_2007_21_2220.txt",
+      "similarity": 0.43281108140945435,
+      "label": "severe_wind",
+      "is_severe": true
     },
     {
       "datetime_utc": "2017-12-07T15:37Z",
       "source_file": "PSR_2017_07_1537.txt",
-      "similarity": 0.47452089190483093,
+      "similarity": 0.4300805628299713,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2022-03-23T23:06Z",
-      "source_file": "PSR_2022_23_2306.txt",
-      "similarity": 0.473957359790802,
-      "label": "severe_hail",
+      "datetime_utc": "2006-10-05T09:47Z",
+      "source_file": "PSR_2006_05_0947.txt",
+      "similarity": 0.42700257897377014,
+      "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.1,
-    "mean_similarity": 0.4804304033517838,
-    "n_severe": 1,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.4336095035076141,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
-    "product_id": "202612260556-KPSR-FXUS65-AFDPSR",
-    "afd_time": "2026-12-26T05:56:00Z",
-    "updated": "2026-12-26T06:02:56.903540+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612261132-KPSR-FXUS65-AFDPSR",
+    "afd_time": "2026-12-26T11:32:00Z",
+    "updated": "2026-12-26T13:17:42.256488+00:00"
   }
 }

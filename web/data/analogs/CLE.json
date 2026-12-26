@@ -1,91 +1,91 @@
 {
   "office": "CLE",
-  "product_id": "202612260450-KCLE-FXUS61-AFDCLE",
-  "afd_time": "2026-12-26T04:50:00Z",
+  "product_id": "202612261118-KCLE-FXUS61-AFDCLE",
+  "afd_time": "2026-12-26T11:18:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-26T06:02:56.903540+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...\nThe latest upper-air analysis reveals rapidly rising heights to\nour west and southwest, indicative of a building ridge which \nwill favor dry weather over the next 24 to 36 hours. However, \nsouthwest winds continue to remain elevated this afternoon, with\nrecent surface observation",
+  "updated": "2026-12-26T13:17:42.256488+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...\nHigh pressure will briefly build over the area today with dry\nweather and diminishing winds expected through tonight. By\nSunday morning, low pressure will move east across the Ohio\nValley, extending a trough across the local area Sunday afternoon\nand evening. Light showers are li",
   "analogs": [
     {
-      "datetime_utc": "2024-10-06T06:12Z",
-      "source_file": "CLE_2024_06_0612.txt",
-      "similarity": 0.42818015813827515,
+      "datetime_utc": "2009-02-11T08:07Z",
+      "source_file": "CLE_2009_11_0807.txt",
+      "similarity": 0.4816664159297943,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-02-11T16:07Z",
+      "source_file": "CLE_2009_11_1607.txt",
+      "similarity": 0.4816664159297943,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-02-11T17:46Z",
+      "source_file": "CLE_2009_11_1746.txt",
+      "similarity": 0.4816664159297943,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2009-02-11T11:34Z",
+      "source_file": "CLE_2009_11_1134.txt",
+      "similarity": 0.4816664159297943,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-10-06T00:26Z",
       "source_file": "CLE_2024_06_0026.txt",
-      "similarity": 0.42818015813827515,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-10-05T19:55Z",
-      "source_file": "CLE_2024_05_1955.txt",
-      "similarity": 0.42818015813827515,
+      "similarity": 0.4730347990989685,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-10-06T01:29Z",
       "source_file": "CLE_2024_06_0129.txt",
-      "similarity": 0.42818015813827515,
+      "similarity": 0.4730347990989685,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-02-25T23:21Z",
-      "source_file": "CLE_2010_25_2321.txt",
-      "similarity": 0.42065006494522095,
+      "datetime_utc": "2024-10-05T19:55Z",
+      "source_file": "CLE_2024_05_1955.txt",
+      "similarity": 0.4730347990989685,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-10-06T06:12Z",
+      "source_file": "CLE_2024_06_0612.txt",
+      "similarity": 0.4730347990989685,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-03-22T05:52Z",
+      "source_file": "CLE_2019_22_0552.txt",
+      "similarity": 0.46423423290252686,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2010-02-25T20:49Z",
-      "source_file": "CLE_2010_25_2049.txt",
-      "similarity": 0.42065006494522095,
+      "datetime_utc": "2019-03-21T23:04Z",
+      "source_file": "CLE_2019_21_2304.txt",
+      "similarity": 0.46423423290252686,
       "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-02-26T04:45Z",
-      "source_file": "CLE_2010_26_0445.txt",
-      "similarity": 0.42065006494522095,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-04-07T08:07Z",
-      "source_file": "CLE_2005_07_0807.txt",
-      "similarity": 0.41902562975883484,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-04-07T18:13Z",
-      "source_file": "CLE_2005_07_1813.txt",
-      "similarity": 0.41902562975883484,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2005-04-07T11:35Z",
-      "source_file": "CLE_2005_07_1135.txt",
-      "similarity": 0.41902562975883484,
-      "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4231747716665268,
-    "n_severe": 4,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.4747273325920105,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612260450-KCLE-FXUS61-AFDCLE",
-    "afd_time": "2026-12-26T04:50:00Z",
-    "updated": "2026-12-26T06:02:56.903540+00:00"
+    "reason": "top-10 mean similarity 0.47 below confidence floor 0.7",
+    "product_id": "202612261118-KCLE-FXUS61-AFDCLE",
+    "afd_time": "2026-12-26T11:18:00Z",
+    "updated": "2026-12-26T13:17:42.256488+00:00"
   }
 }

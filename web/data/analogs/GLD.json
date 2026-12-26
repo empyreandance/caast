@@ -1,91 +1,91 @@
 {
   "office": "GLD",
-  "product_id": "202612252306-KGLD-FXUS63-AFDGLD",
-  "afd_time": "2026-12-25T23:06:00Z",
+  "product_id": "202612261157-KGLD-FXUS63-AFDGLD",
+  "afd_time": "2026-12-26T11:57:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-26T00:08:55.151473+00:00",
-  "query_preview": "/SUNDAY THROUGH FRIDAY/...\nIssued at 1225 AM MST Fri Dec 25 2026\n\nSunday is forecast to start with an upper shortwave trough moving \nthrough the area during the day. For now, it is forecast to push \nthrough during the later parts of the day and allow temperatures to \nwarm to around 50. While this sh",
+  "updated": "2026-12-26T13:17:42.256488+00:00",
+  "query_preview": "/MONDAY THROUGH FRIDAY/...\nIssued at 1202 AM MST Sat Dec 26 2026\n\nMonday is forecast to start as the coolest day of the week with \nhighs in the 40s on the backside of the upper trough. Winds should \nswing to out of the northwest with speeds around 10-15 mph during \nthe day. Sunny skies are expected ",
   "analogs": [
     {
       "datetime_utc": "2005-12-25T09:30Z",
       "source_file": "GLD_2005_25_0930.txt",
-      "similarity": 0.4431638717651367,
+      "similarity": 0.49356698989868164,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2005-09-21T20:33Z",
-      "source_file": "GLD_2005_21_2033.txt",
-      "similarity": 0.4307851195335388,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2005-09-21T20:33Z",
-      "source_file": "GLD_2005_21_2033.txt",
-      "similarity": 0.4307851195335388,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-02-29T21:43Z",
-      "source_file": "GLD_2004_29_2143.txt",
-      "similarity": 0.4240800142288208,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-02-29T21:43Z",
-      "source_file": "GLD_2004_29_2143.txt",
-      "similarity": 0.4240800142288208,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-02-29T22:10Z",
-      "source_file": "GLD_2004_29_2210.txt",
-      "similarity": 0.4240800142288208,
-      "label": "winter",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-02-29T22:10Z",
-      "source_file": "GLD_2004_29_2210.txt",
-      "similarity": 0.4240800142288208,
-      "label": "winter",
+      "datetime_utc": "2005-02-14T09:05Z",
+      "source_file": "GLD_2005_14_0905.txt",
+      "similarity": 0.4839687943458557,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-07-13T19:56Z",
       "source_file": "GLD_2004_13_1956.txt",
-      "similarity": 0.42046037316322327,
+      "similarity": 0.4794323444366455,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2004-07-13T19:56Z",
       "source_file": "GLD_2004_13_1956.txt",
-      "similarity": 0.42046037316322327,
+      "similarity": 0.4794323444366455,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2017-09-23T10:30Z",
-      "source_file": "GLD_2017_23_1030.txt",
-      "similarity": 0.4193984270095825,
-      "label": "severe_wind",
+      "datetime_utc": "2005-09-21T20:33Z",
+      "source_file": "GLD_2005_21_2033.txt",
+      "similarity": 0.47572892904281616,
+      "label": "severe_hail",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2005-09-21T20:33Z",
+      "source_file": "GLD_2005_21_2033.txt",
+      "similarity": 0.47572892904281616,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2019-02-15T02:01Z",
+      "source_file": "GLD_2019_15_0201.txt",
+      "similarity": 0.47473883628845215,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-02-14T21:21Z",
+      "source_file": "GLD_2019_14_2121.txt",
+      "similarity": 0.47473883628845215,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-02-15T04:32Z",
+      "source_file": "GLD_2019_15_0432.txt",
+      "similarity": 0.47473883628845215,
+      "label": "winter",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-02-14T22:05Z",
+      "source_file": "GLD_2019_14_2205.txt",
+      "similarity": 0.47473883628845215,
+      "label": "winter",
+      "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.5,
-    "mean_similarity": 0.42613733410835264,
-    "n_severe": 5,
+    "severe_fraction": 0.4,
+    "mean_similarity": 0.47868136763572694,
+    "n_severe": 4,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
-    "product_id": "202612252306-KGLD-FXUS63-AFDGLD",
-    "afd_time": "2026-12-25T23:06:00Z",
-    "updated": "2026-12-26T00:08:55.151473+00:00"
+    "reason": "top-10 mean similarity 0.48 below confidence floor 0.7",
+    "product_id": "202612261157-KGLD-FXUS63-AFDGLD",
+    "afd_time": "2026-12-26T11:57:00Z",
+    "updated": "2026-12-26T13:17:42.256488+00:00"
   }
 }
