@@ -1,91 +1,91 @@
 {
   "office": "PBZ",
-  "product_id": "202612271138-KPBZ-FXUS61-AFDPBZ",
-  "afd_time": "2026-12-27T11:38:00Z",
+  "product_id": "202612271823-KPBZ-FXUS61-AFDPBZ",
+  "afd_time": "2026-12-27T18:23:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-27T16:18:47.216187+00:00",
-  "query_preview": "..\nKEY MESSAGE 1... \nA strong shortwave trough will dig into the lower MS Valley\nduring the day today as surface low pressure develops over the\nsouthern Appalachian Range and begins to shift up the coast.\nWhile the low track has bumped northward a tad, this gives a bit\nmore confidence in impactful s",
+  "updated": "2026-12-27T21:30:16.568514+00:00",
+  "query_preview": "..\nKEY MESSAGE 1... \n\nA low pressure system, currently south of our region, is\nexpected to rapidly intensify over the next 24 hours as it\ntracks east across the Appalachians and towards New England.\nPrecipitation chances will gradually increase late this evening\nas a dry airmass saturates under stre",
   "analogs": [
+    {
+      "datetime_utc": "2008-03-16T05:34Z",
+      "source_file": "PBZ_2008_16_0534.txt",
+      "similarity": 0.4271700382232666,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-03-16T11:38Z",
+      "source_file": "PBZ_2008_16_1138.txt",
+      "similarity": 0.4271700382232666,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-08-09T05:36Z",
+      "source_file": "PBZ_2008_09_0536.txt",
+      "similarity": 0.42587244510650635,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2007-12-16T01:03Z",
       "source_file": "PBZ_2007_16_0103.txt",
-      "similarity": 0.41633665561676025,
+      "similarity": 0.42515796422958374,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2007-12-16T03:07Z",
+      "source_file": "PBZ_2007_16_0307.txt",
+      "similarity": 0.42515796422958374,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-12-15T19:04Z",
       "source_file": "PBZ_2007_15_1904.txt",
-      "similarity": 0.41633665561676025,
+      "similarity": 0.42515796422958374,
       "label": "winter",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-12-16T03:07Z",
-      "source_file": "PBZ_2007_16_0307.txt",
-      "similarity": 0.41633665561676025,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2008-03-16T11:38Z",
-      "source_file": "PBZ_2008_16_1138.txt",
-      "similarity": 0.41192948818206787,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-03-16T05:34Z",
-      "source_file": "PBZ_2008_16_0534.txt",
-      "similarity": 0.41192948818206787,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2006-06-06T07:21Z",
       "source_file": "PBZ_2006_06_0721.txt",
-      "similarity": 0.4111773371696472,
+      "similarity": 0.42301833629608154,
       "label": "severe_wind",
       "is_severe": true
+    },
+    {
+      "datetime_utc": "2017-09-22T17:51Z",
+      "source_file": "PBZ_2017_22_1751.txt",
+      "similarity": 0.4229806065559387,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2009-05-25T06:31Z",
       "source_file": "PBZ_2009_25_0631.txt",
-      "similarity": 0.4104790687561035,
+      "similarity": 0.4228554666042328,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2014-10-17T18:14Z",
-      "source_file": "PBZ_2014_17_1814.txt",
-      "similarity": 0.40918874740600586,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-10-17T08:28Z",
-      "source_file": "PBZ_2014_17_0828.txt",
-      "similarity": 0.40918874740600586,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2014-10-17T14:37Z",
-      "source_file": "PBZ_2014_17_1437.txt",
-      "similarity": 0.40918874740600586,
+      "datetime_utc": "2008-10-27T07:06Z",
+      "source_file": "PBZ_2008_27_0706.txt",
+      "similarity": 0.4224089980125427,
       "label": "quiet",
       "is_severe": false
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.41220915913581846,
-    "n_severe": 4,
+    "severe_fraction": 0.5,
+    "mean_similarity": 0.42469498217105867,
+    "n_severe": 5,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.41 below confidence floor 0.7",
-    "product_id": "202612271138-KPBZ-FXUS61-AFDPBZ",
-    "afd_time": "2026-12-27T11:38:00Z",
-    "updated": "2026-12-27T16:18:47.216187+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612271823-KPBZ-FXUS61-AFDPBZ",
+    "afd_time": "2026-12-27T18:23:00Z",
+    "updated": "2026-12-27T21:30:16.568514+00:00"
   }
 }
