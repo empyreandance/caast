@@ -1,30 +1,44 @@
 {
   "office": "LCH",
-  "product_id": "202612261759-KLCH-FXUS64-AFDLCH-CCA",
-  "afd_time": "2026-12-26T17:59:00Z",
+  "product_id": "202612262324-KLCH-FXUS64-AFDLCH",
+  "afd_time": "2026-12-26T23:24:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-26T22:01:57.538305+00:00",
+  "updated": "2026-12-27T01:37:50.220532+00:00",
   "query_preview": "..\n(This afternoon through next Friday)\nIssued at 1134 AM CST Sat Dec 26 2026\n\nWinds continue turning out of the south ahead of the next system\nthis evening and overnight. The timing looks to be a little faster\nthan the previous forecast. The showers are expected this evening\nahead of the cool front",
   "analogs": [
     {
       "datetime_utc": "2012-06-08T20:12Z",
       "source_file": "LCH_2012_08_2012.txt",
-      "similarity": 0.46471911668777466,
+      "similarity": 0.46471917629241943,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2007-09-03T20:48Z",
       "source_file": "LCH_2007_03_2048.txt",
-      "similarity": 0.45732855796813965,
+      "similarity": 0.4573286473751068,
       "label": "flood",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-01-14T16:18Z",
       "source_file": "LCH_2006_14_1618.txt",
-      "similarity": 0.45410633087158203,
+      "similarity": 0.4541063904762268,
       "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-01-02T11:27Z",
+      "source_file": "LCH_2019_02_1127.txt",
+      "similarity": 0.4529177248477936,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2019-01-02T17:18Z",
+      "source_file": "LCH_2019_02_1718_1.txt",
+      "similarity": 0.4529177248477936,
+      "label": "flood",
       "is_severe": false
     },
     {
@@ -42,37 +56,23 @@
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-01-02T17:18Z",
-      "source_file": "LCH_2019_02_1718_1.txt",
-      "similarity": 0.4529177248477936,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2019-01-02T11:27Z",
-      "source_file": "LCH_2019_02_1127.txt",
-      "similarity": 0.4529177248477936,
-      "label": "flood",
+      "datetime_utc": "2004-01-14T02:59Z",
+      "source_file": "LCH_2004_14_0259_1.txt",
+      "similarity": 0.4469456076622009,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-??-13T21:44Z",
       "source_file": "LCH_2004_13_2144.txt",
-      "similarity": 0.44694554805755615,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-01-14T02:59Z",
-      "source_file": "LCH_2004_14_0259_1.txt",
-      "similarity": 0.44694554805755615,
+      "similarity": 0.4469456076622009,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2006-03-27T10:37Z",
       "source_file": "LCH_2006_27_1037.txt",
-      "similarity": 0.44583749771118164,
+      "similarity": 0.4458376467227936,
       "label": "quiet",
       "is_severe": false
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.1,
-    "mean_similarity": 0.45275534987449645,
+    "mean_similarity": 0.45275539755821226,
     "n_severe": 1,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612261759-KLCH-FXUS64-AFDLCH-CCA",
-    "afd_time": "2026-12-26T17:59:00Z",
-    "updated": "2026-12-26T22:01:57.538305+00:00"
+    "product_id": "202612262324-KLCH-FXUS64-AFDLCH",
+    "afd_time": "2026-12-26T23:24:00Z",
+    "updated": "2026-12-27T01:37:50.220532+00:00"
   }
 }
