@@ -1,91 +1,91 @@
 {
   "office": "PAH",
-  "product_id": "202612262320-KPAH-FXUS63-AFDPAH",
-  "afd_time": "2026-12-26T23:20:00Z",
+  "product_id": "202612270615-KPAH-FXUS63-AFDPAH",
+  "afd_time": "2026-12-27T06:15:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-27T01:37:50.220532+00:00",
-  "query_preview": "..\nIssued at 1151 AM CST Sat Dec 26 2026\n\nBreezy winds continue this afternoon with a tight sfc gradient \nbetween high pressure to the southeast and our next low pressure \nsystem approaching from the southwest. As the upper trof and the sfc \nlow approach from the southwest, PoPs begin to increase af",
+  "updated": "2026-12-27T08:56:53.564176+00:00",
+  "query_preview": "..\nIssued at 1215 AM CST Sun Dec 27 2026\n\nLow pressure tracks along/just south of our CWA border early\nthis morning, spreading showers west-to-east (ongoing) prior to\ndaybreak, then ending them in the same fashion thru the am \ndaylight hours. Isolated lightning has been detected as far \nnorth as jus",
   "analogs": [
     {
       "datetime_utc": "2006-09-25T20:02Z",
       "source_file": "PAH_2006_25_2002.txt",
-      "similarity": 0.3853355050086975,
+      "similarity": 0.4281441271305084,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2008-08-09T20:12Z",
-      "source_file": "PAH_2008_09_2012.txt",
-      "similarity": 0.3833386301994324,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2006-04-26T08:20Z",
-      "source_file": "PAH_2006_26_0820.txt",
-      "similarity": 0.38258200883865356,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2009-05-17T07:59Z",
-      "source_file": "PAH_2009_17_0759.txt",
-      "similarity": 0.3812997341156006,
-      "label": "tornado",
-      "is_severe": true
+      "datetime_utc": "2004-01-20T07:02Z",
+      "source_file": "PAH_2004_20_0702.txt",
+      "similarity": 0.42558419704437256,
+      "label": "quiet",
+      "is_severe": false
     },
     {
       "datetime_utc": "2013-11-11T20:29Z",
       "source_file": "PAH_2013_11_2029.txt",
-      "similarity": 0.3805701434612274,
+      "similarity": 0.42295295000076294,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2009-07-30T08:33Z",
-      "source_file": "PAH_2009_30_0833.txt",
-      "similarity": 0.37880679965019226,
+      "datetime_utc": "2004-03-16T06:50Z",
+      "source_file": "PAH_2004_16_0650.txt",
+      "similarity": 0.4183277189731598,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2014-12-06T17:43Z",
+      "source_file": "PAH_2014_06_1743.txt",
+      "similarity": 0.4157538414001465,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2022-04-12T06:50Z",
+      "source_file": "PAH_2022_12_0650.txt",
+      "similarity": 0.41380348801612854,
       "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-10-27T00:14Z",
-      "source_file": "PAH_2010_27_0014.txt",
-      "similarity": 0.3783658444881439,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2010-10-05T23:28Z",
-      "source_file": "PAH_2010_05_2328.txt",
-      "similarity": 0.3757762014865875,
-      "label": "severe_hail",
+      "datetime_utc": "2019-06-01T06:31Z",
+      "source_file": "PAH_2019_01_0631.txt",
+      "similarity": 0.4097139835357666,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-10-05T19:51Z",
-      "source_file": "PAH_2010_05_1951.txt",
-      "similarity": 0.3757762014865875,
-      "label": "severe_hail",
+      "datetime_utc": "2019-06-01T10:54Z",
+      "source_file": "PAH_2019_01_1054.txt",
+      "similarity": 0.4097139835357666,
+      "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2005-10-24T08:27Z",
-      "source_file": "PAH_2005_24_0827.txt",
-      "similarity": 0.37242865562438965,
-      "label": "quiet",
-      "is_severe": false
+      "datetime_utc": "2019-06-01T17:39Z",
+      "source_file": "PAH_2019_01_1739.txt",
+      "similarity": 0.4097139835357666,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-05-10T07:40Z",
+      "source_file": "PAH_2006_10_0740.txt",
+      "similarity": 0.40822187066078186,
+      "label": "severe_wind",
+      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.8,
-    "mean_similarity": 0.3794279724359512,
-    "n_severe": 8,
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.416193014383316,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.38 below confidence floor 0.7",
-    "product_id": "202612262320-KPAH-FXUS63-AFDPAH",
-    "afd_time": "2026-12-26T23:20:00Z",
-    "updated": "2026-12-27T01:37:50.220532+00:00"
+    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
+    "product_id": "202612270615-KPAH-FXUS63-AFDPAH",
+    "afd_time": "2026-12-27T06:15:00Z",
+    "updated": "2026-12-27T08:56:53.564176+00:00"
   }
 }

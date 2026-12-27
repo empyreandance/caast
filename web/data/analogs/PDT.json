@@ -1,11 +1,18 @@
 {
   "office": "PDT",
-  "product_id": "202612262345-KPDT-FXUS66-AFDPDT",
-  "afd_time": "2026-12-26T23:45:00Z",
+  "product_id": "202612270602-KPDT-FXUS66-AFDPDT",
+  "afd_time": "2026-12-27T06:02:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-27T01:37:50.220532+00:00",
+  "updated": "2026-12-27T08:56:53.564176+00:00",
   "query_preview": "..\nGOES-18 satellite imagery shows an impressive low-pressure\nsystem barreling towards British Columbia, currently tracking \njust northwest of Vancouver Island. A buoy located near where\nthe surface low tracked this morning recorded an impressively \ndeep 957-mb low early morning.\n\nWinds have been im",
   "analogs": [
+    {
+      "datetime_utc": "2024-05-23T17:25Z",
+      "source_file": "PDT_2024_23_1725.txt",
+      "similarity": 0.45440781116485596,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2024-05-23T09:34Z",
       "source_file": "PDT_2024_23_0934.txt",
@@ -21,43 +28,36 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-05-23T17:25Z",
-      "source_file": "PDT_2024_23_1725.txt",
-      "similarity": 0.45440781116485596,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
       "datetime_utc": "2017-03-21T16:10Z",
       "source_file": "PDT_2017_21_1610.txt",
-      "similarity": 0.44688910245895386,
+      "similarity": 0.44688916206359863,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2017-03-21T21:49Z",
       "source_file": "PDT_2017_21_2149.txt",
-      "similarity": 0.44688910245895386,
+      "similarity": 0.44688916206359863,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-07-29T21:24Z",
       "source_file": "PDT_2016_29_2124.txt",
-      "similarity": 0.44398391246795654,
+      "similarity": 0.44398394227027893,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2016-07-30T03:46Z",
       "source_file": "PDT_2016_30_0346.txt",
-      "similarity": 0.44398391246795654,
+      "similarity": 0.44398394227027893,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2006-08-19T09:29Z",
-      "source_file": "PDT_2006_19_0929.txt",
+      "datetime_utc": "2006-08-19T09:30Z",
+      "source_file": "PDT_2006_19_0930.txt",
       "similarity": 0.44162362813949585,
       "label": "severe_wind",
       "is_severe": true
@@ -70,8 +70,8 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-08-19T09:30Z",
-      "source_file": "PDT_2006_19_0930.txt",
+      "datetime_utc": "2006-08-19T09:29Z",
+      "source_file": "PDT_2006_19_0929.txt",
       "similarity": 0.44162362813949585,
       "label": "severe_wind",
       "is_severe": true
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.44698403477668763,
+    "mean_similarity": 0.44698405265808105,
     "n_severe": 8,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.45 below confidence floor 0.7",
-    "product_id": "202612262345-KPDT-FXUS66-AFDPDT",
-    "afd_time": "2026-12-26T23:45:00Z",
-    "updated": "2026-12-27T01:37:50.220532+00:00"
+    "product_id": "202612270602-KPDT-FXUS66-AFDPDT",
+    "afd_time": "2026-12-27T06:02:00Z",
+    "updated": "2026-12-27T08:56:53.564176+00:00"
   }
 }

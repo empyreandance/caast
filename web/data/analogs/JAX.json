@@ -1,92 +1,91 @@
 {
   "office": "JAX",
-  "product_id": "202612262337-KJAX-FXUS62-AFDJAX",
-  "afd_time": "2026-12-26T23:37:00Z",
+  "product_id": "202612270654-KJAX-FXUS62-AFDJAX",
+  "afd_time": "2026-12-27T06:54:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-27T01:37:50.220532+00:00",
-  "query_preview": "/TUESDAY THROUGH SATURDAY/...\nMain Highlights This Period: \n\n- Seasonably Cool and Dry Weather Expected through Wednesday. \n\n- Frosty Nights Possible at Inland Locations, with Light Freezes \nPossible, Mainly for Inland Portions of Southeast GA.\n\n- Slow Moderation of Temperatures Forecast Late in the",
+  "updated": "2026-12-27T08:56:53.564176+00:00",
+  "query_preview": "/WEDNESDAY THROUGH SATURDAY/...\nMain Highlights This Period: \n\n- Seasonably Cool and Dry Weather Likely through Late Week \n\n- Frosty Nights Possible at Inland Locations Each Morning, Mainly \nfor Inland Portions of Southeast GA\n\nHigh pressure will remain the primary influence to varying \nmagnitudes t",
   "analogs": [
     {
       "datetime_utc": "2014-12-22T09:35Z",
       "source_file": "JAX_2014_22_0935.txt",
-      "similarity": 0.8886667490005493,
+      "similarity": 0.7429795265197754,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-09-25T08:24Z",
       "source_file": "JAX_2015_25_0824.txt",
-      "similarity": 0.8756181001663208,
+      "similarity": 0.7261452078819275,
       "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2021-02-13T07:51Z",
-      "source_file": "JAX_2021_13_0751.txt",
-      "similarity": 0.8712900876998901,
-      "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2021-02-13T17:59Z",
       "source_file": "JAX_2021_13_1759.txt",
-      "similarity": 0.8712900876998901,
+      "similarity": 0.7072862982749939,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2021-02-13T07:51Z",
+      "source_file": "JAX_2021_13_0751.txt",
+      "similarity": 0.7072862982749939,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2021-02-13T10:58Z",
       "source_file": "JAX_2021_13_1058.txt",
-      "similarity": 0.8712900876998901,
+      "similarity": 0.7072862982749939,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2021-02-13T14:23Z",
       "source_file": "JAX_2021_13_1423.txt",
-      "similarity": 0.8712900876998901,
+      "similarity": 0.7072862982749939,
       "label": "tornado",
       "is_severe": true
     },
     {
       "datetime_utc": "2019-08-16T08:09Z",
       "source_file": "JAX_2019_16_0809.txt",
-      "similarity": 0.7974154949188232,
+      "similarity": 0.6248083114624023,
       "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2006-04-14T06:44Z",
+      "source_file": "JAX_2006_14_0644.txt",
+      "similarity": 0.59504634141922,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-09-10T07:03Z",
+      "source_file": "JAX_2006_10_0703.txt",
+      "similarity": 0.5755835175514221,
+      "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2007-01-28T07:45Z",
       "source_file": "JAX_2007_28_0745.txt",
-      "similarity": 0.7234247326850891,
+      "similarity": 0.5631582140922546,
       "label": "tornado",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-03-14T06:30Z",
-      "source_file": "JAX_2004_14_0630.txt",
-      "similarity": 0.7212734222412109,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-03-14T09:34Z",
-      "source_file": "JAX_2004_14_0934.txt",
-      "similarity": 0.7212734222412109,
-      "label": "quiet",
-      "is_severe": false
     }
   ],
   "signal": {
-    "level": "LOW",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.8212832272052765,
-    "base_rate": 0.6786311634441694,
-    "signal_value": 0.02136883655583055,
-    "n_severe": 7,
+    "level": "INSUFFICIENT_MATCH",
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.6656866312026978,
+    "n_severe": 8,
     "n_total": 10,
-    "product_id": "202612262337-KJAX-FXUS62-AFDJAX",
-    "afd_time": "2026-12-26T23:37:00Z",
-    "updated": "2026-12-27T01:37:50.220532+00:00"
+    "reason": "top-10 mean similarity 0.67 below confidence floor 0.7",
+    "product_id": "202612270654-KJAX-FXUS62-AFDJAX",
+    "afd_time": "2026-12-27T06:54:00Z",
+    "updated": "2026-12-27T08:56:53.564176+00:00"
   }
 }

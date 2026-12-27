@@ -1,91 +1,91 @@
 {
   "office": "ALY",
-  "product_id": "202612262306-KALY-FXUS61-AFDALY",
-  "afd_time": "2026-12-26T23:06:00Z",
+  "product_id": "202612270637-KALY-FXUS61-AFDALY",
+  "afd_time": "2026-12-27T06:37:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-27T01:37:50.220532+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...\nBenign conditions today and tomorrow will be disrupted late\ntomorrow night through Monday night by a potent Nor'Easter that\nwill bring a wide array of hazards across eastern New York and\nwestern New England. \n\nBy tomorrow morning, a compact, but amplified, upper-level trough\nwill",
+  "updated": "2026-12-27T08:56:53.564176+00:00",
+  "query_preview": "..\n\nKEY MESSAGE 1...\n\nStrengthening low pressure will track from the VA coast to off the \nNJ coast Monday, and then across eastern New England Monday night \ninto Tuesday. Strong mid level frontogenesis will allow for bands of \nmoderate to heavy precipitation to propagate north and west Monday \nmorni",
   "analogs": [
+    {
+      "datetime_utc": "2005-03-05T09:55Z",
+      "source_file": "ALY_2005_05_0955.txt",
+      "similarity": 0.46551549434661865,
+      "label": "quiet",
+      "is_severe": false
+    },
     {
       "datetime_utc": "2005-10-09T21:41Z",
       "source_file": "ALY_2005_09_2141.txt",
-      "similarity": 0.44518864154815674,
+      "similarity": 0.46491774916648865,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2005-10-10T01:56Z",
       "source_file": "ALY_2005_10_0156.txt",
-      "similarity": 0.44518864154815674,
+      "similarity": 0.46491774916648865,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-10-03T11:32Z",
+      "source_file": "ALY_2010_03_1132.txt",
+      "similarity": 0.453171968460083,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-10-03T08:22Z",
+      "source_file": "ALY_2010_03_0822.txt",
+      "similarity": 0.453171968460083,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-10-03T17:35Z",
+      "source_file": "ALY_2010_03_1735.txt",
+      "similarity": 0.453171968460083,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-10-03T12:18Z",
+      "source_file": "ALY_2010_03_1218.txt",
+      "similarity": 0.453171968460083,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2010-10-03T14:58Z",
+      "source_file": "ALY_2010_03_1458.txt",
+      "similarity": 0.453171968460083,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2024-08-19T02:33Z",
+      "source_file": "ALY_2024_19_0233.txt",
+      "similarity": 0.45116332173347473,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-08-18T23:38Z",
       "source_file": "ALY_2024_18_2338.txt",
-      "similarity": 0.4419754147529602,
+      "similarity": 0.45116332173347473,
       "label": "flood",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2024-08-19T07:30Z",
-      "source_file": "ALY_2024_19_0730.txt",
-      "similarity": 0.4419754147529602,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2024-08-18T19:58Z",
-      "source_file": "ALY_2024_18_1958.txt",
-      "similarity": 0.4419754147529602,
-      "label": "flood",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2024-08-19T02:33Z",
-      "source_file": "ALY_2024_19_0233.txt",
-      "similarity": 0.4419754147529602,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-26T06:51Z",
-      "source_file": "ALY_2004_26_0651.txt",
-      "similarity": 0.4411093592643738,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-26T12:31Z",
-      "source_file": "ALY_2004_26_1231.txt",
-      "similarity": 0.4411093592643738,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-06-26T15:38Z",
-      "source_file": "ALY_2004_26_1538.txt",
-      "similarity": 0.4411093592643738,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2010-10-03T14:58Z",
-      "source_file": "ALY_2010_03_1458.txt",
-      "similarity": 0.4377330243587494,
-      "label": "severe_hail",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.4419340044260025,
+    "mean_similarity": 0.45635374784469607,
     "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
-    "product_id": "202612262306-KALY-FXUS61-AFDALY",
-    "afd_time": "2026-12-26T23:06:00Z",
-    "updated": "2026-12-27T01:37:50.220532+00:00"
+    "reason": "top-10 mean similarity 0.46 below confidence floor 0.7",
+    "product_id": "202612270637-KALY-FXUS61-AFDALY",
+    "afd_time": "2026-12-27T06:37:00Z",
+    "updated": "2026-12-27T08:56:53.564176+00:00"
   }
 }
