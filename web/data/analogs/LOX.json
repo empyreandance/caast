@@ -1,35 +1,28 @@
 {
   "office": "LOX",
-  "product_id": "202612272001-KLOX-FXUS66-AFDLOX",
-  "afd_time": "2026-12-27T20:01:00Z",
+  "product_id": "202612280015-KLOX-FXUS66-AFDLOX",
+  "afd_time": "2026-12-28T00:15:00Z",
   "section_type": "long_term",
-  "updated": "2026-12-27T21:30:16.568514+00:00",
+  "updated": "2026-12-28T02:14:23.761740+00:00",
   "query_preview": "(THU-SUN)...27/1201 PM.\n\nHigh confidence in significant widespread precipitation at times\nthrough at least Friday, although low confidence in the severity\nof potential impacts.\n\nThe Alaska Low will then spin through Thursday before opening up \ninto a deep trof and moving over the area Friday. This p",
   "analogs": [
     {
       "datetime_utc": "2016-01-31T22:14Z",
       "source_file": "LOX_2016_31_2214.txt",
-      "similarity": 0.5262216329574585,
+      "similarity": 0.5262215733528137,
       "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2016-02-01T11:22Z",
       "source_file": "LOX_2016_01_1122.txt",
-      "similarity": 0.5262216329574585,
+      "similarity": 0.5262215733528137,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2007-09-19T11:40Z",
-      "source_file": "LOX_2007_19_1140.txt",
-      "similarity": 0.5147427320480347,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2007-09-19T11:44Z",
-      "source_file": "LOX_2007_19_1144.txt",
+      "datetime_utc": "2007-09-19T14:16Z",
+      "source_file": "LOX_2007_19_1416.txt",
       "similarity": 0.5147427320480347,
       "label": "severe_hail",
       "is_severe": true
@@ -42,8 +35,15 @@
       "is_severe": true
     },
     {
-      "datetime_utc": "2007-09-19T14:16Z",
-      "source_file": "LOX_2007_19_1416.txt",
+      "datetime_utc": "2007-09-19T11:44Z",
+      "source_file": "LOX_2007_19_1144.txt",
+      "similarity": 0.5147427320480347,
+      "label": "severe_hail",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2007-09-19T11:40Z",
+      "source_file": "LOX_2007_19_1140.txt",
       "similarity": 0.5147427320480347,
       "label": "severe_hail",
       "is_severe": true
@@ -63,16 +63,16 @@
       "is_severe": false
     },
     {
-      "datetime_utc": "2010-10-15T20:52Z",
-      "source_file": "LOX_2010_15_2052.txt",
-      "similarity": 0.5026984810829163,
+      "datetime_utc": "2010-10-16T04:16Z",
+      "source_file": "LOX_2010_16_0416.txt",
+      "similarity": 0.5026983618736267,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2010-10-16T04:16Z",
-      "source_file": "LOX_2010_16_0416.txt",
-      "similarity": 0.5026984810829163,
+      "datetime_utc": "2010-10-15T20:52Z",
+      "source_file": "LOX_2010_15_2052.txt",
+      "similarity": 0.5026983618736267,
       "label": "severe_wind",
       "is_severe": true
     }
@@ -80,12 +80,12 @@
   "signal": {
     "level": "INSUFFICIENT_MATCH",
     "severe_fraction": 0.8,
-    "mean_similarity": 0.5134564638137817,
+    "mean_similarity": 0.5134564280509949,
     "n_severe": 8,
     "n_total": 10,
     "reason": "top-10 mean similarity 0.51 below confidence floor 0.7",
-    "product_id": "202612272001-KLOX-FXUS66-AFDLOX",
-    "afd_time": "2026-12-27T20:01:00Z",
-    "updated": "2026-12-27T21:30:16.568514+00:00"
+    "product_id": "202612280015-KLOX-FXUS66-AFDLOX",
+    "afd_time": "2026-12-28T00:15:00Z",
+    "updated": "2026-12-28T02:14:23.761740+00:00"
   }
 }
