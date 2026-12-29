@@ -1,91 +1,92 @@
 {
   "office": "TBW",
-  "product_id": "202612272352-KTBW-FXUS62-AFDTBW",
-  "afd_time": "2026-12-27T23:52:00Z",
-  "section_type": "long_term",
-  "updated": "2026-12-28T02:14:23.761740+00:00",
-  "query_preview": "..\n(Wednesday night through next Saturday) \nIssued at 132 PM EST Sun \nDec 27 2026\n\nFor the remainder of the week, high pressure will build back in \nnorth of Florida. This will help keep quiet conditions over the area \nthrough the remainder of the week. Winds will remain out of the NNE \nand temperatu",
+  "product_id": "202612282354-KTBW-FXUS62-AFDTBW",
+  "afd_time": "2026-12-28T23:54:00Z",
+  "section_type": "discussion",
+  "updated": "2026-12-29T03:46:33.410924+00:00",
+  "query_preview": "..\nIssued at 641 PM EST Mon Dec 28 2026\n\nWinds will begin to drop off tonight, and weaker winds combined \nwith clear skies and ample radiational cooling overnight will \nresult in a chance for frost across portions of the Nature Coast. \nThere is currently a Frost Advisory in effect for inland portion",
   "analogs": [
     {
-      "datetime_utc": "2010-07-16T17:00Z",
-      "source_file": "TBW_2010_16_1700.txt",
-      "similarity": 0.6551419496536255,
-      "label": "severe_wind",
+      "datetime_utc": "2014-12-15T08:57Z",
+      "source_file": "TBW_2014_15_0857.txt",
+      "similarity": 0.845201313495636,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
-      "datetime_utc": "2015-01-29T08:28Z",
-      "source_file": "TBW_2015_29_0828.txt",
-      "similarity": 0.6543289422988892,
-      "label": "severe_wind",
-      "is_severe": true
+      "datetime_utc": "2015-11-27T08:20Z",
+      "source_file": "TBW_2015_27_0820.txt",
+      "similarity": 0.8449724912643433,
+      "label": "quiet",
+      "is_severe": false
     },
     {
-      "datetime_utc": "2009-06-15T12:57Z",
-      "source_file": "TBW_2009_15_1257.txt",
-      "similarity": 0.6397965550422668,
+      "datetime_utc": "2015-12-29T09:55Z",
+      "source_file": "TBW_2015_29_0955.txt",
+      "similarity": 0.8430802822113037,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-03-19T13:42Z",
+      "source_file": "TBW_2008_19_1342.txt",
+      "similarity": 0.841159999370575,
+      "label": "flood",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2015-08-15T19:02Z",
+      "source_file": "TBW_2015_15_1902.txt",
+      "similarity": 0.8397369384765625,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2015-08-21T07:02Z",
       "source_file": "TBW_2015_21_0702.txt",
-      "similarity": 0.6297997236251831,
+      "similarity": 0.8393412232398987,
+      "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2015-03-19T07:44Z",
+      "source_file": "TBW_2015_19_0744.txt",
+      "similarity": 0.8351724147796631,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2014-07-03T18:36Z",
       "source_file": "TBW_2014_03_1836.txt",
-      "similarity": 0.6260908842086792,
+      "similarity": 0.834065318107605,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2015-11-27T08:20Z",
-      "source_file": "TBW_2015_27_0820.txt",
-      "similarity": 0.6251173615455627,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2015-08-15T19:02Z",
-      "source_file": "TBW_2015_15_1902.txt",
-      "similarity": 0.6228795051574707,
-      "label": "severe_wind",
+      "datetime_utc": "2015-03-18T07:55Z",
+      "source_file": "TBW_2015_18_0755.txt",
+      "similarity": 0.8309412002563477,
+      "label": "severe_hail",
       "is_severe": true
     },
     {
       "datetime_utc": "2009-06-05T01:18Z",
       "source_file": "TBW_2009_05_0118.txt",
-      "similarity": 0.6223214864730835,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-12-15T08:57Z",
-      "source_file": "TBW_2014_15_0857.txt",
-      "similarity": 0.6220255494117737,
-      "label": "severe_hail",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2014-09-29T19:45Z",
-      "source_file": "TBW_2014_29_1945.txt",
-      "similarity": 0.6160861253738403,
+      "similarity": 0.8224121332168579,
       "label": "severe_wind",
       "is_severe": true
     }
   ],
   "signal": {
-    "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.9,
-    "mean_similarity": 0.6313588082790375,
-    "n_severe": 9,
+    "level": "LOW",
+    "severe_fraction": 0.7,
+    "mean_similarity": 0.8376083314418793,
+    "base_rate": 0.6272938636552354,
+    "signal_value": 0.07270613634476453,
+    "n_severe": 7,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.63 below confidence floor 0.7",
-    "product_id": "202612272352-KTBW-FXUS62-AFDTBW",
-    "afd_time": "2026-12-27T23:52:00Z",
-    "updated": "2026-12-28T02:14:23.761740+00:00"
+    "product_id": "202612282354-KTBW-FXUS62-AFDTBW",
+    "afd_time": "2026-12-28T23:54:00Z",
+    "updated": "2026-12-29T03:46:33.410924+00:00"
   }
 }

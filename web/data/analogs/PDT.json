@@ -1,91 +1,91 @@
 {
   "office": "PDT",
-  "product_id": "202612272255-KPDT-FXUS66-AFDPDT",
-  "afd_time": "2026-12-27T22:55:00Z",
+  "product_id": "202612282345-KPDT-FXUS66-AFDPDT",
+  "afd_time": "2026-12-28T23:45:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-28T02:14:23.761740+00:00",
-  "query_preview": "..\nThis week, ensemble clusters all show a broad, anomalously deep\nupper-level low offshore stretching from the Gulf of Alaska \nthrough the northeast Pacific. In the short term, guidance has \nconverged on a solution that digs a decaying shortwave trough \nand attendant frontal boundary into the regio",
+  "updated": "2026-12-29T03:46:33.410924+00:00",
+  "query_preview": "..\nVery windy conditions have developed across the immediate \nfoothills of the Blue Mountains with current surface \nobservations on Cabbage Hill along I-84 and near Cayuse \nmeasuring sustained winds between 40-50 mph with gusts upwards \nof 70 mph. Currently, the very windy conditions are largely \nco",
   "analogs": [
+    {
+      "datetime_utc": "2024-05-23T09:34Z",
+      "source_file": "PDT_2024_23_0934.txt",
+      "similarity": 0.4311577379703522,
+      "label": "severe_wind",
+      "is_severe": true
+    },
     {
       "datetime_utc": "2024-05-23T15:58Z",
       "source_file": "PDT_2024_23_1558.txt",
-      "similarity": 0.4267779588699341,
+      "similarity": 0.4311577379703522,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2024-05-23T17:25Z",
       "source_file": "PDT_2024_23_1725.txt",
-      "similarity": 0.4267779588699341,
+      "similarity": 0.4311577379703522,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2024-05-23T09:34Z",
-      "source_file": "PDT_2024_23_0934.txt",
-      "similarity": 0.4267779588699341,
-      "label": "severe_wind",
+      "datetime_utc": "2005-01-01T10:25Z",
+      "source_file": "PDT_2005_01_1025.txt",
+      "similarity": 0.43063944578170776,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2017-03-21T21:49Z",
+      "source_file": "PDT_2017_21_2149.txt",
+      "similarity": 0.4258193373680115,
+      "label": "tornado",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-08-19T09:29Z",
-      "source_file": "PDT_2006_19_0929.txt",
-      "similarity": 0.4253026247024536,
+      "datetime_utc": "2017-03-21T16:10Z",
+      "source_file": "PDT_2017_21_1610.txt",
+      "similarity": 0.4258193373680115,
+      "label": "tornado",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2006-08-19T16:20Z",
+      "source_file": "PDT_2006_19_1620.txt",
+      "similarity": 0.42438429594039917,
       "label": "severe_wind",
       "is_severe": true
     },
     {
       "datetime_utc": "2006-08-19T09:30Z",
       "source_file": "PDT_2006_19_0930.txt",
-      "similarity": 0.4253026247024536,
+      "similarity": 0.42438429594039917,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2006-08-19T16:20Z",
-      "source_file": "PDT_2006_19_1620.txt",
-      "similarity": 0.4253026247024536,
+      "datetime_utc": "2006-08-19T09:29Z",
+      "source_file": "PDT_2006_19_0929.txt",
+      "similarity": 0.42438429594039917,
       "label": "severe_wind",
       "is_severe": true
     },
     {
-      "datetime_utc": "2020-07-10T16:42Z",
-      "source_file": "PDT_2020_10_1642.txt",
-      "similarity": 0.42364856600761414,
+      "datetime_utc": "2004-08-15T09:48Z",
+      "source_file": "PDT_2004_15_0948.txt",
+      "similarity": 0.42153164744377136,
       "label": "quiet",
       "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-07-10T17:32Z",
-      "source_file": "PDT_2020_10_1732.txt",
-      "similarity": 0.42364856600761414,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2020-07-10T09:36Z",
-      "source_file": "PDT_2020_10_0936.txt",
-      "similarity": 0.42364856600761414,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2017-03-21T16:10Z",
-      "source_file": "PDT_2017_21_1610.txt",
-      "similarity": 0.4179251194000244,
-      "label": "tornado",
-      "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.7,
-    "mean_similarity": 0.424511256814003,
-    "n_severe": 7,
+    "severe_fraction": 0.8,
+    "mean_similarity": 0.4270435869693756,
+    "n_severe": 8,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612272255-KPDT-FXUS66-AFDPDT",
-    "afd_time": "2026-12-27T22:55:00Z",
-    "updated": "2026-12-28T02:14:23.761740+00:00"
+    "reason": "top-10 mean similarity 0.43 below confidence floor 0.7",
+    "product_id": "202612282345-KPDT-FXUS66-AFDPDT",
+    "afd_time": "2026-12-28T23:45:00Z",
+    "updated": "2026-12-29T03:46:33.410924+00:00"
   }
 }

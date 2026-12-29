@@ -1,91 +1,91 @@
 {
   "office": "BOX",
-  "product_id": "202612272010-KBOX-FXUS61-AFDBOX",
-  "afd_time": "2026-12-27T20:10:00Z",
+  "product_id": "202612282022-KBOX-FXUS61-AFDBOX",
+  "afd_time": "2026-12-28T20:22:00Z",
   "section_type": "discussion",
-  "updated": "2026-12-27T21:30:16.568514+00:00",
-  "query_preview": "..\nKEY MESSAGE 1...A significant storm arrives late tonight and\nMonday with a variety of hazards. Primary hazards include: areal \nand river flooding, coastal/tidal flooding, and gusty winds\ncapable of minor wind damage due to saturated ground.\n\nStill expecting a potent coastal low pressure to impact",
+  "updated": "2026-12-29T03:46:33.410924+00:00",
+  "query_preview": "..\nKEY MESSAGE 1...A significant storm impacting MA/RI/CT this \nafternoon with a variety of hazards. Primary hazards include: areal \nand river flooding, coastal/tidal flooding, and gusty winds capable \nof minor wind damage due to saturated ground.\n\nImpacts: 1-3\"rainfall through tonight, with isolate",
   "analogs": [
     {
-      "datetime_utc": "2019-09-15T11:00Z",
-      "source_file": "BOX_2019_15_1100.txt",
-      "similarity": 0.4407980740070343,
+      "datetime_utc": "2019-09-15T09:01Z",
+      "source_file": "BOX_2019_15_0901.txt",
+      "similarity": 0.45643749833106995,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2019-09-15T09:01Z",
-      "source_file": "BOX_2019_15_0901.txt",
-      "similarity": 0.4407980740070343,
+      "datetime_utc": "2019-09-15T11:00Z",
+      "source_file": "BOX_2019_15_1100.txt",
+      "similarity": 0.45643749833106995,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2005-08-06T19:22Z",
       "source_file": "BOX_2005_06_1922.txt",
-      "similarity": 0.4178518056869507,
+      "similarity": 0.4348921477794647,
       "label": "severe_wind",
       "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-06-09T03:26Z",
-      "source_file": "BOX_2008_09_0326.txt",
-      "similarity": 0.4170464277267456,
-      "label": "tornado",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2008-06-08T22:49Z",
-      "source_file": "BOX_2008_08_2249.txt",
-      "similarity": 0.4170464277267456,
-      "label": "severe_wind",
-      "is_severe": true
-    },
-    {
-      "datetime_utc": "2004-10-23T01:34Z",
-      "source_file": "BOX_2004_23_0134.txt",
-      "similarity": 0.41550689935684204,
-      "label": "quiet",
-      "is_severe": false
-    },
-    {
-      "datetime_utc": "2004-10-23T01:54Z",
-      "source_file": "BOX_2004_23_0154.txt",
-      "similarity": 0.41550689935684204,
-      "label": "quiet",
-      "is_severe": false
     },
     {
       "datetime_utc": "2004-10-23T01:42Z",
       "source_file": "BOX_2004_23_0142.txt",
-      "similarity": 0.41550689935684204,
+      "similarity": 0.4320096969604492,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2004-10-23T01:34Z",
+      "source_file": "BOX_2004_23_0134.txt",
+      "similarity": 0.4320096969604492,
       "label": "quiet",
       "is_severe": false
     },
     {
       "datetime_utc": "2004-10-22T19:42Z",
       "source_file": "BOX_2004_22_1942.txt",
-      "similarity": 0.41550689935684204,
+      "similarity": 0.4320096969604492,
       "label": "quiet",
       "is_severe": false
     },
     {
-      "datetime_utc": "2008-06-08T21:44Z",
-      "source_file": "BOX_2008_08_2144.txt",
-      "similarity": 0.4150443971157074,
+      "datetime_utc": "2004-10-23T01:54Z",
+      "source_file": "BOX_2004_23_0154.txt",
+      "similarity": 0.4320096969604492,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2009-06-03T20:17Z",
+      "source_file": "BOX_2009_03_2017.txt",
+      "similarity": 0.4304325580596924,
+      "label": "quiet",
+      "is_severe": false
+    },
+    {
+      "datetime_utc": "2008-06-08T22:49Z",
+      "source_file": "BOX_2008_08_2249.txt",
+      "similarity": 0.4295756220817566,
       "label": "severe_wind",
+      "is_severe": true
+    },
+    {
+      "datetime_utc": "2008-06-09T03:26Z",
+      "source_file": "BOX_2008_09_0326.txt",
+      "similarity": 0.4295756220817566,
+      "label": "tornado",
       "is_severe": true
     }
   ],
   "signal": {
     "level": "INSUFFICIENT_MATCH",
-    "severe_fraction": 0.4,
-    "mean_similarity": 0.4210612803697586,
-    "n_severe": 4,
+    "severe_fraction": 0.3,
+    "mean_similarity": 0.43653897345066073,
+    "n_severe": 3,
     "n_total": 10,
-    "reason": "top-10 mean similarity 0.42 below confidence floor 0.7",
-    "product_id": "202612272010-KBOX-FXUS61-AFDBOX",
-    "afd_time": "2026-12-27T20:10:00Z",
-    "updated": "2026-12-27T21:30:16.568514+00:00"
+    "reason": "top-10 mean similarity 0.44 below confidence floor 0.7",
+    "product_id": "202612282022-KBOX-FXUS61-AFDBOX",
+    "afd_time": "2026-12-28T20:22:00Z",
+    "updated": "2026-12-29T03:46:33.410924+00:00"
   }
 }
